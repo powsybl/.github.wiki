@@ -17,7 +17,7 @@ Decision on schedule to be made and communicated to J. Mertic:
 - After the RAO has been migrated (DONE)
 - After the whole team has followed some basic training on this topic (TO DO)
 
-**Does April seem to be ok ?**
+**Does March 2024 seem to be ok ?**
 
 ### Independent training
 - [Openclassrooms training](https://openclassrooms.com/fr/courses/1761931-securisez-vos-applications) here (in French): general knowledge about security
@@ -37,7 +37,7 @@ The LFE website will be update with a video shot during the last LF Energy summi
 ### Possible activities to raise awareness around PowSyBl
 
 D. Brown suggested several ideas:
-- A 1h-long **webinar** (already done by other LFE projects)
+- A 1h-long **webinar** (already done by other LFE projects) --> April "at the earliest"
 - A **meet-up** event (heavy organization)
 - Real-world **use cases** (with permission of end users)
 - **Speaking proposals** in conferences
