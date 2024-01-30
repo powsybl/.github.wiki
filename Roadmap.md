@@ -7,6 +7,11 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Update website.
 - POC based on [xwiki](https://xwiki.com/en/).
 
+## Security
+- Audit offered by the LFE
+- Independent learning
+//TBC (Sophie)
+
 ## powsybl-core
 
 ### APIs
@@ -43,7 +48,16 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Fast restart for AI (https://github.com/powsybl/powsybl-open-loadflow/issues/949)
 
 ## powsybl-diagram
-- New forced layout implementation based on Atlas Force 2.
+- [network-area diagram] Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed
+- [network-area diagram] Display power generation and power consumption by voltage level 
+- [network-area diagram] Represent subnetworks
+- [network-area-diagram] Use full X, Y coordinates as a layout (expected by end users, by mid-2024 if possible)
+- [network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
+- [single-line diagram] Allow the display of ground disconnectors (implies developments in powsybl-core too) --> available in v4.2.0!
+- [single-line diagram] Draw multi-substation graph with a matrix layout --> beta version in v4.2.0 for users to test out!
+- [single-line diagram] Improve the bus connection bug fix
+- [single-line diagram] Absorb technical debt and improve documentation
+- [pypowsybl][powsybl-diagram] Allow better diagram customization for pypowsybl users
 
 ## powsybl-dynawo
 
