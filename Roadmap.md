@@ -8,9 +8,40 @@ New version of XIIDM/JIIDM expected for the June release train.
 - POC based on [xwiki](https://xwiki.com/en/).
 
 ## Security
-- Audit offered by the LFE
-- Independent learning
-//TBC (Sophie)
+
+### LFE audit
+
+Audit paid for by the LFE
+
+Decision on schedule to be made and communicated to J. Mertic: 
+- After the RAO has been migrated (DONE)
+- After the whole team has followed some basic training on this topic (TO DO)
+
+**Does April seem to be ok ?**
+
+### Independent training
+- [Openclassrooms training](https://openclassrooms.com/fr/courses/1761931-securisez-vos-applications) here (in French): general knowledge about security
+- [Percipio platform](https://rte.percipio.com/) (Rte internal): several short modules (~30mn) about security
+- ... other available resources?
+
+## Raising awareness around PowSyBl
+
+Meeting with Dan Brown (LFE) - 29/01/2024
+
+### General news
+
+D. Brown will be able to advertise the xwiki when it is ready.
+
+The LFE website will be update with a video shot during the last LF Energy summit and featuring N.Omont.
+
+### Possible activities to raise awareness around PowSyBl
+
+D. Brown suggested several ideas:
+- A 1h-long **webinar** (already done by other LFE projects)
+- A **meet-up** event (heavy organization)
+- Real-world **use cases** (with permission of end users)
+- **Speaking proposals** in conferences
+- **High-level topic** linked to PowSyBl
 
 ## powsybl-core
 
@@ -58,8 +89,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [network-area diagram] Represent subnetworks
 - [network-area-diagram] Use full X, Y coordinates as a layout (expected by end users, by mid-2024 if possible)
 - [network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
-- [single-line diagram] Allow the display of ground disconnectors (implies developments in powsybl-core too) --> available in v4.2.0!
-- [single-line diagram] Draw multi-substation graph with a matrix layout --> beta version in v4.2.0 for users to test out!
+- [single-line diagram] Allow the display of ground disconnectors --> available in v4.2.0!
+- [single-line diagram] Draw multi-substation graph with a matrix layout --> beta feature in v4.2.0 for users to test out!
 - [single-line diagram] Improve the bus connection bug fix
 - [single-line diagram] Absorb technical debt and improve documentation
 - [pypowsybl][powsybl-diagram] Allow better diagram customization for pypowsybl users
