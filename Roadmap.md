@@ -43,9 +43,10 @@ New version of XIIDM/JIIDM expected for the June release train.
 - CGMES import/export unit tests (CI performance issue).
 
 ## powsybl-open-loadflow
-- Multi synchronous component security analysis
+- Support of operator strategies in contingency context none (preventive operator strategy).
+- Multi synchronous component security analysis.
 - Improve performances of incremental graph connectivity for security analysis with operator strategies.
-- Fast restart for AI (https://github.com/powsybl/powsybl-open-loadflow/issues/949)
+- Fast restart for AI (https://github.com/powsybl/powsybl-open-loadflow/issues/949).
 
 ## powsybl-diagram
 - [network-area diagram] Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed
