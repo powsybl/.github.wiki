@@ -25,14 +25,17 @@ New version of XIIDM/JIIDM expected for the June release train.
 - CGMES: updated import with SSH and TP only.
 - CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
 
-## Refactoring
-- Delete the `action` module, replaced by operator strategies.
-
 ### New version of XIIDM/JIIDM
 - Generic zone modeling in IIDM (version 1.13).
 - New automaton systems in IIDM (version 1.13).
 - New HVDC modeling for CGMES needs.
 - Improve binary JIIDM import (beta feature right now).
+- Topology network modification for long-term studies.
+
+## Refactoring
+- Delete the `action` module, replaced by operator strategies.
+- CGMES export (rely on properties).
+- CGMES import/export unit tests (CI performance issue).
 
 ## powsybl-open-loadflow
 - Multi synchronous component security analysis
@@ -40,10 +43,14 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Fast restart for AI (https://github.com/powsybl/powsybl-open-loadflow/issues/949)
 
 ## powsybl-diagram
+- New forced layout implementation based on Atlas Force 2.
 
 ## powsybl-dynawo
 
 ## powsybl-enstoe
 
 ## powsybl-open-rao
+
+## pypowsbl
+- C++ refactoring.
 
