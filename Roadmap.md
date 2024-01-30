@@ -19,7 +19,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Load flow results with connected and disconnected elements (linked to automation system tripping).
 - Security analysis with multi loadflow providers.
 - New Reporter API (https://github.com/powsybl/powsybl-core/issues/2191).
-- Dynamic security analysis.  
+- Dynamic security analysis.
+- Support of range actions (phase tap chnager, hvdc and injection) for powsybl-open-rao.  
 
 ## Conversions
 - New updated export API.
@@ -61,10 +62,15 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [pypowsybl][powsybl-diagram] Allow better diagram customization for pypowsybl users
 
 ## powsybl-dynawo
+- Evaluating and analyzing performance on a real network.
+- Adding dynamic security analysis implementation through a new API in powsybl-core.
+- Passing iidm objects instead of ids to build the mapping (ids can still be passed).
 
 ## powsybl-enstoe
 
 ## powsybl-open-rao
+- Move to powsybl-core contingencies.
+- Move to powsybl-core actions.
 
 ## pypowsbl
 - C++ refactoring.
