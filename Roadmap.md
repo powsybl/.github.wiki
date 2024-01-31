@@ -114,7 +114,7 @@ D. Brown suggested several ideas:
 - Adding dynamic security analysis implementation through a new API in powsybl-core.
 - Passing iidm objects instead of ids to build the mapping (ids can still be passed).
 
-## powsybl-enstoe
+## powsybl-entsoe
 
 ## powsybl-open-rao
 - Move to powsybl-core contingencies.
