@@ -60,6 +60,7 @@ D. Brown suggested several ideas:
 - PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
 - Matpower: support of DC lines.
 - PSSE: support of node/breaker topology.
+- CGMES: preserve generator related data in export --> PRs ready for review
 - CGMES: updated import with SSH and TP only.
 - CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
 
