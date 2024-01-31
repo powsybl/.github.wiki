@@ -65,12 +65,14 @@ D. Brown suggested several ideas:
 ### New version of XIIDM/JIIDM
 - Generic area modeling in IIDM (version 1.13) for control area and automation systems.
 - New automaton systems in IIDM (version 1.13).
+- GLSKs in IIDM (version ?, requires first Generic area modeling in IIDM).
 - New HVDC modeling for CGMES needs (version ?) - e.g. bipoles, DC grid with metallic ground return.
 - Improve binary JIIDM import (beta feature right now).
 - Topology network modification for long-term studies.
 - Add a check on minQ and maxQ for reactive capability curve in IIDM (version ?)
 - Power Transfer Corridor model (version ?)
 - TCSC model (version ?)
+- Limits: TATL dependent on pre-contingency loading (version ?)
 
 ## Refactoring
 - Delete the `action` module, replaced by operator strategies.
@@ -88,6 +90,7 @@ D. Brown suggested several ideas:
 - Add a new fast DC security analysis using the fast DC N-k computation engine
 - Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
 - Area Interchange Control in OuterLoop (requires powsybl-core Generic Area Model)
+- Area Interchange Control using GLSKs (requires powsybl-core Generic Area Model & GLSKs)
 - GLSK slack distribution & Area Interchange Control (requires iIDM update)
 - Fast Decoupled AC Newton-Raphson (subject to project needs & timing)
 - Improved HVDC & TCSC simulation & actions/operator strategies (subject to project needs & timing)
