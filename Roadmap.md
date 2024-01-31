@@ -51,7 +51,7 @@ D. Brown suggested several ideas:
 - Security analysis with multi loadflow providers.
 - New Reporter API (https://github.com/powsybl/powsybl-core/issues/2191).
 - Dynamic security analysis.
-- Support of range actions (phase tap chnager, hvdc and injection) for powsybl-open-rao.  
+- Support of range actions (phase tap changer, hvdc and injection) for powsybl-open-rao.  
 
 ## Conversions
 - New updated export API.
@@ -63,12 +63,14 @@ D. Brown suggested several ideas:
 - CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
 
 ### New version of XIIDM/JIIDM
-- Generic zone modeling in IIDM (version 1.13) for control area and automation systems.
+- Generic area modeling in IIDM (version 1.13) for control area and automation systems.
 - New automaton systems in IIDM (version 1.13).
-- New HVDC modeling for CGMES needs (version ?).
+- New HVDC modeling for CGMES needs (version ?) - e.g. bipoles, DC grid with metallic ground return.
 - Improve binary JIIDM import (beta feature right now).
 - Topology network modification for long-term studies.
 - Add a check on minQ and maxQ for reactive capability curve in IIDM (version ?)
+- Power Transfer Corridor model (version ?)
+- TCSC model (version ?)
 
 ## Refactoring
 - Delete the `action` module, replaced by operator strategies.
@@ -82,6 +84,13 @@ D. Brown suggested several ideas:
 - Fast restart for AI (https://github.com/powsybl/powsybl-open-loadflow/issues/949).
 - Support of new limit reduction API in security analysis.
 - Support of limit violation filter in security analysis.
+- Refactor DC sensitivity analysis to extract a fast DC N-k computation engine
+- Add a new fast DC security analysis using the fast DC N-k computation engine
+- Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
+- Area Interchange Control in OuterLoop (requires powsybl-core Generic Area Model)
+- GLSK slack distribution & Area Interchange Control (requires iIDM update)
+- Fast Decoupled AC Newton-Raphson (subject to project needs & timing)
+- Improved HVDC & TCSC simulation & actions/operator strategies (subject to project needs & timing)
 
 ## powsybl-diagram
 - [network-area diagram] Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed
