@@ -57,7 +57,7 @@ D. Brown suggested several ideas:
 - New updated export API.
 - PowerFactory: updated export.
 - PowerFactory: management of line segments.
-- PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end. 
+- PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
 - Matpower: support of DC lines.
 - PSSE: support of node/breaker topology.
 - CGMES: updated import with SSH and TP only.
