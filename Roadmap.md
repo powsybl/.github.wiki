@@ -57,6 +57,7 @@ D. Brown suggested several ideas:
 - New updated export API.
 - PowerFactory: updated export.
 - PowerFactory: management of line segments.
+- PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end. 
 - Matpower: support of DC lines.
 - PSSE: support of node/breaker topology.
 - CGMES: updated import with SSH and TP only.
@@ -77,7 +78,7 @@ D. Brown suggested several ideas:
 ## Refactoring
 - Delete the `action` module, replaced by operator strategies.
 - CGMES export (rely on properties).
-- CGMES import/export unit tests (CI performance issue).
+- CGMES import/export unit tests (to avoid CI performance issue).
 
 ## powsybl-open-loadflow
 - Support of operator strategies in contingency context none (preventive operator strategy).
