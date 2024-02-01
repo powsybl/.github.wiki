@@ -32,7 +32,7 @@ Meeting with Dan Brown (LFE) - 29/01/2024
 
 D. Brown will be able to advertise the xwiki when it is ready.
 
-The LFE website will be update with a video shot during the last LF Energy summit and featuring N.Omont.
+The LFE website will be updated with a video shot during the last LF Energy summit and featuring N.Omont.
 
 ### Possible activities to raise awareness around PowSyBl
 
