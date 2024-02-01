@@ -7,7 +7,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Update website.
 - POC based on [xwiki](https://xwiki.com/en/).
 
-## LFE security audit --> independent training
+## LFE security audit (March 2024)--> independent training
 - https://training.linuxfoundation.org/training/developing-secure-software-lfd121/ (in English, open)
 - ... other available resources?
 
