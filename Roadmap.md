@@ -104,6 +104,7 @@ D. Brown suggested several ideas:
 - [network-area diagram] Represent subnetworks
 - [network-area-diagram] Use full X, Y coordinates as a layout (expected by end users, by mid-2024 if possible)
 - [network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
+- [network-area diagram] Implement Jupyter widgets (not discussed during the 01/02/24 meeting, added afterwards)
 - [single-line diagram] Allow the display of ground disconnectors --> available in v4.2.0!
 - [single-line diagram] Draw multi-substation graph with a matrix layout --> beta feature in v4.2.0 for users to test out!
 - [single-line diagram] Improve the bus connection bug fix
