@@ -65,9 +65,9 @@ D. Brown suggested several ideas:
 - CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
 
 ### New version of XIIDM/JIIDM
-- Generic area modeling in IIDM (version 1.13) for control area and automation systems.
+- Generic area modeling in IIDM (version 1.13) for control area and automation systems (https://github.com/powsybl/powsybl-core/issues/2883).
 - New automaton systems in IIDM (version 1.13).
-- GLSKs in IIDM (version ?, requires first Generic area modeling in IIDM).
+- GLSKs in IIDM (version ?, requires first Generic area modeling in IIDM above). (https://github.com/powsybl/powsybl-core/issues/2884)
 - New HVDC modeling for CGMES needs (version ?) - e.g. bipoles, DC grid with metallic ground return.
 - Improve binary JIIDM import (beta feature right now).
 - Topology network modification for long-term studies.
