@@ -68,16 +68,16 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Improved HVDC & TCSC simulation & actions/operator strategies (subject to project needs & timing)
 
 ## powsybl-diagram
-- [network-area diagram] Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed
+- [Expected 2024.1.0][network-area diagram] Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed
 - [network-area diagram] Display power generation and power consumption by voltage level 
 - [network-area diagram] Represent subnetworks
-- [network-area-diagram] Use full X, Y coordinates as a layout (expected by end users, by mid-2024 if possible)
-- [network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
+- [Expected 2024.2.0][network-area-diagram] Use full X, Y coordinates as a layout (expected by end users, by mid-2024 if possible)
+- [Expected 2024.2.0][network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
 - [network-area diagram] Implement Jupyter widgets (not discussed during the 01/02/24 meeting, added afterwards)
-- [single-line diagram] Allow the display of ground disconnectors --> available in v4.2.0!
-- [single-line diagram] Draw multi-substation graph with a matrix layout --> beta feature in v4.2.0 for users to test out!
+- [2024.0.0][single-line diagram] Allow the display of ground disconnectors
+- [2024.0.0][single-line diagram] Draw multi-substation graph with a matrix layout (beta feature for users to test out)
 - [single-line diagram] Improve the bus connection bug fix
-- [single-line diagram] Absorb technical debt and improve documentation
+- [Expected 2024.1.0][single-line diagram] Absorb technical debt and improve documentation
 - [pypowsybl][powsybl-diagram] Allow better diagram customization for pypowsybl users
 
 ## powsybl-dynawo
