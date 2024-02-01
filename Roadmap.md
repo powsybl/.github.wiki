@@ -7,42 +7,12 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Update website.
 - POC based on [xwiki](https://xwiki.com/en/).
 
-## Security
-
-### LFE audit
-
-Audit paid for by the LFE
-
-Decision on schedule to be made and communicated to J. Mertic: 
-- After the RAO has been migrated (DONE)
-- After the whole team has followed some basic training on this topic (TO DO)
-
-**Does March 2024 seem to be ok ?**
-
-### Independent training
-- [Openclassrooms training](https://openclassrooms.com/fr/courses/1761931-securisez-vos-applications) here (in French): general knowledge about security
-- [Percipio platform](https://rte.percipio.com/) (Rte internal): several short modules (~30mn) about security
+## LFE security audit --> independent training
 - https://training.linuxfoundation.org/training/developing-secure-software-lfd121/ (in English, open)
 - ... other available resources?
 
 ## Raising awareness around PowSyBl
-
-Meeting with Dan Brown (LFE) - 29/01/2024
-
-### General news
-
-D. Brown will be able to advertise the xwiki when it is ready.
-
-The LFE website will be updated with a video shot during the last LF Energy summit and featuring N.Omont.
-
-### Possible activities to raise awareness around PowSyBl
-
-D. Brown suggested several ideas:
 - A 1h-long **webinar** (already done by other LFE projects) --> April "at the earliest"
-- A **meet-up** event (heavy organization)
-- Real-world **use cases** (with permission of end users)
-- **Speaking proposals** in conferences
-- **High-level topic** linked to PowSyBl
 
 ## powsybl-core
 
