@@ -22,6 +22,7 @@ Decision on schedule to be made and communicated to J. Mertic:
 ### Independent training
 - [Openclassrooms training](https://openclassrooms.com/fr/courses/1761931-securisez-vos-applications) here (in French): general knowledge about security
 - [Percipio platform](https://rte.percipio.com/) (Rte internal): several short modules (~30mn) about security
+- https://training.linuxfoundation.org/training/developing-secure-software-lfd121/ (in English, open)
 - ... other available resources?
 
 ## Raising awareness around PowSyBl
