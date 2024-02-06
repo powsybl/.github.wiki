@@ -73,10 +73,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.2.0][network-area diagram] Represent subnetworks
 - [Expected 2024.1.0][network-area-diagram] Use full X, Y coordinates as a layout (expected by end users, by mid-2024 if possible)
 - [Expected 2024.3.0][network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
-- [2024.0.0][single-line diagram] Allow the display of ground disconnectors
-- [2024.0.0][single-line diagram] Draw multi-substation graph with a matrix layout (beta feature for users to test out)
 - [single-line diagram] Improve the bus connection bug fix
-- [Expected 2024.1.0][single-line diagram] Absorb technical debt and improve documentation
+- [Expected 2024.1.0][single-line diagram] Absorb part of the technical debt and improve documentation
 - [pypowsybl][powsybl-diagram] Allow better diagram customization for pypowsybl users
 
 ## powsybl-dynawo
