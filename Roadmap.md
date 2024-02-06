@@ -69,11 +69,10 @@ New version of XIIDM/JIIDM expected for the June release train.
 
 ## powsybl-diagram
 - [Expected 2024.1.0][network-area diagram] Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed
-- [network-area diagram] Display power generation and power consumption by voltage level 
-- [network-area diagram] Represent subnetworks
+- [Expected 2024.2.0][network-area diagram] Display power generation and power consumption by voltage level 
+- [Expected 2024.2.0][network-area diagram] Represent subnetworks
 - [Expected 2024.1.0][network-area-diagram] Use full X, Y coordinates as a layout (expected by end users, by mid-2024 if possible)
-- [Expected 2024.2.0][network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
-- [network-area diagram] Implement Jupyter widgets (not discussed during the 01/02/24 meeting, added afterwards)
+- [Expected 2024.3.0][network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
 - [2024.0.0][single-line diagram] Allow the display of ground disconnectors
 - [2024.0.0][single-line diagram] Draw multi-substation graph with a matrix layout (beta feature for users to test out)
 - [single-line diagram] Improve the bus connection bug fix
@@ -94,4 +93,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 ## pypowsbl
 - C++ refactoring.
 - [Expected 2024.3.0] Run open-rao.
+- Implement SLD Jupyter widgets (pan, zoom, explore...) (not discussed during the 01/02/24 meeting, added afterwards)
+- Implement NAD Jupyter widgets (pan, zoom, explore...) (not discussed during the 01/02/24 meeting, added afterwards)
+
+
 
