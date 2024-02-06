@@ -71,7 +71,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.1.0][network-area diagram] Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed
 - [network-area diagram] Display power generation and power consumption by voltage level 
 - [network-area diagram] Represent subnetworks
-- [Expected 2024.2.0][network-area-diagram] Use full X, Y coordinates as a layout (expected by end users, by mid-2024 if possible)
+- [Expected 2024.1.0][network-area-diagram] Use full X, Y coordinates as a layout (expected by end users, by mid-2024 if possible)
 - [Expected 2024.2.0][network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
 - [network-area diagram] Implement Jupyter widgets (not discussed during the 01/02/24 meeting, added afterwards)
 - [2024.0.0][single-line diagram] Allow the display of ground disconnectors
