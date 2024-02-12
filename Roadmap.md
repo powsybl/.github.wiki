@@ -24,7 +24,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.1.0] Dynamic security analysis.
 - [Expected 2024.2.0] Support of range actions (phase tap changer, hvdc and injection) for powsybl-open-rao.  
 
-## Conversions
+### Conversions
 - New updated export API.
 - PowerFactory: updated export.
 - PowerFactory: management of line segments.
@@ -46,7 +46,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - TCSC model (version ?)
 - Limits: TATL dependent on pre-contingency loading (version ?)
 
-## Refactoring
+### Refactoring
 - [Expected 2024.1.0] Delete the `action` module, replaced by operator strategies.
 - CGMES export (rely on properties).
 - CGMES import/export unit tests (to avoid CI performance issue).
