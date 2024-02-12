@@ -37,7 +37,6 @@ New version of XIIDM/JIIDM expected for the June release train.
 ### New version of XIIDM/JIIDM
 - [Expected 2024.2.0, iidm 1.13] Generic area modeling for control area and automation systems (https://github.com/powsybl/powsybl-core/issues/2883).
 - [Expected 2024.2.0, iidm 1.13] New automaton systems.
-- GLSKs in IIDM (version ?, requires first Generic area modeling in IIDM above). (https://github.com/powsybl/powsybl-core/issues/2884)
 - New HVDC modeling for CGMES needs (version ?) - e.g. bipoles, DC grid with metallic ground return.
 - [Expected 2024.1.0] Improve binary JIIDM import (beta feature right now).
 - Topology network modification for long-term studies.
@@ -45,6 +44,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Power Transfer Corridor model (version ?)
 - TCSC model (version ?)
 - Limits: TATL dependent on pre-contingency loading (version ?)
+- dropped following February 1st, 2024 TSC meeting: ~GLSKs in IIDM (version ?, requires first Generic area modeling in IIDM above). (https://github.com/powsybl/powsybl-core/issues/2884)~ 
 
 ### Refactoring
 - [Expected 2024.1.0] Delete the `action` module, replaced by operator strategies.
@@ -61,9 +61,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Refactor DC sensitivity analysis to extract a fast DC N-k computation engine
 - Add a new fast DC security analysis using the fast DC N-k computation engine
 - Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
-- Area Interchange Control in OuterLoop (requires powsybl-core Generic Area Model)
-- Area Interchange Control using GLSKs (requires powsybl-core Generic Area Model & GLSKs)
-- GLSK slack distribution & Area Interchange Control (requires iIDM update)
+- Area Interchange Control in OuterLoop (https://github.com/powsybl/powsybl-open-loadflow/issues/978, requires powsybl-core Generic Area Model)
+- Plugin mecanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
 - Fast Decoupled AC Newton-Raphson (subject to project needs & timing)
 - Improved HVDC & TCSC simulation & actions/operator strategies (subject to project needs & timing)
 
