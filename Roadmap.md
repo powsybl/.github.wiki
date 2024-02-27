@@ -87,7 +87,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.1.0] Move to powsybl-core contingencies.
 - [Expected 2024.2.0] Move to powsybl-core actions.
 
-## pypowsbl
+## pypowsybl
 - C++ refactoring.
 - [Expected 2024.3.0] Run open-rao.
 - Implement SLD Jupyter widgets (pan, zoom, explore...) (not discussed during the 01/02/24 meeting, added afterwards)
