@@ -41,13 +41,13 @@ New version of XIIDM/JIIDM expected for the June release train.
 ### New version of XIIDM/JIIDM
 - [Expected 2024.2.0, iidm 1.13] Generic area modeling for control area and automation systems (https://github.com/powsybl/powsybl-core/issues/2883).
 - [Expected 2024.2.0, iidm 1.13] New automaton systems.
-- New HVDC modeling for CGMES needs (version ?) - e.g. bipoles, DC grid with metallic ground return.
 - [Expected 2024.1.0] Improve binary JIIDM import (beta feature right now).
 - Topology network modification for long-term studies.
 - [Expected 2024.2.0, iidm 1.13] Add a check on minQ and maxQ for reactive capability curve in IIDM (version ?)
-- Power Transfer Corridor model (version ?)
-- TCSC model (version ?)
-- Limits: TATL dependent on pre-contingency loading (version ?)
+- [Expected 2025+] New HVDC modeling for CGMES needs - e.g. bipoles, DC grid with metallic ground return.
+- [Expected 2025+] Power Transfer Corridor model
+- [Expected 2025+] TCSC model
+- [Expected 2025+] Limits: TATL dependent on pre-contingency loading
 - dropped following February 1st, 2024 TSC meeting: ~GLSKs in IIDM (version ?, requires first Generic area modeling in IIDM above). (https://github.com/powsybl/powsybl-core/issues/2884)~ 
 
 ### Refactoring
@@ -65,10 +65,10 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Refactor DC sensitivity analysis to extract a fast DC N-k computation engine
 - Add a new fast DC security analysis using the fast DC N-k computation engine
 - Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
-- Area Interchange Control in OuterLoop (https://github.com/powsybl/powsybl-open-loadflow/issues/978, requires powsybl-core Generic Area Model)
-- Plugin mecanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
-- Fast Decoupled AC Newton-Raphson (subject to project needs & timing)
-- Improved HVDC & TCSC simulation & actions/operator strategies (subject to project needs & timing)
+- [Expected 2024.3.0] Area Interchange Control in OuterLoop (https://github.com/powsybl/powsybl-open-loadflow/issues/978, requires powsybl-core Generic Area Model)
+- [Expected 2024.4.0] Plugin mecanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
+- [Expected 2025+] Fast Decoupled AC Newton-Raphson
+- [Expected 2025+] Improved HVDC & TCSC simulation & actions/operator strategies
 
 ## powsybl-diagram
 - [Expected 2024.1.0][network-area diagram] Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed
@@ -86,6 +86,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Passing iidm objects instead of ids to build the mapping (ids can still be passed).
 
 ## powsybl-entsoe
+- [Expected 2024.4.0] open-loadflow GLSK balance adjustment plugin (https://github.com/powsybl/powsybl-entsoe/issues/137)
 
 ## powsybl-open-rao
 - [Expected 2024.1.0] Move to powsybl-core contingencies.
@@ -96,6 +97,3 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.3.0] Run open-rao.
 - Implement SLD Jupyter widgets (pan, zoom, explore...) (not discussed during the 01/02/24 meeting, added afterwards)
 - Implement NAD Jupyter widgets (pan, zoom, explore...) (not discussed during the 01/02/24 meeting, added afterwards)
-
-
-
