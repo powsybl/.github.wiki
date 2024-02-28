@@ -42,6 +42,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.2.0, iidm 1.13] Generic area modeling for control area and automation systems (https://github.com/powsybl/powsybl-core/issues/2883).
 - [Expected 2024.2.0, iidm 1.13] New automaton systems.
 - [Expected 2024.2.0, iidm 1.13] Several extensions of the same class for the same extendable.
+- [Expected 2024.2.0, iidm 1.13] Generator type for condensers.
 - [Expected 2024.1.0] Improve binary JIIDM import (beta feature right now).
 - Topology network modification for long-term studies.
 - [Expected 2024.2.0, iidm 1.13] Add a check on minQ and maxQ for reactive capability curve in IIDM (version ?)
@@ -49,7 +50,6 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2025+] Power Transfer Corridor model
 - [Expected 2025+] TCSC model
 - [Expected 2025+] Limits: TATL dependent on pre-contingency loading
-- dropped following February 1st, 2024 TSC meeting: ~GLSKs in IIDM (version ?, requires first Generic area modeling in IIDM above). (https://github.com/powsybl/powsybl-core/issues/2884)~ 
 
 ### Refactoring
 - [Expected 2024.1.0] Move `action` module (https://github.com/powsybl/powsybl-core/issues/2913).
