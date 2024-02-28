@@ -22,6 +22,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Security analysis with multi loadflow providers.
 - [Expected 2024.1.0] New Reporter API (https://github.com/powsybl/powsybl-core/issues/2191).
 - [Expected 2024.1.0] Dynamic security analysis.
+- [Excepted 2024.1.0] Dangling line action and shunt compensator regulation action.
+- [Expected 2024.1.0 or 2024.2.0] toModification method for remedial actions.
 - [Expected 2024.2.0] Support of range actions (phase tap changer, hvdc and injection) for powsybl-open-rao.  
 
 ### Conversions
@@ -33,6 +35,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - PSSE: support of node/breaker topology.
 - CGMES: updated import with SSH and TP only.
 - CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
+- [Expected 2024.1.0] CGMES metadata extension refactoring (compatibility?).
+- [Expected 2024.1.0] CGMES tie line export in two AC line segment. 
 
 ### New version of XIIDM/JIIDM
 - [Expected 2024.2.0, iidm 1.13] Generic area modeling for control area and automation systems (https://github.com/powsybl/powsybl-core/issues/2883).
@@ -47,7 +51,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - dropped following February 1st, 2024 TSC meeting: ~GLSKs in IIDM (version ?, requires first Generic area modeling in IIDM above). (https://github.com/powsybl/powsybl-core/issues/2884)~ 
 
 ### Refactoring
-- [Expected 2024.1.0] Delete the `action` module, replaced by operator strategies.
+- [Expected 2024.1.0] Move `action` module (https://github.com/powsybl/powsybl-core/issues/2913).
 - CGMES export (rely on properties).
 - CGMES import/export unit tests (to avoid CI performance issue).
 
@@ -56,8 +60,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Multi synchronous component security analysis.
 - Improve performances of incremental graph connectivity for security analysis with operator strategies.
 - [Expected 2024.1.0] Fast restart for AI (https://github.com/powsybl/powsybl-open-loadflow/issues/949).
-- Support of new limit reduction API in security analysis.
-- [Expected 2024.1.0] Support of limit violation filter in security analysis.
+- [Expected 2024.2.0] Support of new limit reduction API in security analysis.
+- [Expected 2024.2.0] Support of limit violation filter in security analysis.
 - Refactor DC sensitivity analysis to extract a fast DC N-k computation engine
 - Add a new fast DC security analysis using the fast DC N-k computation engine
 - Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
