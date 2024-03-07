@@ -37,6 +37,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
 - [Expected 2024.1.0] CGMES metadata extension refactoring (compatibility?).
 - [Expected 2024.1.0] CGMES tie line export in two AC line segment. 
+- [Expected 2024.2.0] CGMES export of active and reactive power regulating controls. 
+
 
 ### New version of XIIDM/JIIDM
 - [Expected 2024.2.0, iidm 1.13] Generic area modeling for control area and automation systems (https://github.com/powsybl/powsybl-core/issues/2883).
