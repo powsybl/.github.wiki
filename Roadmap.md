@@ -65,7 +65,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.1.0] Fast restart for AI (https://github.com/powsybl/powsybl-open-loadflow/issues/949).
 - [Expected 2024.2.0] Support of new limit reduction API in security analysis.
 - [Expected 2024.2.0] Support of limit violation filter in security analysis.
-- Refactor DC sensitivity analysis to extract a fast DC N-k computation engine
+- [Expected 2024.2.0] Refactor DC sensitivity analysis to extract a fast DC N-k computation engine
 - Add a new fast DC security analysis using the fast DC N-k computation engine
 - Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
 - [Expected 2024.3.0] Area Interchange Control in OuterLoop (https://github.com/powsybl/powsybl-open-loadflow/issues/978, requires powsybl-core Generic Area Model)
