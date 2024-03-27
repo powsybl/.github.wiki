@@ -17,37 +17,41 @@ New version of XIIDM/JIIDM expected for the June release train.
 ## powsybl-core
 
 ### APIs
-- [Expected 2024.1.0] Limit reduction API for security analysis (https://github.com/powsybl/powsybl-core/issues/2751).
+- [2024.1.0] Limit reduction API for security analysis (https://github.com/powsybl/powsybl-core/issues/2751).
 - Security analysis results with connected and disconnected elements (linked to automation system tripping).
 - Security analysis with multi loadflow providers.
-- [Expected 2024.1.0] New Reporter API (https://github.com/powsybl/powsybl-core/issues/2191).
-- [Expected 2024.1.0] Dynamic security analysis.
-- [Excepted 2024.1.0] Dangling line action and shunt compensator regulation action.
-- [Expected 2024.1.0 or 2024.2.0] toModification method for remedial actions.
-- [Expected 2024.2.0] Support of range actions (phase tap changer, hvdc and injection) for powsybl-open-rao.  
+- [2024.1.0] New Reporter API (https://github.com/powsybl/powsybl-core/issues/2191).
+- [Excepted 2024.1.0] Dangling line action.
+- [Expected 2024.2.0] Dynamic security analysis.
+- [Excepted 2024.2.0] Shunt compensator regulation action.
+- [Expected 2024.2.0] toModification method for remedial actions.
+- [Expected 2024.2.0] Dry run for network modifications.
+- [Expected 2024.2.0] Contingency context specific with a list of contingency ids.
+- [Expected 2024.3.0] Support of range actions (phase tap changer, hvdc and injection) for powsybl-open-rao.  
 
 ### Conversions
 - New updated export API.
 - PowerFactory: updated export.
 - PowerFactory: management of line segments.
 - PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
-- [Expected 2024.1.0] Matpower: support of DC lines.
+- [Expected 2024.2.0] Matpower: support of DC lines.
 - PSSE: support of node/breaker topology.
 - CGMES: updated import with SSH and TP only.
 - CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
-- [Expected 2024.1.0] CGMES metadata extension refactoring (compatibility?).
+- [Expected 2024.1.0] New CGMES metadata extension (no compatibility).
 - [Expected 2024.1.0] CGMES tie line export in two AC line segment. 
-- [Expected 2024.2.0] CGMES export of active and reactive power regulating controls. 
+- [Expected 2024.2.0] CGMES export of active and reactive power regulating controls.
+- [Expected 2024.3.0] CGMES import at EQUIPMENT level.
 
 
 ### New version of XIIDM/JIIDM
 - [Expected 2024.2.0, iidm 1.13] Generic area modeling for control area and automation systems (https://github.com/powsybl/powsybl-core/issues/2883).
-- [Expected 2024.2.0, iidm 1.13] New automaton systems.
+- [iidm 1.14] New automaton systems.
 - [Expected 2024.2.0, iidm 1.13] Several extensions of the same class for the same extendable.
 - [Expected 2024.2.0, iidm 1.13] Generator type for condensers.
-- [Expected 2024.1.0] Improve binary JIIDM import (beta feature right now).
+- [Expected 2024.2.0] Improve binary JIIDM import (beta feature right now).
 - Topology network modification for long-term studies.
-- [Expected 2024.2.0, iidm 1.13] Add a check on minQ and maxQ for reactive capability curve in IIDM (version ?)
+- [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM.
 - [Expected 2025+] New HVDC modeling for CGMES needs - e.g. bipoles, DC grid with metallic ground return.
 - [Expected 2025+] Power Transfer Corridor model
 - [Expected 2025+] TCSC model
@@ -64,7 +68,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Improve performances of incremental graph connectivity for security analysis with operator strategies.
 - [Expected 2024.1.0] Fast restart for AI (https://github.com/powsybl/powsybl-open-loadflow/issues/949).
 - [Expected 2024.2.0] Support of new limit reduction API in security analysis.
-- [Expected 2024.2.0] Support of limit violation filter in security analysis.
+- ~~[Expected 2024.2.0] Support of limit violation filter in security analysis.~~
 - [Expected 2024.2.0] Refactor DC sensitivity analysis to extract a fast DC N-k computation engine
 - Add a new fast DC security analysis using the fast DC N-k computation engine
 - Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
