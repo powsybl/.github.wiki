@@ -81,13 +81,13 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2025+] Improved HVDC & TCSC simulation & actions/operator strategies
 
 ## powsybl-diagram
-- [Expected 2024.1.0][network-area diagram] Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed
+- [Expected 2024.1.0][network-area-diagram] Use full X, Y coordinates as a layout --> open PRs to be reviewed
+- [Expected 2024.1.0][single-line diagram] Absorb part of the technical debt and improve documentation
+- [Expected 2024.2.0][network-area diagram] Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed
 - [Expected 2024.2.0][network-area diagram] Display power generation and power consumption by voltage level 
 - [Expected 2024.2.0][network-area diagram] Represent subnetworks
-- [Expected 2024.1.0][network-area-diagram] Use full X, Y coordinates as a layout (expected by end users, by mid-2024 if possible)
 - [Expected 2024.3.0][network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
 - [single-line diagram] Improve the bus connection bug fix
-- [Expected 2024.1.0][single-line diagram] Absorb part of the technical debt and improve documentation
 - [pypowsybl][powsybl-diagram] Allow better diagram customization for pypowsybl users
 
 ## powsybl-dynawo
