@@ -5,14 +5,14 @@ New version of XIIDM/JIIDM expected for the June release train.
 ## Documentation
 - Improve all README files and add a README for the organization.
 - Update website.
-- POC based on [xwiki](https://xwiki.com/en/).
+- readthedocs --> document while coding
 
 ## LFE security audit (March 2024)--> independent training
 - https://training.linuxfoundation.org/training/developing-secure-software-lfd121/ (in English, open)
 - ... other available resources?
 
 ## Raising awareness around PowSyBl
-- A 1h-long **webinar** (already done by other LFE projects) --> April "at the earliest"
+- A 1h-long **webinar** (already done by other LFE projects) --> 3rd June, 5pm (CET) ! Join [here](https://community.linuxfoundation.org/events/details/lfhq-lf-energy-presents-electrical-grid-modelling-and-simulation-through-powsybl-a-hands-on-approach/)
 
 ## powsybl-core
 
@@ -81,8 +81,6 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2025+] Improved HVDC & TCSC simulation & actions/operator strategies
 
 ## powsybl-diagram
-- [Expected 2024.1.0][network-area-diagram] Use full X, Y coordinates as a layout --> open PRs to be reviewed
-- [Expected 2024.1.0][single-line diagram] Refactoring and improve documentation
 - [Expected 2024.2.0][network-area diagram] Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed
 - [Expected 2024.2.0][network-area diagram] Display power generation and power consumption by voltage level 
 - [Expected 2024.2.0][network-area diagram] Represent subnetworks
