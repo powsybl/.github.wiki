@@ -21,7 +21,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - Security analysis results with connected and disconnected elements (linked to automation system tripping).
 - Security analysis with multi loadflow providers.
 - [2024.1.0] New Reporter API (https://github.com/powsybl/powsybl-core/issues/2191).
-- [Excepted 2024.1.0] Dangling line action.
+- [2024.1.0] Dangling line action.
 - [Expected 2024.2.0] Dynamic security analysis.
 - [Excepted 2024.2.0] Shunt compensator regulation action.
 - [Expected 2024.2.0] toModification method for remedial actions.
@@ -38,8 +38,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - PSSE: support of node/breaker topology.
 - CGMES: updated import with SSH and TP only.
 - CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
-- [Expected 2024.1.0] New CGMES metadata extension (no compatibility).
-- [Expected 2024.1.0] CGMES tie line export in two AC line segment. 
+- [2024.1.0] New CGMES metadata extension (no compatibility).
+- [2024.1.0] CGMES tie line export in two AC line segment. 
 - [Expected 2024.2.0] CGMES export of active and reactive power regulating controls.
 - [Expected 2024.3.0] CGMES import at EQUIPMENT level.
 
@@ -47,6 +47,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 ### New version of XIIDM/JIIDM
 - [Expected 2024.2.0, iidm 1.13] Generic area modeling for control area and automation systems (https://github.com/powsybl/powsybl-core/issues/2883).
 - [iidm 1.14] New automaton systems.
+- [Expected 2024.2.0, iidm 1.13] Solved tap position and solved section count.
 - [Expected 2024.2.0, iidm 1.13] Several extensions of the same class for the same extendable.
 - [Expected 2024.2.0, iidm 1.13] Generator type for condensers.
 - [Expected 2024.2.0] Improve binary JIIDM import (beta feature right now).
@@ -58,7 +59,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2025+] Limits: TATL dependent on pre-contingency loading
 
 ### Refactoring
-- [Expected 2024.1.0] Move `action` module (https://github.com/powsybl/powsybl-core/issues/2913).
+- [2024.1.0] Move `action` module (https://github.com/powsybl/powsybl-core/issues/2913).
 - CGMES export (rely on properties).
 - CGMES import/export unit tests (to avoid CI performance issue).
 
@@ -97,7 +98,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.4.0] open-loadflow GLSK balance adjustment plugin (https://github.com/powsybl/powsybl-entsoe/issues/137)
 
 ## powsybl-open-rao
-- [Expected 2024.1.0] Move to powsybl-core contingencies.
+- [2024.1.0] Move to powsybl-core contingencies.
 - [Expected 2024.2.0] Move to powsybl-core actions.
 
 ## pypowsybl
