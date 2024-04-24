@@ -12,7 +12,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - ... other available resources?
 
 ## Raising awareness around PowSyBl
-- A 1h-long **webinar** (already done by other LFE projects) --> 3rd June, 5pm (CET) ! Join [here](https://community.linuxfoundation.org/events/details/lfhq-lf-energy-presents-electrical-grid-modelling-and-simulation-through-powsybl-a-hands-on-approach/)
+- A 1h30-long **webinar** (already done by other LFE projects) --> 3rd June, 5pm (CET) ! Join [here](https://community.linuxfoundation.org/events/details/lfhq-lf-energy-presents-electrical-grid-modelling-and-simulation-through-powsybl-a-hands-on-approach/)
 
 ## powsybl-core
 
