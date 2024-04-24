@@ -5,7 +5,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 ## Documentation
 - Improve all README files and add a README for the organization.
 - Update website.
-- readthedocs --> document while coding
+- readthedocs vs xwiki : 2 POC in parallel
 
 ## LFE security audit (March 2024)--> independent training
 - https://training.linuxfoundation.org/training/developing-secure-software-lfd121/ (in English, open)
