@@ -73,8 +73,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.2.0] Refactor DC sensitivity analysis to extract a fast DC N-k computation engine
 - Add a new fast DC security analysis using the fast DC N-k computation engine
 - Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
-- [Expected 2024.2.0 - best effort] LoadFlowResult: report NO_CALCULATION component status
-- [Expected 2024.2.0 - best effort] LoadFlowResult: report component StatusText
+- [Expected 2024.2.0] LoadFlowResult: report NO_CALCULATION component status (https://github.com/powsybl/powsybl-open-loadflow/pull/919)
+- [Expected 2024.2.0] LoadFlowResult: report component StatusText (https://github.com/powsybl/powsybl-open-loadflow/pull/1023)
 - [Expected 2024.2.0 - best effort] LoadFlowResult: report per-component and global Metrics
 - [Expected 2024.3.0] Area Interchange Control in OuterLoop (https://github.com/powsybl/powsybl-open-loadflow/issues/978, requires powsybl-core Generic Area Model)
 - [Expected 2024.4.0] Plugin mecanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
