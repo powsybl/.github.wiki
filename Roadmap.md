@@ -28,6 +28,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.2.0] Dry run for network modifications.
 - [Expected 2024.2.0] Contingency context specific with a list of contingency ids.
 - [Expected 2024.2.0] Security analysis runner parameters (https://github.com/powsybl/powsybl-core/pull/3017)
+- [Expected 2024.2.0] Reporter API improvements (https://github.com/powsybl/powsybl-core/pull/3011).
 - [Expected 2024.3.0] Support of range actions (phase tap changer, hvdc and injection) for powsybl-open-rao.  
 
 ### Conversions
@@ -94,7 +95,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 ## powsybl-dynawo
 - Evaluating and analyzing performance on a real network.
 - [Expected 2024.2.0] Adding dynamic security analysis implementation through a new API in powsybl-core.
-- Passing iidm objects instead of ids to build the mapping (ids can still be passed).
+- [Expected 2024.2.0] Adding a new dynamic model provider given a json group mapping format (https://github.com/powsybl/powsybl-dynawo/pull/349).
 
 ## powsybl-entsoe
 - [Expected 2024.4.0] open-loadflow GLSK balance adjustment plugin (https://github.com/powsybl/powsybl-entsoe/issues/137)
