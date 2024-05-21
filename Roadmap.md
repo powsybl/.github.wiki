@@ -28,7 +28,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.2.0] Dry run for network modifications.
 - [Expected 2024.2.0] Contingency context specific with a list of contingency ids.
 - [Expected 2024.2.0] Security analysis runner parameters (https://github.com/powsybl/powsybl-core/pull/3017)
-- [Expected 2024.2.0] Reporter API improvements (https://github.com/powsybl/powsybl-core/pull/3011).
+- [Expected 2024.2.0] Reporter API improvements (V2.1: https://github.com/powsybl/powsybl-core/pull/3011).
 - [Expected 2024.3.0] Support of range actions (phase tap changer, hvdc and injection) for powsybl-open-rao.  
 
 ### Conversions
