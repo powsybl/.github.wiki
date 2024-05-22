@@ -85,6 +85,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2025+] Improved HVDC & TCSC simulation & actions/operator strategies
 
 ## powsybl-diagram
+- [2024.1.0][single-line diagram] Refactoring and improve documentation
+- [2024.1.0][network-area-diagram] Use full X, Y coordinates as a layout
 - [Expected 2024.2.0][network-area diagram] Display power generation and power consumption by voltage level 
 - [Expected 2024.3.0][network-area diagram] Performance evaluation:
 
