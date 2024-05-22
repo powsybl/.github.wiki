@@ -23,20 +23,18 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [2024.1.0] New Reporter API (https://github.com/powsybl/powsybl-core/issues/2191).
 - [2024.1.0] Dangling line action.
 - [Expected 2024.2.0] Dynamic security analysis.
-- [Excepted 2024.3.0] Shunt compensator regulation action.
 - [Expected 2024.2.0] toModification method for remedial actions.
 - [Expected 2024.2.0] Dry run for network modifications.
 - [Expected 2024.2.0] Contingency context specific with a list of contingency ids.
 - [Expected 2024.2.0] Security analysis runner parameters (https://github.com/powsybl/powsybl-core/pull/3017)
 - [Expected 2024.2.0] Reporter API improvements (V2.1: https://github.com/powsybl/powsybl-core/pull/3011).
+- [Excepted 2024.3.0] Shunt compensator regulation action.
 - [Expected 2024.3.0] Support of range actions (phase tap changer, hvdc and injection) for powsybl-open-rao.  
 
 ### Conversions
-- [Expected 2024.4.0] New updated export API.
 - PowerFactory: updated export.
 - PowerFactory: management of line segments.
 - PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
-- [Expected 2024.2.0] Matpower: support of DC lines.
 - PSSE: support of node/breaker topology.
 - PSSE: first version of a full export.
 - CGMES: updated import with SSH and TP only.
@@ -44,17 +42,19 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [2024.1.0] New CGMES metadata extension (no compatibility).
 - [2024.1.0] CGMES tie line export in two AC line segment. 
 - [Expected 2024.2.0] CGMES export of active and reactive power regulating controls.
+- [Expected 2024.2.0] Matpower: support of DC lines.
 - [Expected 2024.3.0] CGMES import at EQUIPMENT level.
+- [Expected 2024.4.0] New updated export API.
 
 
 ### New version of XIIDM/JIIDM
 - [Expected 2024.2.0, iidm 1.13] Generic area modeling for control area and automation systems (https://github.com/powsybl/powsybl-core/issues/2883).
-- [iidm 1.14] New automaton systems.
 - [Expected 2024.2.0, iidm 1.13] Solved tap position and solved section count.
-- [iidm 1.14] Several extensions of the same class for the same extendable.
 - [Expected 2024.2.0, iidm 1.13] Generator type for condensers.
 - [Expected 2024.3.0] Improve binary JIIDM import (beta feature right now).
 - Topology network modification for long-term studies.
+- [iidm 1.14] Several extensions of the same class for the same extendable.
+- [iidm 1.14] New automaton systems.
 - [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM.
 - [iidm 1.14] Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers). 
 - [Expected 2025+] New HVDC modeling for CGMES needs - e.g. bipoles, DC grid with metallic ground return.
