@@ -18,8 +18,6 @@ New version of XIIDM/JIIDM expected for the June release train.
 
 ### APIs
 - [2024.1.0] Limit reduction API for security analysis (https://github.com/powsybl/powsybl-core/issues/2751).
-- Security analysis results with connected and disconnected elements (linked to automation system tripping).
-- Security analysis with multi loadflow providers.
 - [2024.1.0] New Reporter API (https://github.com/powsybl/powsybl-core/issues/2191).
 - [2024.1.0] Dangling line action.
 - [Expected 2024.2.0] Dynamic security analysis.
@@ -29,9 +27,17 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.2.0] Security analysis runner parameters (https://github.com/powsybl/powsybl-core/pull/3017)
 - [Expected 2024.2.0] Reporter API improvements (V2.1: https://github.com/powsybl/powsybl-core/pull/3011).
 - [Excepted 2024.3.0] Shunt compensator regulation action.
-- [Expected 2024.3.0] Support of range actions (phase tap changer, hvdc and injection) for powsybl-open-rao.  
+- [Expected 2024.3.0] Support of range actions (phase tap changer, hvdc and injection) for powsybl-open-rao.
+- Security analysis results with connected and disconnected elements (linked to automation system tripping).
+- Security analysis with multi loadflow providers.  
 
 ### Conversions
+- [2024.1.0] New CGMES metadata extension (no compatibility).
+- [2024.1.0] CGMES tie line export in two AC line segment. 
+- [Expected 2024.2.0] CGMES export of active and reactive power regulating controls.
+- [Expected 2024.2.0] Matpower: support of DC lines.
+- [Expected 2024.3.0] CGMES import at EQUIPMENT level.
+- [Expected 2024.4.0] New updated export API.
 - PowerFactory: updated export.
 - PowerFactory: management of line segments.
 - PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
@@ -39,12 +45,6 @@ New version of XIIDM/JIIDM expected for the June release train.
 - PSSE: first version of a full export.
 - CGMES: updated import with SSH and TP only.
 - CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
-- [2024.1.0] New CGMES metadata extension (no compatibility).
-- [2024.1.0] CGMES tie line export in two AC line segment. 
-- [Expected 2024.2.0] CGMES export of active and reactive power regulating controls.
-- [Expected 2024.2.0] Matpower: support of DC lines.
-- [Expected 2024.3.0] CGMES import at EQUIPMENT level.
-- [Expected 2024.4.0] New updated export API.
 
 
 ### New version of XIIDM/JIIDM
@@ -52,7 +52,6 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.2.0, iidm 1.13] Solved tap position and solved section count.
 - [Expected 2024.2.0, iidm 1.13] Generator type for condensers.
 - [Expected 2024.3.0] Improve binary JIIDM import (beta feature right now).
-- Topology network modification for long-term studies.
 - [iidm 1.14] Several extensions of the same class for the same extendable.
 - [iidm 1.14] New automaton systems.
 - [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM.
@@ -61,16 +60,17 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2025+] Power Transfer Corridor model
 - [Expected 2025+] TCSC model
 - [Expected 2025+] Limits: TATL dependent on pre-contingency loading
+- Topology network modification for long-term studies.
+
 
 ### Refactoring
 - [2024.1.0] Move `action` module (https://github.com/powsybl/powsybl-core/issues/2913).
+- [Expected 2024.2.0] Datasources (https://github.com/powsybl/powsybl-core/pull/2959)
+- [Expected 2024.2.0] Fix Sonar issues (https://github.com/powsybl/powsybl-core/pull/2967, https://github.com/powsybl/powsybl-core/pull/2971, https://github.com/powsybl/powsybl-core/pull/2974, https://github.com/powsybl/powsybl-core/pull/2981)
 - CGMES export (rely on properties).
 - CGMES import/export unit tests (to avoid CI performance issue).
 
 ## powsybl-open-loadflow
-- Support of operator strategies in contingency context none (preventive operator strategy).
-- Multi synchronous component security analysis.
-- Improve performances of incremental graph connectivity for security analysis with operator strategies.
 - [Expected 2024.1.0] Fast restart for AI (https://github.com/powsybl/powsybl-open-loadflow/issues/949).
 - [Expected 2024.2.0] Support of new limit reduction API in security analysis.
 - [Expected 2024.2.0] Refactor DC sensitivity analysis to extract a fast DC N-k computation engine
@@ -83,6 +83,9 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.4.0] Plugin mecanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
 - [Expected 2025+] Fast Decoupled AC Newton-Raphson
 - [Expected 2025+] Improved HVDC & TCSC simulation & actions/operator strategies
+- Support of operator strategies in contingency context none (preventive operator strategy).
+- Multi synchronous component security analysis.
+- Improve performances of incremental graph connectivity for security analysis with operator strategies.
 
 ## powsybl-diagram
 - [2024.1.0][single-line diagram] Refactoring and improve documentation
@@ -100,9 +103,9 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [pypowsybl][powsybl-diagram] Allow better diagram customization for pypowsybl users
 
 ## powsybl-dynawo
-- Evaluating and analyzing performance on a real network.
 - [Expected 2024.2.0] Adding dynamic security analysis implementation through a new API in powsybl-core.
 - [Expected 2024.2.0] Adding a new dynamic model provider given a json group mapping format (https://github.com/powsybl/powsybl-dynawo/pull/349).
+- Evaluating and analyzing performance on a real network.
 
 ## powsybl-entsoe
 - [Expected 2024.4.0] open-loadflow GLSK balance adjustment plugin (https://github.com/powsybl/powsybl-entsoe/issues/137)
@@ -112,6 +115,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.2.0] Move to powsybl-core actions.
 
 ## pypowsybl
-- C++ refactoring.
 - [Expected 2024.3.0] Run open-rao.
+- C++ refactoring.
+
+## pypowsybl-jupyter
 - Implement SLD/NAD Jupyter notebook network_explorer widget (pan, zoom, explore...)
