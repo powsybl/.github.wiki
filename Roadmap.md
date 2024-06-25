@@ -100,6 +100,7 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.3.0][network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
 - [Expected 2024.4.0][network-area diagram] Represent subnetworks
 - [single-line diagram] Improve the bus connection bug fix
+- [single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level
 - [pypowsybl][powsybl-diagram] Allow better diagram customization for pypowsybl users
 
 ## powsybl-dynawo
