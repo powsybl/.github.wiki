@@ -29,7 +29,8 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Excepted 2024.3.0] Shunt compensator regulation action.
 - [Expected 2024.3.0] Support of range actions (phase tap changer, hvdc and injection) for powsybl-open-rao.
 - Security analysis results with connected and disconnected elements (linked to automation system tripping).
-- Security analysis with multi loadflow providers.  
+- Security analysis with multi loadflow providers.
+- [Expected 2024.4.0] Area interchange action.
 
 ### Conversions
 - [2024.1.0] New CGMES metadata extension (no compatibility).
@@ -76,11 +77,12 @@ New version of XIIDM/JIIDM expected for the June release train.
 - [Expected 2024.2.0] Refactor DC sensitivity analysis to extract a fast DC N-k computation engine
 - Add a new fast DC security analysis using the fast DC N-k computation engine
 - Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
-- [Expected 2024.2.0] LoadFlowResult: report NO_CALCULATION component status (https://github.com/powsybl/powsybl-open-loadflow/pull/919)
-- [Expected 2024.2.0] LoadFlowResult: report component StatusText (https://github.com/powsybl/powsybl-open-loadflow/pull/1023)
-- [Expected 2024.2.0 - best effort] LoadFlowResult: report per-component and global Metrics
+- [2024.2.0] LoadFlowResult: report NO_CALCULATION component status (https://github.com/powsybl/powsybl-open-loadflow/pull/919)
+- [2024.2.0] LoadFlowResult: report component StatusText (https://github.com/powsybl/powsybl-open-loadflow/pull/1023)
+- [Expected 2024.3.0 - best effort] LoadFlowResult: report per-component and global Metrics
 - [Expected 2024.3.0] Area Interchange Control in OuterLoop (https://github.com/powsybl/powsybl-open-loadflow/issues/978, requires powsybl-core Generic Area Model)
 - [Expected 2024.4.0] Plugin mecanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
+- [Expected 2024.4.0] Area interchange action support.
 - [Expected 2025+] Fast Decoupled AC Newton-Raphson
 - [Expected 2025+] Improved HVDC & TCSC simulation & actions/operator strategies
 - Support of operator strategies in contingency context none (preventive operator strategy).
