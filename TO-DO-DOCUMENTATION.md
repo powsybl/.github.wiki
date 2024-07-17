@@ -25,5 +25,6 @@ Feel free to add your thoughts!
 - Homogenize project names
 - Add styles.css on all repositories
 - Add github logo (and link) on the footer
+- Rework the getting started
 
 ## Ideas
