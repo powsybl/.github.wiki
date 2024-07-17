@@ -96,14 +96,16 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - [2024.1.0][single-line diagram] Refactoring and improve documentation
 - [2024.1.0][network-area-diagram] Use full X, Y coordinates as a layout
 - [2024.2.0][network-area diagram] Display power generation and power consumption by voltage level 
-- [Expected 2024.3.0][network-area diagram] Performance evaluation:
+
+
+- [Expected 2024.3.0][network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
+
+- [Expected 2024.4.0][network-area diagram] Represent subnetworks
+- [Expected 2024.4.0 - 2025][network-area diagram] Performance evaluation:
 
     - Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed performance and quality-wise
 
     - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly possibly with some required changes in powsybl-diagram)
-
-- [Expected 2024.3.0][network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
-- [Expected 2024.4.0][network-area diagram] Represent subnetworks
 - [single-line diagram] Improve the bus connection bug fix
 - [single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level
 - [pypowsybl][powsybl-diagram] Allow better diagram customization for pypowsybl users
