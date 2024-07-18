@@ -1,11 +1,9 @@
-# TO DO DOCUMENTATION 
-
 This page gathers what is left to do for the documentation as well as ideas to improve it.
 
 Feel free to add your thoughts!
 
 
-## Left to do
+# Left to do
 
 - Is there a way to fix documentation on old releases without doing a patch release?
 - Check open PRs on github.io to see if anything should be transfered from it to readthedocs
@@ -27,4 +25,4 @@ Feel free to add your thoughts!
 - Add github logo (and link) on the footer
 - Rework the getting started
 
-## Ideas
+# Ideas
