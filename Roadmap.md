@@ -111,6 +111,7 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - [pypowsybl][powsybl-diagram] Allow better diagram customization for pypowsybl users
 
 ## powsybl-dynawo
+- [Expected 2024.3.0] Add margin calculation
 - [2024.2.0] Adding dynamic security analysis implementation through a new API in powsybl-core.
 - [2024.2.0] Adding a new dynamic model provider given a json group mapping format (https://github.com/powsybl/powsybl-dynawo/pull/349).
 - Evaluating and analyzing performance on a real network.
