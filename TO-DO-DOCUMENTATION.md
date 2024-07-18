@@ -23,7 +23,7 @@ Feel free to add your thoughts!
 - Clean powsybl.org
 - Make sure code on docs is up to date (jdocs test)
 - Homogenize project names
-- Add styles.css on all repositories
+- ~~Add styles.css on all repositories~~
 - Add github logo (and link) on the footer
 - Rework the getting started
 
