@@ -24,5 +24,6 @@ Feel free to add your thoughts!
 - ~~Add styles.css on all repositories~~
 - Add github logo (and link) on the footer
 - Rework the getting started
+- Documentation in https://javadoc.io/doc/com.powsybl/powsybl-core/latest/com/powsybl/iidm/network/VoltageLevel.html to remove from Javadoc and include in readthedocs (+ fix errors in graph: 5 -- 6 should be in dashed lines and 8-4 should be replaced by 8-7) 
 
 # Ideas
