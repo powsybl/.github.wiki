@@ -26,5 +26,6 @@ Feel free to add your thoughts!
 - Rework the getting started
 - Documentation in https://javadoc.io/doc/com.powsybl/powsybl-core/latest/com/powsybl/iidm/network/VoltageLevel.html to remove from Javadoc and include in readthedocs (+ fix errors in graph: 5 -- 6 should be in dashed lines and 8-4 should be replaced by 8-7) 
 - Add artifacts description (automatically grabbed from pom files) in each readthedocs
+- Add readthedocs for powsybl-tutorials and link powsybl.org to this new readthedocs
 
 # Ideas
