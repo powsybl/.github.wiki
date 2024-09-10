@@ -1,4 +1,4 @@
-Next release trains expected in 2024 in March, June, October and December (or January 2025). More detailed for the next release train in [powsybl-core pages](https://github.com/powsybl/powsybl-core/releases/tag/untagged-a5858b7e92cec631c04c).
+Next release trains expected in 2024 in March, June, October and December (or January 2025). More detailed for the next release train in [powsybl-core pages](https://github.com/powsybl/powsybl-core/releases).
 
 New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 
