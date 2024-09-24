@@ -98,7 +98,7 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - [2024.2.0][network-area diagram] Display power generation and power consumption by voltage level 
 
 
-- [Expected 2024.3.0][network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
+- [2024.3.0][network-area diagram] Make diagram nodes movable (expected by end users, by mid-2024 if possible)
 
 - [Expected 2024.4.0][network-area diagram] Represent subnetworks
 - [Expected 2024.4.0 - 2025][network-area diagram] Performance evaluation:
