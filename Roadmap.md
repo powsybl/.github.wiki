@@ -4,9 +4,9 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 
 ## Documentation
 - Improve all README files and the README of the organization.
-- Update powsybl.github.io with new readthedocs websites.
+- UX audit of web site.
 
-## LFE security audit (postponed by LFE)--> independent training
+## LFE security audit (Q4 2024)--> independent training
 - https://training.linuxfoundation.org/training/developing-secure-software-lfd121/ (in English, open)
 - ... other available resources?
 
@@ -21,16 +21,16 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - [2024.1.0] Dangling line action.
 - [2024.2.0] Dynamic security analysis.
 - [2024.2.0] toModification method for remedial actions.
-- [Expected 2024.3.0] Dry run for network modifications (Open RAO needs to know if an action can be applied and if it has an impact on a network).
-- [Expected 2024.3.0] Contingency context specific with a list of contingency ids.
+- [2024.3.0] Full dry run for network modifications and checks.
+- [Expected 2024.4.0] Contingency context specific with a list of contingency ids.
 - [2024.2.0] Security analysis runner parameters (https://github.com/powsybl/powsybl-core/pull/3017)
 - [2024.2.0] Reporter API improvements (V2.1: https://github.com/powsybl/powsybl-core/pull/3011).
-- [Excepted 2024.3.0] Shunt compensator regulation action.
-- [Expected 2024.3.0] Support of range actions (phase tap changer, hvdc and injection) for Open RAO.
+- [Excepted 2024.4.0] Shunt compensator regulation action.
+- [Expected 2024.4.0] Support of range actions (phase tap changer, hvdc and injection) for Open RAO.
 - Security analysis results with connected and disconnected elements (linked to automation system tripping).
 - Security analysis with multi loadflow providers.
 - [Expected 2024.4.0] Area interchange action.
-- [Expected 2024.3.0] New conditions involving countries and maybe subnetworks (https://github.com/powsybl/powsybl-open-rao/issues/1067).
+- [Expected 2024.4.0] New conditions involving countries and maybe subnetworks (https://github.com/powsybl/powsybl-open-rao/issues/1067).
 - [Expected 2024.4.0] Operational limits override for the security analysis that only relies on limits defined in IIDM networks.
 
 ### Conversions
@@ -39,21 +39,21 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - [Expected 2024.3.0] CGMES export of active and reactive power regulating controls.
 - [2024.2.0] Matpower: support of DC lines.
 - [Expected 2024.4.0] CGMES import at EQUIPMENT level.
-- [Expected 2024.4.0] New updated export API.
+- [Expected 2025.1.0] New updated export API.
 - PowerFactory: updated export.
 - PowerFactory: management of line segments.
 - PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
-- PSSE: support of node/breaker topology.
+- [Expected 2024.4.0] PSSE: support of node/breaker topology.
 - PSSE: first version of a full export.
 - CGMES: updated import with SSH and TP only.
 - CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
-- [Expected 2024.3.0] Reporter in CGMES conversion.
+- [Expected 2024.4.0] Reporter in CGMES conversion.
 
 
 ### New version of XIIDM/JIIDM
 - [2024.2.0, iidm 1.13] Generic area modeling for control area and automation systems (https://github.com/powsybl/powsybl-core/issues/2883).
 - [2024.2.0, iidm 1.13] Generator type for condensers.
-- [Expected 2024.3.0] Improve binary JIIDM import (beta feature right now).
+- [Expected 2024.4.0] Improve binary JIIDM import (beta feature right now).
 - [iidm 1.14] Solved tap position and solved section count.
 - [iidm 1.14] Several extensions of the same class for the same extendable.
 - [iidm 1.14] New automaton systems.
@@ -88,7 +88,7 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - [Expected 2025+] Fast Decoupled AC Newton-Raphson
 - [Expected 2025+] Improved HVDC & TCSC simulation & actions/operator strategies
 - Support of operator strategies in contingency context none (preventive operator strategy).
-- Multi synchronous component security analysis.
+- [Expected 2024.4.0] Multi synchronous component security analysis.
 - Improve performances of incremental graph connectivity for security analysis with operator strategies.
 - [Best effort] Asymmetrical calculations for transformers.
 
@@ -121,7 +121,7 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 
 ## powsybl-open-rao
 - [2024.1.0] Move to powsybl-core contingencies.
-- [2024.2.? or 2024.3.0] Move to powsybl-core actions.
+- [2024.3.0] Move to powsybl-core actions.
 
 ## pypowsybl
 - [Expected 2024.4.0] Run open-rao.
