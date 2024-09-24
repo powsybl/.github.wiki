@@ -68,8 +68,9 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 
 ### Refactoring
 - [2024.1.0] Move `action` module (https://github.com/powsybl/powsybl-core/issues/2913).
-- [Expected 2024.3.0] Datasources (https://github.com/powsybl/powsybl-core/pull/2959)
-- [Expected 2024.2/3.0] Fix Sonar issues (https://github.com/powsybl/powsybl-core/pull/2967, https://github.com/powsybl/powsybl-core/pull/2971, https://github.com/powsybl/powsybl-core/pull/2974, https://github.com/powsybl/powsybl-core/pull/2981)
+- [2024.2.0] Fix Sonar issues (https://github.com/powsybl/powsybl-core/pull/2967, https://github.com/powsybl/powsybl-core/pull/2971, https://github.com/powsybl/powsybl-core/pull/2974, https://github.com/powsybl/powsybl-core/pull/2981)
+- [2024.3.0] Datasources (https://github.com/powsybl/powsybl-core/pull/2959)
+
 - CGMES export (rely on properties).
 - CGMES import/export unit tests (to avoid CI performance issue).
 
