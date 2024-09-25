@@ -82,12 +82,12 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - [Expected 2024.3.0] Fast restart for AI (https://github.com/powsybl/powsybl-open-loadflow/issues/949).
 - [Expected 2024.3.0] Refactor DC sensitivity analysis to extract a fast DC N-k computation engine
 - [Expected 2024.3.0] Area Interchange Control in OuterLoop (https://github.com/powsybl/powsybl-open-loadflow/issues/978, requires powsybl-core Generic Area Model)
-- [Expected 2024.3.0 - best effort] LoadFlowResult: report per-component and global Metrics
-- [Expected 2024.4.0] Plugin mecanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
+- [Expected 2024.4.0 - best effort] LoadFlowResult: report per-component and global Metrics
 - [Expected 2024.4.0] Area interchange action support (https://github.com/powsybl/powsybl-open-loadflow/issues/1090).
 - [Expected 2024.4.0] Multi synchronous component security analysis (https://github.com/powsybl/powsybl-open-loadflow/pull/1089).
 - [Expected 2024.4.0] SecurityAnalysis: Reconfigure slack distribution outer loops per contingency using an extension (https://github.com/powsybl/powsybl-open-loadflow/issues/1091).
 - [Expected 2024.4.0 or 2025+] Security Analysis: custom redistribution of injections lost by the contingency (https://github.com/powsybl/powsybl-open-loadflow/issues/1099).
+- [Expected 2025+] Plugin mecanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
 - [Expected 2025+] Fast Decoupled AC Newton-Raphson
 - [Expected 2025+] Improved HVDC & TCSC simulation & actions/operator strategies
 - Support of operator strategies in contingency context none (preventive operator strategy).
@@ -118,7 +118,7 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - Evaluating and analyzing performance on a real network.
 
 ## powsybl-entsoe
-- [Expected 2024.4.0] open-loadflow GLSK balance adjustment plugin (https://github.com/powsybl/powsybl-entsoe/issues/137)
+- [Expected 2025+] open-loadflow GLSK balance adjustment plugin (https://github.com/powsybl/powsybl-entsoe/issues/137)
 
 ## powsybl-open-rao
 - [2024.1.0] Move to powsybl-core contingencies.
