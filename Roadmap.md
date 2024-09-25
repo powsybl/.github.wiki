@@ -27,9 +27,10 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - [Expected 2024.4.0] Contingency context specific with a list of contingency ids.
 - [Expected 2024.4.0] Shunt compensator regulation action.
 - [Expected 2024.4.0] Support of range actions (phase tap changer, hvdc and injection) for Open RAO.
-- [Expected 2024.4.0] Area interchange action.
+- [Expected 2024.4.0] Area interchange action (https://github.com/powsybl/powsybl-core/issues/3157).
 - [Expected 2024.4.0] New conditions involving countries and maybe subnetworks (https://github.com/powsybl/powsybl-open-rao/issues/1067).
 - [Expected 2024.4.0] Operational limits override for the security analysis that only relies on limits defined in IIDM networks.
+- [Expected 2024.4.0] Security Analysis PreContingencyResult: support per component result status (https://github.com/powsybl/powsybl-core/issues/3156).
 - Security analysis results with connected and disconnected elements (linked to automation system tripping).
 - Security analysis with multi loadflow providers.
 
@@ -83,8 +84,10 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - [Expected 2024.3.0] Area Interchange Control in OuterLoop (https://github.com/powsybl/powsybl-open-loadflow/issues/978, requires powsybl-core Generic Area Model)
 - [Expected 2024.3.0 - best effort] LoadFlowResult: report per-component and global Metrics
 - [Expected 2024.4.0] Plugin mecanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
-- [Expected 2024.4.0] Area interchange action support.
-- [Expected 2024.4.0] Multi synchronous component security analysis.
+- [Expected 2024.4.0] Area interchange action support (https://github.com/powsybl/powsybl-open-loadflow/issues/1090).
+- [Expected 2024.4.0] Multi synchronous component security analysis (https://github.com/powsybl/powsybl-open-loadflow/pull/1089).
+- [Expected 2024.4.0] SecurityAnalysis: Reconfigure slack distribution outer loops per contingency using an extension (https://github.com/powsybl/powsybl-open-loadflow/issues/1091).
+- [Expected 2024.4.0 or 2025+] Security Analysis: custom redistribution of injections lost by the contingency (https://github.com/powsybl/powsybl-open-loadflow/issues/1099).
 - [Expected 2025+] Fast Decoupled AC Newton-Raphson
 - [Expected 2025+] Improved HVDC & TCSC simulation & actions/operator strategies
 - Support of operator strategies in contingency context none (preventive operator strategy).
@@ -123,6 +126,7 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 
 ## pypowsybl
 - [Expected 2024.4.0] Run open-rao.
+- [Expected 2024.4.0] network area model support (https://github.com/powsybl/pypowsybl/pull/840).
 - C++ refactoring.
 
 ## pypowsybl-jupyter
