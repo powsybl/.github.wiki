@@ -38,17 +38,16 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - [2024.1.0] New CGMES metadata extension (no compatibility).
 - [2024.1.0] CGMES tie line export in two AC line segment. 
 - [2024.2.0] Matpower: support of DC lines.
-- [Expected 2024.3.0] CGMES export of active and reactive power regulating controls.
-- [Expected 2024.4.0] CGMES import at EQUIPMENT level.
-- [Expected 2024.4.0] PSSE: support of node/breaker topology.
-- [Expected 2024.4.0] Reporter in CGMES conversion.
-- [Expected 2025.1.0] New updated export API.
-- PowerFactory: updated export.
-- PowerFactory: management of line segments.
-- PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
-- PSSE: first version of a full export.
-- CGMES: updated import with SSH and TP only.
-- CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
+- [2024.3.0] CGMES export of active and reactive power regulating controls.
+- [Expected 2024.4.0] CGMES: deprecate extension for control areas, use IIDM native class.
+- [Expected 2025+] PSSE: support of node/breaker topology.
+- [Expected 2025+] New import/export update API.
+- [Expected 2025+] PowerFactory: updated export.
+- [Expected 2025+] PowerFactory: management of line segments.
+- [Expected 2025+] PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
+- [Expected 2025+] PSSE: full export.
+- [Expected 2025+] CGMES: updated import with SSH and TP only.
+- [Expected 2025+] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
 
 
 ### New version of XIIDM/JIIDM
