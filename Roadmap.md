@@ -122,6 +122,8 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 ## powsybl-open-rao
 - [2024.1.0] Move to powsybl-core contingencies.
 - [2024.3.0] Move to powsybl-core actions.
+- [2024.4.0] Support for re-dispatching remedial actions and remedial action cost minimization
+- [2025.1.0] Support for inter-temporal constraints and counter-trading remedial actions
 
 ## pypowsybl
 - [Expected 2024.4.0] Run open-rao.
