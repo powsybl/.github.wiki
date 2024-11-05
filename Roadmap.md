@@ -26,7 +26,6 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - [2024.3.0] Full dry run for network modifications and checks.
 - [Expected 2024.4.0] Contingency context specific with a list of contingency ids.
 - [Expected 2024.4.0] Shunt compensator regulation action.
-- [Expected 2024.4.0] Support of range actions (phase tap changer, hvdc and injection) for Open RAO.
 - [Expected 2024.4.0] Area interchange action (https://github.com/powsybl/powsybl-core/issues/3157).
 - [Expected 2024.4.0] New conditions involving countries and maybe subnetworks (https://github.com/powsybl/powsybl-open-rao/issues/1067).
 - [Expected 2024.4.0] Operational limits override for the security analysis that only relies on limits defined in IIDM networks.
