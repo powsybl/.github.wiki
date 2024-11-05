@@ -53,12 +53,12 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 ### New version of XIIDM/JIIDM
 - [2024.2.0, iidm 1.13] Generic area modeling for control area and automation systems (https://github.com/powsybl/powsybl-core/issues/2883).
 - [2024.2.0, iidm 1.13] Generator type for condensers.
-- [Expected 2024.4.0] Improve binary JIIDM import (beta feature right now).
 - [iidm 1.14] Solved tap position and solved section count.
 - [iidm 1.14] Several extensions of the same class for the same extendable.
 - [iidm 1.14] New automaton systems.
 - [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM.
 - [iidm 1.14] Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers). 
+- [Expected 2025+] Improve binary JIIDM import (beta feature right now).
 - [Expected 2025+] New HVDC modeling for CGMES needs - e.g. bipoles, DC grid with metallic ground return.
 - [Expected 2025+] Power Transfer Corridor model
 - [Expected 2025+] TCSC model
