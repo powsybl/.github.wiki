@@ -8,7 +8,7 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 
 ## LFE security audit (Q4 2024)--> independent training
 - https://training.linuxfoundation.org/training/developing-secure-software-lfd121/ (in English, open)
-- ... other available resources?
+
 
 ## Raising awareness around PowSyBl
 - Next webinar to be scheduled.
