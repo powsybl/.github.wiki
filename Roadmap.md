@@ -43,9 +43,9 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 - Security analysis with multi loadflow providers.
 
 ### Conversions
-- [2024.1.0] New CGMES metadata extension (no compatibility).
-- [2024.1.0] CGMES tie line export in two AC line segment. 
-- [2024.2.0] Matpower: support of DC lines.
+- [2024.1.0] New CGMES metadata extension (no compatibility, https://github.com/powsybl/powsybl-core/pull/2988).
+- [2024.1.0] CGMES tie line export in two AC line segment (https://github.com/powsybl/powsybl-core/pull/2619). 
+- [2024.2.0] Matpower: support of DC lines (https://github.com/powsybl/powsybl-core/pull/2425).
 - [2024.3.0] CGMES export of active and reactive power regulating controls.
 - [2024.4.0] Fix CGMES import / performance
 - [Expected 2025+] CGMES export (not relying on properties)
