@@ -1,6 +1,6 @@
-Next release trains expected in 2024 in March, June, October and December. More detailed for the next release train in [powsybl-core pages](https://github.com/powsybl/powsybl-core/releases).
+Next release trains expected in 2025 in March, June, October and December. More detailed for the next release train in [powsybl-core pages](https://github.com/powsybl/powsybl-core/releases).
 
-New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
+Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 ## Documentation
 - Improve all README files and the README of the organization.
@@ -17,24 +17,22 @@ New version 1.13 of XIIDM/JIIDM in dependencies 2024.2.0.
 
 ### APIs
 
-- [2024.1.0] Limit reduction API for security analysis (https://github.com/powsybl/powsybl-core/issues/2751).
-- [2024.1.0] New Reporter API (https://github.com/powsybl/powsybl-core/issues/2191).
-- [2024.1.0] Dangling line action.
+<details>
+<summary>2025.1.0</summary>
 
-- [2024.2.0] Dynamic security analysis.
-- [2024.2.0] Reporter API improvements (V2.1: https://github.com/powsybl/powsybl-core/pull/3011).
-- [2024.2.0] toModification method for remedial actions.
-- [2024.2.0] Security analysis runner parameters (https://github.com/powsybl/powsybl-core/pull/3017)
+* [Expected 2025.1.0] Security Analysis PreContingencyResult: support per component result status (https://github.com/powsybl/powsybl-core/issues/3156).
 
-- [2024.3.0] Full dry run for network modifications and checks.
+</details>
 
-- [2024.4.0] Area interchange action (https://github.com/powsybl/powsybl-core/issues/3157)
-- [2024.4.0] Create adders from existing objects (ReactiveCapabilityCurve, RTC, PTC) (https://github.com/powsybl/powsybl-core/pull/3130)
-- [2024.4.0] Add network events to IIDM API (https://github.com/powsybl/powsybl-core/pull/3203)
+<details>
+<summary>2025+</summary>
+
+* [Expected 2025+] Topology network modification for long-term studies
+
+</details>
 
 
-- [Expected 2025.1.0] Security Analysis PreContingencyResult: support per component result status (https://github.com/powsybl/powsybl-core/issues/3156).
-- [Expected 2025+] Topology network modification for long-term studies
+
 - Shunt compensator regulation action.
 - Contingency context specific with a list of contingency ids.
 - New conditions involving countries and maybe subnetworks (https://github.com/powsybl/powsybl-open-rao/issues/1067).
