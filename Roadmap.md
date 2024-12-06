@@ -19,7 +19,7 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 ### APIs
 
-<details>
+<details open>
 <summary>2025.1.0</summary>
 
 * [Expected 2025.1.0] Security Analysis PreContingencyResult: support per component result status (https://github.com/powsybl/powsybl-core/issues/3156).
@@ -54,7 +54,7 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 ### Conversions
 
-<details>
+<details open>
 <summary>2025.1.0</summary>
 
 * [Expected 2025.1.0] CGMES: deprecate extension for control areas, use IIDM native class.
