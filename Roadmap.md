@@ -93,7 +93,7 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 <details>
 <summary>iidm 1.14</summary>
 
-* [iidm 1.14] Solved tap position and solved section count.
+* [iidm 1.14] Solved tap position and solved section count (https://github.com/powsybl/powsybl-core/pull/2978).
 
 * [iidm 1.14] Several extensions of the same class for the same extendable.
 
