@@ -160,7 +160,7 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 ## powsybl-diagram
 
-<details>
+<details open>
 <summary>2025.1.0</summary>
 
 * [Expected 2025.1.0][network-area diagram] Performance evaluation:
@@ -195,7 +195,7 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 ## powsybl-network-viewer
 
-<details>
+<details open>
 <summary>2025.1.0</summary>
 
 - [Expected 2025.1.0] Dynamically display/erase voltage levels in NAD
@@ -212,7 +212,7 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 ## powsybl-dynawo
 
-<details>
+<details open>
 <summary>2025.1.0</summary>
 
 * [Expected 2025.1.0] Add margin calculation
@@ -240,7 +240,7 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 ## powsybl-open-rao
 
-<details>
+<details open>
 <summary>2025.1.0</summary>
 
 - [2025.1.0] Support for inter-temporal constraints and counter-trading remedial actions. FastRAO, a heuristic RAO implementation. 
