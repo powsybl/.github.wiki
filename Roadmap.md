@@ -103,6 +103,8 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 * [iidm 1.14] Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers). 
 
+* [iidm 1.14] Improved HVDC model (exact scope to be refined)
+
 </details>
 
 
@@ -110,7 +112,6 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 <summary>2025+</summary>
 
 * [Expected 2025+] Improve binary JIIDM import (beta feature right now).
-* [Expected 2025+] New HVDC modeling for CGMES needs - e.g. bipoles, DC grid with metallic ground return.
 * [Expected 2025+] Power Transfer Corridor model
 * [Expected 2025+] TCSC model
 * [Expected 2025+] Limits: TATL dependent on pre-contingency loading
@@ -131,12 +132,32 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 ## powsybl-open-loadflow
 
+<details open>
+<summary>2025.1.0</summary>
+
+* [Expected 2025.1.0] Security Analysis: custom redistribution of injections lost by the contingency (https://github.com/powsybl/powsybl-open-loadflow/issues/1099).
+* [Expected 2025.1.0] ContingencyLoadFlowParameters extension support in Security Analysis (https://github.com/powsybl/powsybl-open-loadflow/pull/1156).
+* [Expected 2025.1.0] LfAction refactoring and area interchange target action support (https://github.com/powsybl/powsybl-open-loadflow/pull/1172).
+* [Expected 2025.1.0] Support outerLoopNames parameter in DC Load Flow (https://github.com/powsybl/powsybl-open-loadflow/pull/1159).
+
+</details>
+
+<details>
+
+
+<details open>
+<summary>2025.2.0</summary>
+
+* [Expected 2025.2.0] Improved HVDC model (exact scope to be refined, see also iidm 1.14)
+</details>
+
+<details>
+
 <details>
 <summary>2025+</summary>
 
-* [Expected 2025+] Security Analysis: custom redistribution of injections lost by the contingency (https://github.com/powsybl/powsybl-open-loadflow/issues/1099).
-* [Expected 2025+] Plugin mecanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
 * [Expected 2025+] Fast Decoupled AC Newton-Raphson
+* [Expected 2025+] Plugin mechanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
 * [Expected 2025+] Improved HVDC & TCSC simulation & actions/operator strategies
 
 </details>
