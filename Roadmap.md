@@ -142,16 +142,12 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 </details>
 
-<details>
-
 
 <details open>
 <summary>2025.2.0</summary>
 
 * [Expected 2025.2.0] Improved HVDC model (exact scope to be refined, see also iidm 1.14)
 </details>
-
-<details>
 
 <details>
 <summary>2025+</summary>
