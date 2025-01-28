@@ -1,15 +1,19 @@
 ## General information
 
-Next release trains expected in 2025 in March, June, October and December. More detailed for the next release train in [powsybl-core pages](https://github.com/powsybl/powsybl-core/releases).
+Next release trains expected in 2025 in March, June, October and December. More details for the next release train [here](https://github.com/orgs/powsybl/projects/32/views/1).
+
+Upgrade to Java 21: September 2025
 
 Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
+Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
+
 ## Documentation
 - Improve all README files and the README of the organization.
-- UX audit of web site.
+- UX audit of web site (pending)
 
-## LFE security audit (Q4 2024)--> independent training
-- https://training.linuxfoundation.org/training/developing-secure-software-lfd121/ (in English, open)
+## LFE security audit --> awaiting budget arbitrage
+- Independant training: https://training.linuxfoundation.org/training/developing-secure-software-lfd121/ (in English, open)
 
 
 ## Raising awareness around PowSyBl
@@ -17,19 +21,34 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 ## powsybl-core
 
-### APIs
+### Model / APIs
 
 <details open>
+<summary>2025.0.0</summary>
+
+* [Expected 2025.0.0] Security Analysis PreContingencyResult: support per component result status (https://github.com/powsybl/powsybl-core/issues/3156).
+* [Expected 2025.0.0] ReportNode API: allow translation
+
+<details>
 <summary>2025.1.0</summary>
 
-* [Expected 2025.1.0] Security Analysis PreContingencyResult: support per component result status (https://github.com/powsybl/powsybl-core/issues/3156).
+* [Expected 2025.1.0] _Improved HVDC model (exact scope to be refined)_
+* [Expected 2025.1.0] Complete the list of "adders by copy"
+* [Expected 2025.1.0] Add extensions on homopolar data for asymmetrical short-circuit simulations
+* [Expected 2025.1.0] _Add a check on minQ and maxQ for reactive capability curve in IIDM_
+* [Expected 2025.1.0] _Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers)_
 
 </details>
 
 <details>
-<summary>2025+</summary>
+<summary>2025.3.0</summary>
 
-* [Expected 2025+] Topology network modification for long-term studies
+* [Expected 2025.3.0] _Improved HVDC model (exact scope to be refined)_
+* [Expected 2025.3.0] _PQU diagram modeling_
+* [Expected 2025.3.0] _Solved tap position and solved section count (https://github.com/powsybl/powsybl-core/pull/2978)_
+* [Expected 2025.3.0] _Several extensions of the same class for the same extendable_
+* [Expected 2025.3.0] _New automaton systems_
+* [Expected 2025.3.0] Topology network modification for long-term studies
 
 </details>
 
@@ -55,24 +74,35 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 ### Conversions
 
 <details open>
-<summary>2025.1.0</summary>
+<summary>2025.0.0</summary>
 
-* [Expected 2025.1.0] CGMES: deprecate extension for control areas, use IIDM native class.
+* [Expected 2025.0.0] CGMES: deprecate extension for control areas, use IIDM native class.
+
+</details>
+
+<details>
+<summary>2025.2.0</summary>
+
+* [Expected 2025.2.0] Refactor the CGMES unit tests (to avoid CI performance issue)
+* [Expected 2025.2.0] Add boolean for IIDM property CGMES import
+* [Expected 2025.2.0] Ensure no modifications of network following CGMES export
+* [Expected 2025.2.0] Change export in order not to rely properties
+
+</details>
+
+<details>
+<summary>2025.3.0</summary>
+
+* [Expected 2025.3.0] CGMES: updated import with SSH and TP only.
+* [Expected 2025.3.0] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants (QoCDC rules)
+* [Expected 2025.3.0] Full UCTE export
+* [Expected 2025.3.0] New import/export update API
+* [Expected 2025.3.0] Improve BIIDM import (beta feature)
 
 </details>
 
 <details>
 <summary>2025+</summary>
-
-* [Expected 2025+] CGMES export (not relying on properties)
-
-* [Expected 2025+] CGMES import/export unit tests (to avoid CI performance issue)
-
-* [Expected 2025+] CGMES: updated import with SSH and TP only.
-
-* [Expected 2025+] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants.
-
-* [Expected 2025+] New import/export update API.
 
 * [Expected 2025+ ?] PSSE: support of node/breaker topology.
 
@@ -90,20 +120,27 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 ### New version of XIIDM/JIIDM/BIIDM
 
-<details>
+<details open>
 <summary>iidm 1.14</summary>
 
-* [iidm 1.14] Solved tap position and solved section count (https://github.com/powsybl/powsybl-core/pull/2978).
-
-* [iidm 1.14] Several extensions of the same class for the same extendable.
-
-* [iidm 1.14] New automaton systems.
-
-* [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM.
-
-* [iidm 1.14] Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers). 
-
 * [iidm 1.14] Improved HVDC model (exact scope to be refined)
+* [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM
+* [iidm 1.14] Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers)
+
+</details>
+
+<details>
+<summary>iidm 1.15</summary>
+
+* [iidm 1.15] Improved HVDC model (exact scope to be refined)
+
+* [iidm 1.15] Solved tap position and solved section count (https://github.com/powsybl/powsybl-core/pull/2978)
+
+* [iidm 1.15] Several extensions of the same class for the same extendable
+
+* [iidm 1.15] New automaton systems
+
+* [iidm 1.15] PQU diagram modeling
 
 </details>
 
@@ -111,7 +148,6 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 <details>
 <summary>2025+</summary>
 
-* [Expected 2025+] Improve binary JIIDM import (beta feature right now).
 * [Expected 2025+] Power Transfer Corridor model
 * [Expected 2025+] TCSC model
 * [Expected 2025+] Limits: TATL dependent on pre-contingency loading
@@ -119,34 +155,23 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 </details>
 
 
-
-### Refactoring
-
-<details>
-<summary>2025+</summary>
-
-* TBD
-
-</details>
-
-
 ## powsybl-open-loadflow
 
 <details open>
-<summary>2025.1.0</summary>
+<summary>2025.0.0</summary>
 
-* [Expected 2025.1.0] Security Analysis: custom redistribution of injections lost by the contingency (https://github.com/powsybl/powsybl-open-loadflow/issues/1099).
-* [Expected 2025.1.0] ContingencyLoadFlowParameters extension support in Security Analysis (https://github.com/powsybl/powsybl-open-loadflow/pull/1156).
-* [Expected 2025.1.0] LfAction refactoring and area interchange target action support (https://github.com/powsybl/powsybl-open-loadflow/pull/1172).
-* [Expected 2025.1.0] Support outerLoopNames parameter in DC Load Flow (https://github.com/powsybl/powsybl-open-loadflow/pull/1159).
+* [Expected 2025.0.0] Security Analysis: custom redistribution of injections lost by the contingency (https://github.com/powsybl/powsybl-open-loadflow/issues/1099).
+* [Expected 2025.0.0] ContingencyLoadFlowParameters extension support in Security Analysis (https://github.com/powsybl/powsybl-open-loadflow/pull/1156).
+* [Expected 2025.0.0] LfAction refactoring and area interchange target action support (https://github.com/powsybl/powsybl-open-loadflow/pull/1172).
+* [Expected 2025.0.0] Support outerLoopNames parameter in DC Load Flow (https://github.com/powsybl/powsybl-open-loadflow/pull/1159).
 
 </details>
 
 
-<details open>
-<summary>2025.2.0</summary>
+<details>
+<summary>2025.1.0</summary>
 
-* [Expected 2025.2.0] Improved HVDC model (exact scope to be refined, see also iidm 1.14)
+* [Expected 2025.1.0] Improved HVDC model (exact scope to be refined, see also iidm 1.14)
 </details>
 
 <details>
@@ -178,31 +203,51 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 ## powsybl-diagram
 
 <details open>
+<summary>2025.0.0</summary>
+
+* [Expected 2025.0.0][network-area diagram] Represent subnetworks
+
+* [Expected 2025.0.0][network-area diagram] Allow line bending in NAD
+
+* [Expected 2025.0.0][network-area diagram] Dynamic expansion/deletion of voltage levels in NAD
+
+</details>
+
+<details>
 <summary>2025.1.0</summary>
 
-* [Expected 2025.1.0][network-area diagram] Performance evaluation:
+* [Expected 2025.1.0] Allow better diagram customization for Java users
 
-    - Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed performance and quality-wise
+* [Expected 2025.1.0][pypowsybl][powsybl-diagram] Allow better diagram customization for pypowsybl users
 
-    - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly possibly with some required changes in powsybl-diagram)
 
-* [Expected 2025.1.0][network-area diagram] Represent subnetworks
+
 
 </details>
 
 <details>
 <summary>2025.2.0</summary>
 
-* [Expected 2025.2.0] Allow better diagram customization for Java users
+* [Expected 2025.2.0][single-line diagram] Add documentation
 
-* [Expected 2025.2.0][pypowsybl][powsybl-diagram] Allow better diagram customization for pypowsybl users
+* [Expected 2025.2.0][single-line diagram] Expose SLD cells
+
+* [Expected 2025.2.0][network-area diagram] Performance evaluation:
+
+    - Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed performance and quality-wise
+
+    - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly possibly with some required changes in powsybl-diagram)
 
 </details>
 
 <details>
-<summary>2025.4.0</summary>
+<summary>2025.3.0</summary>
 
-* [Expected 2025.4.0][single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level
+* [Expected 2025.3.0][single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level
+
+* [Expected 2025.3.0][single-line diagram] Highlight electrical nodes on hover
+
+* [Expected 2025.3.0][single-line diagram] Improve snakeline drawing algorithm in multi-substation diagrams.
 
 </details>
 
@@ -213,16 +258,18 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 ## powsybl-network-viewer
 
 <details open>
-<summary>2025.1.0</summary>
+<summary>2025.0.0</summary>
 
-- [Expected 2025.1.0] Dynamically display/erase voltage levels in NAD
+- [Expected 2025.0.0] Dynamically display/erase voltage levels in NAD
+
+* [Expected 2025.0.0][network-area diagram] Allow line bending in NAD
 
 </details>
 
 <details>
 <summary>2025.3.0</summary>
 
-- [Expected 2025.3.0] Allow users to bend lines in NAD
+- [Expected 2025.3.0] Transfer existing map features to Powsybl 
 
 </details>
 
@@ -266,6 +313,20 @@ Latest version of XIIDM/JIIDM: 1.13 in dependencies 2024.2.0.
 
 
 ## pypowsybl
+
+<details open>
+<summary>2025.0.0</summary>
+
+- [2025.0.0] Open rao integration
+
+</details>
+
+<details>
+<summary>2025.1.0</summary>
+
+- [2025.1.0] Write documentation on internal mechanics of Pypowsybl 
+
+</details>
 
 <details>
 <summary>To be defined</summary>
