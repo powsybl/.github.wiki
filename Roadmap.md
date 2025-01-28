@@ -28,6 +28,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 * [Expected 2025.0.0] Security Analysis PreContingencyResult: support per component result status (https://github.com/powsybl/powsybl-core/issues/3156).
 * [Expected 2025.0.0] ReportNode API: allow translation
+</details>
 
 <details>
 <summary>2025.1.0</summary>
