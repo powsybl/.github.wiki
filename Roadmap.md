@@ -77,6 +77,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <summary>2025.0.0</summary>
 
 * [Expected 2025.0.0] CGMES: deprecate extension for control areas, use IIDM native class.
+* [Expected 2025.0.0] PSSE: support of node/breaker topology.
 
 </details>
 
@@ -104,15 +105,10 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <details>
 <summary>2025+</summary>
 
-* [Expected 2025+ ?] PSSE: support of node/breaker topology.
-
+* [Expected 2025+] PSSE: full export.
 * [Expected 2025+ ?] PowerFactory: updated export.
-
 * [Expected 2025+ ?] PowerFactory: management of line segments.
-
 * [Expected 2025+ ?] PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
-
-* [Expected 2025+ ?] PSSE: full export.
 
 </details>
 
