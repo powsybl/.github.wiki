@@ -33,7 +33,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <details>
 <summary>2025.1.0</summary>
 
-* [Expected 2025.1.0] _Improved HVDC model (exact scope to be refined)_
+* [Expected 2025.1.0] _Improved HVDC model (exact scope to be refined, design by end of March 2025)_
 * [Expected 2025.1.0] Complete the list of "adders by copy"
 * [Expected 2025.1.0] Add extensions on homopolar data for asymmetrical short-circuit simulations
 * [Expected 2025.1.0] _Add a check on minQ and maxQ for reactive capability curve in IIDM_
@@ -120,7 +120,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <details open>
 <summary>iidm 1.14</summary>
 
-* [iidm 1.14] Improved HVDC model (exact scope to be refined)
+* [iidm 1.14] Improved HVDC model (exact scope to be refined, design by end of March)
 * [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM
 * [iidm 1.14] Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers)
 
@@ -168,7 +168,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <details>
 <summary>2025.1.0</summary>
 
-* [Expected 2025.1.0] Improved HVDC model (exact scope to be refined, see also iidm 1.14)
+* [Expected 2025.1.0 or 2025.2.0] Improved HVDC model (exact scope to be refined, see also iidm 1.14)
 </details>
 
 <details>
