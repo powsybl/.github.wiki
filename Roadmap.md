@@ -169,6 +169,12 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <summary>2025.1.0</summary>
 
 * [Expected 2025.1.0 or 2025.2.0] Improved HVDC model (exact scope to be refined, see also iidm 1.14)
+* [Expected 2025.1.0] Robustify the remote voltage control algorithm (https://github.com/powsybl/powsybl-open-loadflow/pull/1135)
+* [Expected 2025.1.0 or 2025.2.0] Improve reporting of multi-thread Security Analysis ((https://github.com/powsybl/powsybl-open-loadflow/pull/1168))
+</details>
+
+<summary>2025.1.0</summary>
+* [Expected 2025.2.0] Additional parameters to adapt OpenLoadFlow to RTE internal use cases (list under review)
 </details>
 
 <details>
@@ -192,6 +198,14 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 * Add a new fast DC security analysis using the fast DC N-k computation engine
 
 * Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
+
+</details>
+
+<summary>Investigations</summary>
+
+* Accelerate OpenLoadFLow Newton Raphson (Examples https://github.com/powsybl/powsybl-open-loadflow/pull/1174 and https://github.com/powsybl/powsybl-open-loadflow/pull/778 )
+* Optional approximations to accelerate Security Analysis (ex https://github.com/powsybl/powsybl-open-loadflow/pull/1164)
+* Tools to detect (and optionally correct) inconsistent voltage targets (a possibly usefule byproduct of our effort to robustify remote control)
 
 </details>
 
