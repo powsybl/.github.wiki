@@ -318,6 +318,22 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 </details>
 
+<details>
+<summary>2025.2.0</summary>
+
+- Add intertemporal group constraints
+- Make Json imports and exports more user friendly 
+
+</details>
+
+<details>
+<summary>2025.3.0</summary>
+
+- Adapt FastRao for cost optimization (and multi timestamp)
+- Check feasibility for counter trading optimization (with merit order and or proportional glsk redistributing overflows)
+
+</details>
+
 
 ## pypowsybl
 
@@ -332,6 +348,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <summary>2025.1.0</summary>
 
 - [2025.1.0] Write documentation on internal mechanics of Pypowsybl 
+- Return a more friendly output (data frames) for Rao results
 
 </details>
 
@@ -344,6 +361,13 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 
 ## pypowsybl-jupyter
+
+<details>
+<summary>2025.1.0</summary>
+
+- [2025.1.0] Add a notebook to showcase OpenRao.
+
+</details>
 
 <details>
 <summary>To be defined</summary>
