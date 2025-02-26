@@ -78,6 +78,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <summary>2025.0.0</summary>
 
 * [Expected 2025.0.0] CGMES: deprecate extension for control areas, use IIDM native class.
+* [Expected 2025.0.0] CGMES: bus/breaker export option
 * [Expected 2025.0.0] PSSE: support of node/breaker topology.
 
 </details>
