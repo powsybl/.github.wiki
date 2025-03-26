@@ -12,8 +12,9 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 - Improve all README files and the README of the organization.
 - UX audit of web site (pending)
 
-## LFE security audit --> awaiting budget arbitrage
+## LFE security audit
 - Independant training: https://training.linuxfoundation.org/training/developing-secure-software-lfd121/ (in English, open)
+- Audit in progress
 
 
 ## Raising awareness around PowSyBl
