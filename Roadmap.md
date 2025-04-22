@@ -24,21 +24,22 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 ### Model / APIs
 
-<details open>
+<details>
 <summary>2025.0.0</summary>
 
-* [Expected 2025.0.0] Security Analysis PreContingencyResult: support per component result status (https://github.com/powsybl/powsybl-core/issues/3156).
+
 * [Expected 2025.0.0] ReportNode API: allow translation
 </details>
 
-<details>
+<details open>
 <summary>2025.1.0</summary>
 
 * [Expected 2025.1.0] _Improved HVDC model (exact scope to be refined, design by end of March 2025)_
-* [Expected 2025.1.0] Complete the list of "adders by copy"
-* [Expected 2025.1.0] Add extensions on homopolar data for asymmetrical short-circuit simulations
-* [Expected 2025.1.0] _Add a check on minQ and maxQ for reactive capability curve in IIDM_
-* [Expected 2025.1.0] _Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers)_
+* [Expected 2025.1.0] "Adders by copy", documentation [Issue](https://github.com/powsybl/powsybl-core/issues/3402)
+* [Expected 2025.1.0] _Add a check on minQ and maxQ for reactive capability curve in IIDM_ [PR](https://github.com/powsybl/powsybl-core/pull/3314)
+* [Expected 2025.1.0] _Boolean to activate/deactivate regulation for SVC without using `OFF` mode [Issue](https://github.com/powsybl/powsybl-core/issues/2790)_
+* [Expected 2025.1.0] _Solved tap position and solved section count [old PR](https://github.com/powsybl/powsybl-core/pull/2978) and [issue](https://github.com/powsybl/powsybl-core/issues/3413)_
+
 
 </details>
 
@@ -47,10 +48,11 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 * [Expected 2025.3.0] _Improved HVDC model (exact scope to be refined)_
 * [Expected 2025.3.0] _PQU diagram modeling_
-* [Expected 2025.3.0] _Solved tap position and solved section count (https://github.com/powsybl/powsybl-core/pull/2978)_
 * [Expected 2025.3.0] _Several extensions of the same class for the same extendable_
 * [Expected 2025.3.0] _New automaton systems_
 * [Expected 2025.3.0] Topology network modification for long-term studies
+* [Expected 2025.3.0] Add extensions on homopolar data for asymmetrical short-circuit simulations
+
 
 </details>
 
@@ -69,18 +71,30 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 * Security analysis with multi loadflow providers.
 
+* Security Analysis PreContingencyResult: support per component result status (https://github.com/powsybl/powsybl-core/issues/3156).
+
 </details>
 
 
 
 ### Conversions
 
-<details open>
+<details>
 <summary>2025.0.0</summary>
 
 * [Expected 2025.0.0] CGMES: deprecate extension for control areas, use IIDM native class.
 * [Expected 2025.0.0] CGMES: bus/breaker export option
 * [Expected 2025.0.0] PSSE: support of node/breaker topology.
+
+</details>
+
+<details open>
+<summary>2025.1.0</summary>
+
+* [Expected 2025.1.0] CGMES: Unit tests refactoring (HVDC part)
+* [Expected 2025.1.0] CGMES: Drop CIM14 support
+* [Expected 2025.1.0] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants (QoCDC rules)
+
 
 </details>
 
@@ -97,8 +111,6 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <details>
 <summary>2025.3.0</summary>
 
-* [Expected 2025.3.0] CGMES: updated import with SSH and TP only.
-* [Expected 2025.3.0] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants (QoCDC rules)
 * [Expected 2025.3.0] Full UCTE export
 * [Expected 2025.3.0] New import/export update API
 * [Expected 2025.3.0] Improve BIIDM import (beta feature)
