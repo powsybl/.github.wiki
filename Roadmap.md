@@ -98,6 +98,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 <details>
 <summary>2025.2.0</summary>
+
 * [Expected 2025.2.0] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants (QoCDC rules)
 * [Expected 2025.2.0] Refactor the CGMES unit tests (to avoid CI performance issue)
 * [Expected 2025.2.0] Add boolean for IIDM property CGMES import
