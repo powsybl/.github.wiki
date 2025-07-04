@@ -137,15 +137,14 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 * [iidm 1.14] Improved HVDC model (exact scope to be refined, design by end of March)
 * [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM
 * [iidm 1.14] Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers)
-
+* [iidm 1.14] Solved tap position and solved section count (https://github.com/powsybl/powsybl-core/issues/3413)
 </details>
+* [iidm 1.14] Phase tap changer remove `FIXED_TAP` regulation mode (https://github.com/powsybl/powsybl-core/issues/3344) and add the `loadTapChangingCapabilities` flag (https://github.com/powsybl/powsybl-core/pull/3438)
 
 <details>
 <summary>iidm 1.15</summary>
 
 * [iidm 1.15] Improved HVDC model (exact scope to be refined)
-
-* [iidm 1.15] Solved tap position and solved section count (https://github.com/powsybl/powsybl-core/pull/2978)
 
 * [iidm 1.15] Several extensions of the same class for the same extendable
 
