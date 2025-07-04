@@ -93,14 +93,12 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 * [Expected 2025.1.0] CGMES: Unit tests refactoring (HVDC part)
 * [Expected 2025.1.0] CGMES: Drop CIM14 support
-* [Expected 2025.1.0] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants (QoCDC rules)
-
 
 </details>
 
 <details>
 <summary>2025.2.0</summary>
-
+* [Expected 2025.2.0] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants (QoCDC rules)
 * [Expected 2025.2.0] Refactor the CGMES unit tests (to avoid CI performance issue)
 * [Expected 2025.2.0] Add boolean for IIDM property CGMES import
 * [Expected 2025.2.0] Ensure no modifications of network following CGMES export
@@ -134,7 +132,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <details open>
 <summary>iidm 1.14</summary>
 
-* [iidm 1.14] Improved HVDC model (exact scope to be refined, design by end of March)
+* [iidm 1.14] Improved detailed DC model (IIDM class API and implementation: https://github.com/powsybl/powsybl-core/pull/3439)
 * [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM
 * [iidm 1.14] Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers)
 * [iidm 1.14] Solved tap position and solved section count (https://github.com/powsybl/powsybl-core/issues/3413)
@@ -144,7 +142,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <details>
 <summary>iidm 1.15</summary>
 
-* [iidm 1.15] Improved HVDC model (exact scope to be refined)
+* [iidm 1.15] Improved detailed DC model (exact scope to be refined: DC topology processing, CGMES, Loadflow)
 
 * [iidm 1.15] Several extensions of the same class for the same extendable
 
