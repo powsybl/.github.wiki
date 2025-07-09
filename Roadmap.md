@@ -365,7 +365,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <details>
 <summary>2025.2.0</summary>
 
-- [2025.2.0] Update to java 21 version  
+- [2025.2.0] Update to java 21 version [pypowsybl#1037](https://github.com/powsybl/pypowsybl/issues/1037)
 
 - [2025.2.0] Write documentation on internal mechanics of Pypowsybl  
 
