@@ -358,8 +358,28 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 <details>
 <summary>2025.1.0</summary>
 
-- [2025.1.0] Write documentation on internal mechanics of Pypowsybl 
 - Return a more friendly output (data frames) for Rao results
+
+</details>
+
+<details>
+<summary>2025.2.0</summary>
+
+- [2025.2.0] Update to java 21 version  
+
+- [2025.2.0] Write documentation on internal mechanics of Pypowsybl  
+
+- [2025.2.0] Add scalable network modifications [pypowsybl#816](https://github.com/powsybl/pypowsybl/issues/816)  
+
+- [2025.2.0] Update existing operationnal limits value [pypowsybl#1021](https://github.com/powsybl/pypowsybl/issues/1021)  
+
+</details>
+
+
+<details>
+<summary>2025.3.0</summary>
+
+- [2025.3.0] Add limit reductions on security analysis [pypowsybl#817](https://github.com/powsybl/pypowsybl/issues/817) 
 
 </details>
 
@@ -368,6 +388,9 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 * C++ refactoring.
 
+* Compilation optimization to accelerate some process (file upload, loadflow...)
+
+* extensions in per units
 </details>
 
 
