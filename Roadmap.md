@@ -166,7 +166,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 ## powsybl-open-loadflow
 
-<details open>
+<details>
 <summary>2025.0.0</summary>
 
 * [Expected 2025.0.0] Security Analysis: custom redistribution of injections lost by the contingency (https://github.com/powsybl/powsybl-open-loadflow/issues/1099).
@@ -178,7 +178,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 </details>
 
 
-<details>
+<details open>
 <summary>2025.1.0</summary>
 
 * [Expected 2025.1.0 or 2025.2.0] Improved HVDC model (exact scope to be refined, see also iidm 1.14)
@@ -220,7 +220,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 ## powsybl-diagram
 
-<details open>
+<details>
 <summary>2025.0.0</summary>
 
 * [Expected 2025.0.0][network-area diagram] Represent subnetworks
@@ -231,7 +231,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 </details>
 
-<details>
+<details open>
 <summary>2025.1.0</summary>
 
 * [Expected 2025.1.0] Allow better diagram customization for Java users
@@ -348,14 +348,14 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 ## pypowsybl
 
-<details open>
+<details>
 <summary>2025.0.0</summary>
 
 - [2025.0.0] Open rao integration
 
 </details>
 
-<details>
+<details open>
 <summary>2025.1.0</summary>
 
 - Return a more friendly output (data frames) for Rao results
@@ -396,7 +396,7 @@ Next version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
 
 ## pypowsybl-jupyter
 
-<details>
+<details open>
 <summary>2025.1.0</summary>
 
 - [2025.1.0] Add a notebook to showcase OpenRao.
