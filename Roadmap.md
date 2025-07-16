@@ -48,6 +48,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 * [Expected 2025.2.0] _Detailed HVDC model (with topology processing and SerDe)_
 * [Expected 2025.2.0] Renewable energy regulation law extension
+* [Expected 2025.2.0] Add new conditions to the condition model in the security analysis API : active power monitoring condition and composite condition with boolean operator
 
 </details>
 
@@ -202,6 +203,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 * [Expected 2025.2.0] Detailed HVDC model support
 * [Expected 2025.2.0] Fast Decoupled AC Newton-Raphson
+* [Expected 2025.2.0] Support new conditions introduced in powsybl-core : active power monitoring condition and composite condition with boolean operator
 
 </details>
 
