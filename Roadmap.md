@@ -283,8 +283,6 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 - [Expected 2025.0.0] Dynamically display/erase voltage levels in NAD
 
-* [Expected 2025.0.0][network-area diagram] Allow line bending in NAD
-
 </details>
 
 <details>
