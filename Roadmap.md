@@ -198,11 +198,17 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 </details>
 
 <details>
-
 <summary>2025.2.0</summary>
 
 * [Expected 2025.2.0] Detailed HVDC model support
 * [Expected 2025.2.0] Fast Decoupled AC Newton-Raphson
+
+</details>
+
+<details>
+<summary>2025.3.0</summary>
+
+* [Expected 2025.3.0] Coupled AC-DC grids resolution
 
 </details>
 
