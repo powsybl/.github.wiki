@@ -35,7 +35,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details open>
 <summary>2025.1.0</summary>
 
-* [2025.1.0] _Detailed HVDC model_
+* [2025.1.0] _Detailed HVDC model (beta)_
 * [2025.1.0] "Adders by copy", documentation [Issue](https://github.com/powsybl/powsybl-core/issues/3402)
 * [2025.1.0] _Boolean to activate/deactivate regulation for SVC without using `OFF` mode [Issue](https://github.com/powsybl/powsybl-core/issues/2790)_
 * [2025.1.0] _Solved tap position and solved section count_
@@ -44,14 +44,16 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 </details>
 
 <details>
-<summary>2025.3.0</summary>
+<summary>2025.2.0</summary>
+
+* [Expected 2025.2.0] _Detailed HVDC model (with topology processing and SerDe)_
 * [Expected 2025.2.0] Renewable energy regulation law extension
+
 </details>
 
 <details>
 <summary>2025.3.0</summary>
 
-* [Expected 2025.3.0] _Improved HVDC model (exact scope to be refined)_
 * [Expected 2025.3.0] _PQU diagram modeling_
 * [Expected 2025.3.0] _Several extensions of the same class_
 * [Expected 2025.3.0] Topology network modification for long-term studies
@@ -144,7 +146,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details open>
 <summary>iidm 1.14</summary>
 
-* [iidm 1.14] Improved detailed DC model (IIDM class API and implementation: https://github.com/powsybl/powsybl-core/pull/3439)
+* [iidm 1.14] Detailed detailed DC model (IIDM class API and implementation: https://github.com/powsybl/powsybl-core/pull/3439)
 * [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM
 * [iidm 1.14] Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers)
 * [iidm 1.14] Solved tap position and solved section count (https://github.com/powsybl/powsybl-core/issues/3413)
@@ -192,17 +194,21 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details open>
 <summary>2025.1.0</summary>
 
-* [Expected 2025.1.0 or 2025.2.0] Improved HVDC model (exact scope to be refined, see also iidm 1.14)
 
 * [Expected 2025.1.0] Additional parameters to adapt OpenLoadFlow to RTE internal use cases (list under review)
 </details>
 
-
-
 <details>
-<summary>2025+</summary>
 
-* [Expected 2025+] Fast Decoupled AC Newton-Raphson
+<summary>2025.2.0</summary>
+
+* [Expected 2025.2.0] Detailed HVDC model support
+* [Expected 2025.2.0] Fast Decoupled AC Newton-Raphson
+
+</details>
+
+<summary>2026+</summary>
+
 * [Expected 2025+] Plugin mechanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
 * [Expected 2025+] Improved HVDC & TCSC simulation & actions/operator strategies
 
