@@ -35,7 +35,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details open>
 <summary>2025.1.0</summary>
 
-* [2025.1.0] _Improved HVDC model (exact scope to be refined, design by end of March 2025)_
+* [2025.1.0] _Detailed HVDC model_
 * [2025.1.0] "Adders by copy", documentation [Issue](https://github.com/powsybl/powsybl-core/issues/3402)
 * [2025.1.0] _Boolean to activate/deactivate regulation for SVC without using `OFF` mode [Issue](https://github.com/powsybl/powsybl-core/issues/2790)_
 * [2025.1.0] _Solved tap position and solved section count_
