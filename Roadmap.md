@@ -194,7 +194,6 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details open>
 <summary>2025.1.0</summary>
 
-
 * [Expected 2025.1.0] Additional parameters to adapt OpenLoadFlow to RTE internal use cases (list under review)
 </details>
 
@@ -207,6 +206,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 </details>
 
+<details>
 <summary>2026+</summary>
 
 * [Expected 2025+] Plugin mechanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
