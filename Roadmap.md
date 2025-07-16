@@ -146,7 +146,9 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details open>
 <summary>iidm 1.14</summary>
 
-* [iidm 1.14] Detailed detailed DC model (IIDM class API and implementation: https://github.com/powsybl/powsybl-core/pull/3439)
+* [iidm 1.14] Detailed DC model
+  * beta in 2025.1.0 (IIDM class API and implementation: https://github.com/powsybl/powsybl-core/pull/3439)
+  * finalized in 2025.2.0 with topology processing and SerDe support
 * [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM
 * [iidm 1.14] Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers)
 * [iidm 1.14] Solved tap position and solved section count (https://github.com/powsybl/powsybl-core/issues/3413)
@@ -155,8 +157,6 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 <details>
 <summary>iidm 1.15</summary>
-
-* [iidm 1.15] Improved detailed DC model (exact scope to be refined: DC topology processing, CGMES, Loadflow)
 
 * [iidm 1.15] Several extensions of the same class for the same extendable
 
