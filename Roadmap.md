@@ -46,7 +46,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details>
 <summary>2025.2.0</summary>
 
-* [Expected 2025.2.0] _Detailed HVDC model (with topology processing and SerDe)_
+* [Expected 2025.2.0] _Detailed HVDC model (topology processing)_
 * [Expected 2025.2.0] Renewable energy regulation law extension
 * [Expected 2025.2.0] Add new conditions to the condition model in the security analysis API : active power monitoring condition and composite condition with boolean operator
 
@@ -55,6 +55,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details>
 <summary>2025.3.0</summary>
 
+* [Expected 2025.2.0] _Detailed HVDC model (iIDM SerDe)_
 * [Expected 2025.3.0] _PQU diagram modeling_
 * [Expected 2025.3.0] _Several extensions of the same class_
 * [Expected 2025.3.0] Topology network modification for long-term studies
@@ -131,12 +132,12 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 </details>
 
 <details>
-<summary>2025+</summary>
+<summary>2026+</summary>
 
-* [Expected 2025+] PSSE: full export.
-* [Expected 2025+ ?] PowerFactory: updated export.
-* [Expected 2025+ ?] PowerFactory: management of line segments.
-* [Expected 2025+ ?] PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
+* [Expected 2026+] PSSE: full export.
+* [Expected 2026+ ?] PowerFactory: updated export.
+* [Expected 2026+ ?] PowerFactory: management of line segments.
+* [Expected 2026+ ?] PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
 
 </details>
 
@@ -149,7 +150,8 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 * [iidm 1.14] Detailed DC model
   * beta in 2025.1.0 (IIDM class API and implementation: https://github.com/powsybl/powsybl-core/pull/3439)
-  * finalized in 2025.2.0 with topology processing and SerDe support
+  * continued in 2025.2.0 with topology processing
+  * SerDe support in 2025.3.0 with iidm 1.15
 * [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM
 * [iidm 1.14] Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers)
 * [iidm 1.14] Solved tap position and solved section count (https://github.com/powsybl/powsybl-core/issues/3413)
@@ -165,15 +167,17 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 * [iidm 1.15] _Add a check on minQ and maxQ for reactive capability curve in IIDM_ [PR](https://github.com/powsybl/powsybl-core/pull/3314)
 
+* [iidm 1.15] Detailed DC model iIDM SerDe support
+
 </details>
 
 
 <details>
-<summary>2025+</summary>
+<summary>2026+</summary>
 
-* [Expected 2025+] Power Transfer Corridor model
-* [Expected 2025+] TCSC model
-* [Expected 2025+] Limits: TATL dependent on pre-contingency loading
+* [Expected 2026+] Power Transfer Corridor model
+* [Expected 2026+] TCSC model
+* [Expected 2026+] Limits: TATL dependent on pre-contingency loading
 
 </details>
 
@@ -201,7 +205,6 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details>
 <summary>2025.2.0</summary>
 
-* [Expected 2025.2.0] Detailed HVDC model support
 * [Expected 2025.2.0] Fast Decoupled AC Newton-Raphson
 * [Expected 2025.2.0] Support new conditions introduced in powsybl-core : active power monitoring condition and composite condition with boolean operator
 
@@ -210,15 +213,16 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details>
 <summary>2025.3.0</summary>
 
-* [Expected 2025.3.0] Coupled AC-DC grids resolution
+* [Expected 2025.3.0] Detailed HVDC model support
 
 </details>
 
 <details>
 <summary>2026+</summary>
 
-* [Expected 2025+] Plugin mechanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
-* [Expected 2025+] Improved HVDC & TCSC simulation & actions/operator strategies
+* [Expected 2026+] Plugin mechanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
+* [Expected 2026+] Improved HVDC & TCSC simulation & actions/operator strategies
+* [Expected 2026+] Coupled AC-DC grids resolution
 
 </details>
 
@@ -335,9 +339,9 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 ## powsybl-entsoe
 
 <details>
-<summary>2025+</summary>
+<summary>2026+</summary>
 
-* [Expected 2025+] open-loadflow GLSK balance adjustment plugin (https://github.com/powsybl/powsybl-entsoe/issues/137)
+* [Expected 2026+] open-loadflow GLSK balance adjustment plugin (https://github.com/powsybl/powsybl-entsoe/issues/137)
 
 </details>
 
