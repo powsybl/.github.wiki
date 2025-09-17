@@ -32,7 +32,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 * [Expected 2025.0.0] ReportNode API: allow translation
 </details>
 
-<details open>
+<details>
 <summary>2025.1.0</summary>
 
 * [2025.1.0] _Detailed HVDC model (beta)_
@@ -43,11 +43,10 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 </details>
 
-<details>
+<details open>
 <summary>2025.2.0</summary>
 
 * [Expected 2025.2.0] _Detailed HVDC model (topology processing)_
-* [Expected 2025.2.0] Renewable energy regulation law extension
 * [Expected 2025.2.0] Add new conditions to the condition model in the security analysis API : active power monitoring condition and composite condition with boolean operator
 
 </details>
@@ -61,8 +60,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 * [Expected 2025.3.0] Topology network modification for long-term studies
 * [Expected 2025.3.0] Add extensions on homopolar data for asymmetrical short-circuit simulations
 * [Expected 2025.3.0] _Add a check on minQ and maxQ for reactive capability curve in IIDM_ [PR](https://github.com/powsybl/powsybl-core/pull/3314)
-* [Expected 2025.3.0] Make SSH mode more robust to bad data
-
+* [Expected 2025.3.0] Renewable energy regulation law extension
 
 
 </details>
@@ -102,7 +100,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 </details>
 
-<details open>
+<details>
 <summary>2025.1.0</summary>
 
 * [2025.1.0] CGMES: Unit tests refactoring (HVDC part)
@@ -111,10 +109,10 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 </details>
 
-<details>
+<details open>
 <summary>2025.2.0</summary>
 
-* [Expected 2025.2.0] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants (QoCDC rules)
+* [Expected 2025.2.0] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants (QoCDC rules) (part 1)
 * [Expected 2025.2.0] Refactor the CGMES unit tests (to avoid CI performance issue)
 * [Expected 2025.2.0] Add boolean for IIDM CGMES property import
 * [Expected 2025.2.0] Change export in order not to rely on properties
@@ -124,7 +122,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details>
 <summary>2025.3.0</summary>
 
-* [Expected 2025.3.0] Full UCTE export
+* [Expected 2025.3.0] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants (QoCDC rules) (part 2)
 * [Expected 2025.3.0] Improve BIIDM import (beta feature)
 * [Expected 2025.3.0] Ensure no modifications of network following CGMES import
 * [Expected 2025.3.0] No default value when importing EQ file alone
@@ -138,7 +136,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 * [Expected 2026+ ?] PowerFactory: updated export.
 * [Expected 2026+ ?] PowerFactory: management of line segments.
 * [Expected 2026+ ?] PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
-
+* [Expected 2026+] Full UCTE export
 </details>
 
 
@@ -196,13 +194,13 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 </details>
 
 
-<details open>
+<details>
 <summary>2025.1.0</summary>
 
 * [Expected 2025.1.0] Additional parameters to adapt OpenLoadFlow to RTE internal use cases (list under review)
 </details>
 
-<details>
+<details open>
 <summary>2025.2.0</summary>
 
 * [Expected 2025.2.0] Fast Decoupled AC Newton-Raphson
@@ -257,7 +255,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 </details>
 
-<details open>
+<details>
 <summary>2025.1.0</summary>
 
 * [2025.1.0] Allow better diagram customization for Java users
@@ -268,22 +266,24 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 </details>
 
-<details>
+<details open>
 <summary>2025.2.0</summary>
 
-* [Expected 2025.2.0][single-line diagram] Add documentation
-* [Expected 2025.2.0][network-area diagram] Performance evaluation:
-    - Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed performance and quality-wise
-    - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly possibly with some required changes in powsybl-diagram)
-* [Expected 2025.2.0][single-line diagram] Improve multi-substation diagram performance (snakeline drawing algorithm in particular)
+* [Expected 2025.2.0][single-line diagram] SLD Display tee-points inside voltage levels
+* [Expected 2025.2.0][single-line diagram] SLD Custom style provider
+* [Expected 2025.2.0][single-line diagram] Add generator subtypes icons
 
 </details>
 
 <details>
 <summary>2025.3.0</summary>
 
+* [Expected 2025.3.0][single-line diagram] Add documentation
+* [Expected 2025.3.0][network-area diagram] Performance evaluation:
+    - Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed performance and quality-wise
+    - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly possibly with some required changes in powsybl-diagram)
+* [Expected 2025.3.0][single-line diagram] Improve multi-substation diagram performance (snakeline drawing algorithm in particular)
 * [Expected 2025.3.0][single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level
-* [Expected 2025.3.0][single-line diagram] Display tee-points inside voltage levels
 
 </details>
 
@@ -296,14 +296,14 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 ## powsybl-network-viewer
 
-<details open>
+<details>
 <summary>2025.0.0</summary>
 
 - [Expected 2025.0.0] Dynamically display/erase voltage levels in NAD
 
 </details>
 
-<details>
+<details open>
 <summary>2025.2.0</summary>
 
 * [Expected 2025.2.0][network-area diagram] Allow line bending in NAD
@@ -320,13 +320,21 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 ## powsybl-dynawo
 
-<details open>
+<details>
 <summary>2025.1.0</summary>
 
 * [Expected 2025.1.0] Add margin calculation
 
 </details>
 
+
+<details open>
+<summary>2025.2.0</summary>
+
+* [Expected 2025.2.0] Handle bugs
+* [2025.2.0] Update to java 21 version [dynawo#501](https://github.com/powsybl/powsybl-dynawo/pull/501)
+
+</details>
 
 <details>
 <summary>To be defined</summary>
@@ -338,6 +346,13 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 ## powsybl-entsoe
 
+<details open>
+<summary>2025.2.0</summary>
+
+* [2025.2.0] Update to java 21 [#212](https://github.com/powsybl/powsybl-entsoe/pull/212)
+
+</details>
+
 <details>
 <summary>2026+</summary>
 
@@ -348,18 +363,19 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 ## powsybl-open-rao
 
-<details open>
+<details>
 <summary>2025.1.0</summary>
 
 - [2025.1.0] Support for inter-temporal constraints and counter-trading remedial actions. FastRAO, a heuristic RAO implementation. 
 
 </details>
 
-<details>
+<details open>
 <summary>2025.2.0</summary>
 
-- Add intertemporal group constraints
-- Make Json imports and exports more user friendly 
+- [2025.2.0] Update to java 21 [#1442](https://github.com/powsybl/powsybl-open-rao/issues/1442)
+- [2025.2.0] Add intertemporal group constraints
+- [2025.2.0] Make Json imports and exports more user friendly 
 
 </details>
 
@@ -381,14 +397,14 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 </details>
 
-<details open>
+<details>
 <summary>2025.1.0</summary>
 
 - Return a more friendly output (data frames) for Rao results
 
 </details>
 
-<details>
+<details open>
 <summary>2025.2.0</summary>
 
 - [2025.2.0] Update to java 21 version [pypowsybl#1037](https://github.com/powsybl/pypowsybl/issues/1037)
