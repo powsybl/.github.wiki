@@ -211,7 +211,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details>
 <summary>2025.3.0</summary>
 
-* [Expected 2025.3.0] Detailed HVDC model support
+* [Expected 2025.3.0, likely delayed 2026+] Detailed HVDC model support
 
 </details>
 
