@@ -47,20 +47,20 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <summary>2025.2.0</summary>
 
 * [Expected 2025.2.0] _Detailed HVDC model (topology processing)_
-* [Expected 2025.2.0] Add new conditions to the condition model in the security analysis API : active power monitoring condition and composite condition with boolean operator
 
 </details>
 
 <details>
 <summary>2025.3.0</summary>
 
-* [Expected 2025.2.0] _Detailed HVDC model (iIDM SerDe)_
+* [Expected 2025.3.0] _Detailed HVDC model (IIDM SerDe)_ [Issue](https://github.com/powsybl/powsybl-core/issues/3488)
 * [Expected 2025.3.0] _PQU diagram modeling_
 * [Expected 2025.3.0] _Several extensions of the same class_
 * [Expected 2025.3.0] Topology network modification for long-term studies
 * [Expected 2025.3.0] Add extensions on homopolar data for asymmetrical short-circuit simulations
 * [Expected 2025.3.0] _Add a check on minQ and maxQ for reactive capability curve in IIDM_ [PR](https://github.com/powsybl/powsybl-core/pull/3314)
 * [Expected 2025.3.0] Renewable energy regulation law extension
+* [Expected 2025.3.0] Add new conditions to the condition model in the security analysis API: active power monitoring condition and composite condition with boolean operator
 
 
 </details>
@@ -147,9 +147,9 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <summary>iidm 1.14</summary>
 
 * [iidm 1.14] Detailed DC model
-  * beta in 2025.1.0 (IIDM class API and implementation: https://github.com/powsybl/powsybl-core/pull/3439)
-  * continued in 2025.2.0 with topology processing
-  * SerDe support in 2025.3.0 with iidm 1.15
+  * beta in 2025.1.0: (IIDM class API and implementation [PR](https://github.com/powsybl/powsybl-core/pull/3439)
+  * continued in 2025.2.0 with topology processing [PR](https://github.com/powsybl/powsybl-core/pull/3520)
+  * SerDe support in 2025.3.0 with iidm 1.15 [Issue](https://github.com/powsybl/powsybl-core/issues/3488)
 * [iidm 1.14] Add a check on minQ and maxQ for reactive capability curve in IIDM
 * [iidm 1.14] Boolean to activate/deactivate regulation for SVC (https://github.com/powsybl/powsybl-core/issues/2790) without using `OFF` mode (same issue for phase tap changers)
 * [iidm 1.14] Solved tap position and solved section count (https://github.com/powsybl/powsybl-core/issues/3413)
@@ -165,13 +165,21 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 * [iidm 1.15] _Add a check on minQ and maxQ for reactive capability curve in IIDM_ [PR](https://github.com/powsybl/powsybl-core/pull/3314)
 
-* [iidm 1.15] Detailed DC model iIDM SerDe support
+* [iidm 1.15] Detailed DC model iIDM SerDe support [Issue](https://github.com/powsybl/powsybl-core/issues/3488)
 
 </details>
 
 
 <details>
 <summary>2026+</summary>
+
+empty
+
+</details>
+
+
+<details>
+<summary>To be defined</summary>
 
 * [Expected 2026+] Power Transfer Corridor model
 * [Expected 2026+] TCSC model
@@ -204,7 +212,6 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <summary>2025.2.0</summary>
 
 * [Expected 2025.2.0] Fast Decoupled AC Newton-Raphson
-* [Expected 2025.2.0] Support new conditions introduced in powsybl-core : active power monitoring condition and composite condition with boolean operator
 
 </details>
 
@@ -212,15 +219,14 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <summary>2025.3.0</summary>
 
 * [Expected 2025.3.0, likely delayed 2026+] Detailed HVDC model support
-* [Expected 2025.3.0] Work on acceleration of OpenLoadFlow solver 
+* [Expected 2025.3.0] Work on acceleration of OpenLoadFlow solver
+* [Expected 2025.3.0] Support new conditions introduced in powsybl-core: active power monitoring condition and composite condition with boolean operator
 
 </details>
 
 <details>
 <summary>2026+</summary>
 
-* [Expected 2026+] Plugin mechanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
-* [Expected 2026+] Improved HVDC & TCSC simulation & actions/operator strategies
 * [Expected 2026+] Coupled AC-DC grids resolution
 
 </details>
@@ -229,18 +235,15 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <summary>To be defined</summary>
 
 * Support of operator strategies in contingency context none (preventive operator strategy).
-
 * Improve performances of incremental graph connectivity for security analysis with operator strategies.
-
 * [Best effort] Asymmetrical calculations for transformers.
-
 * Add a new fast DC security analysis using the fast DC N-k computation engine
-
 * Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
-
 * Optional approximations to accelerate Security Analysis (ex https://github.com/powsybl/powsybl-open-loadflow/pull/1164)
-
 * Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control) - https://github.com/powsybl/powsybl-open-loadflow/pull/1115
+* Plugin mechanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
+* Improved HVDC & TCSC simulation & actions/operator strategies
+
 </details>
 
 
