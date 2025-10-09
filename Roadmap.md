@@ -237,8 +237,6 @@ empty
 * Support of operator strategies in contingency context none (preventive operator strategy).
 * Improve performances of incremental graph connectivity for security analysis with operator strategies.
 * [Best effort] Asymmetrical calculations for transformers.
-* Add a new fast DC security analysis using the fast DC N-k computation engine
-* Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
 * Optional approximations to accelerate Security Analysis (ex https://github.com/powsybl/powsybl-open-loadflow/pull/1164)
 * Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control) - https://github.com/powsybl/powsybl-open-loadflow/pull/1115
 * Plugin mechanism to describe custom balancing / power shifts (https://github.com/powsybl/powsybl-open-loadflow/issues/979)
