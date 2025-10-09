@@ -212,6 +212,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <summary>2025.3.0</summary>
 
 * [Expected 2025.3.0, likely delayed 2026+] Detailed HVDC model support
+* [Expected 2025.3.0] Work on acceleration of OpenLoadFlow solver (Examples https://github.com/powsybl/powsybl-open-loadflow/pull/1174 and https://github.com/powsybl/powsybl-open-loadflow/pull/778 )
 
 </details>
 
@@ -236,8 +237,6 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 * Add a new fast DC security analysis using the fast DC N-k computation engine
 
 * Model actions in the fast DC N-k computation engine, starting with PST actions, then the other action types
-
-* Accelerate OpenLoadFLow Newton Raphson (Examples https://github.com/powsybl/powsybl-open-loadflow/pull/1174 and https://github.com/powsybl/powsybl-open-loadflow/pull/778 )
 
 * Optional approximations to accelerate Security Analysis (ex https://github.com/powsybl/powsybl-open-loadflow/pull/1164)
 
