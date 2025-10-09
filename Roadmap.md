@@ -240,7 +240,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 * Optional approximations to accelerate Security Analysis (ex https://github.com/powsybl/powsybl-open-loadflow/pull/1164)
 
-* Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control)
+* Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control) - https://github.com/powsybl/powsybl-open-loadflow/pull/1115
 </details>
 
 
