@@ -212,7 +212,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <summary>2025.3.0</summary>
 
 * [Expected 2025.3.0, likely delayed 2026+] Detailed HVDC model support
-* [Expected 2025.3.0] Work on acceleration of OpenLoadFlow solver (Examples https://github.com/powsybl/powsybl-open-loadflow/pull/1174 and https://github.com/powsybl/powsybl-open-loadflow/pull/778 )
+* [Expected 2025.3.0] Work on acceleration of OpenLoadFlow solver 
 
 </details>
 
