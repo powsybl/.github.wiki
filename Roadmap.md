@@ -109,7 +109,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 </details>
 
-<details open>
+<details>
 <summary>2025.2.0</summary>
 
 * [Expected 2025.2.0] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants (QoCDC rules) (part 1)
@@ -119,7 +119,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 </details>
 
-<details>
+<details open>
 <summary>2025.3.0</summary>
 
 * [Expected 2025.3.0] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants (QoCDC rules) (part 2)
@@ -143,7 +143,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 ### New version of XIIDM/JIIDM/BIIDM
 
-<details open>
+<details>
 <summary>iidm 1.14</summary>
 
 * [iidm 1.14] Detailed DC model
@@ -156,10 +156,12 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 * [iidm 1.14] Phase tap changer remove `FIXED_TAP` regulation mode (https://github.com/powsybl/powsybl-core/issues/3344) and add the `loadTapChangingCapabilities` flag (https://github.com/powsybl/powsybl-core/pull/3438)
 </details>
 
-<details>
+<details open>
 <summary>iidm 1.15</summary>
 
 * [iidm 1.15] Several extensions of the same class for the same extendable
+
+* [iidm 1.15] Add properties for any IIDM object
 
 * [iidm 1.15] PQU diagram modeling
 
@@ -208,14 +210,14 @@ empty
 * [Expected 2025.1.0] Additional parameters to adapt OpenLoadFlow to RTE internal use cases (list under review)
 </details>
 
-<details open>
+<details>
 <summary>2025.2.0</summary>
 
 * [Expected 2025.2.0] Fast Decoupled AC Newton-Raphson
 
 </details>
 
-<details>
+<details open>
 <summary>2025.3.0</summary>
 
 * [Expected 2025.3.0, likely delayed 2026+] Detailed HVDC model support
@@ -266,7 +268,7 @@ empty
 
 </details>
 
-<details open>
+<details>
 <summary>2025.2.0</summary>
 
 * [Expected 2025.2.0][single-line diagram] SLD Display tee-points inside voltage levels
@@ -275,7 +277,7 @@ empty
 
 </details>
 
-<details>
+<details open>
 <summary>2025.3.0</summary>
 
 * [Expected 2025.3.0][single-line diagram] Add documentation
@@ -303,14 +305,14 @@ empty
 
 </details>
 
-<details open>
+<details>
 <summary>2025.2.0</summary>
 
 * [Expected 2025.2.0][network-area diagram] Allow line bending in NAD
 
 </details>
 
-<details>
+<details open>
 <summary>2025.3.0</summary>
 
 - [Expected 2025.3.0] Transfer existing map features to Powsybl 
