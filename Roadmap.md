@@ -357,6 +357,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details open>
 <summary>2025.3.0</summary>
 
+* [2025.3.0] Add ReportNode French translations
 </details>
 
 <details>
