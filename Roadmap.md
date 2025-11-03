@@ -389,10 +389,24 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details open>
 <summary>2025.3.0</summary>
 
-- Adapt FastRao for cost optimization (and multi timestamp)
-- Check feasibility for counter trading optimization (with merit order and or proportional glsk redistributing overflows)
+- [2025.3.0] PST regulation at the end of RAO optimization
+- [2025.3.0] Split HVDC range action into a network action and a range action
+- [2025.3.0] Handle import of preventive and curative HVDC range actions in CIM format
+- [2025.3.0] Re-evaluate onFlowConstraint after each leaf
+- [2025.3.0] Make OneStateOnlyRaoResultImpl more robust
 
 </details>
+
+<details>
+<summary>2026.0.0</summary>
+
+- [2026.0.0] Multithreading on the MARMOT intertemporal module
+- [2026.0.0] Add new constraints to MARMOT intertemporal MIP
+- [2026.0.0] Computation unit aligned with objective function
+- [2026.0.0] Add report nodes on module ra-optimisation
+
+</details>
+
 
 
 ## pypowsybl
@@ -431,7 +445,15 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 - [2025.3.0] Make FastRAO parameters available
 - [2025.3.0] Add scalable network modification
 - [2025.3.0] Write documentation on internal mechanics of Pypowsybl  
- 
+- [2025.3.0] Import RAO result file for monitoring
+
+</details>
+
+<details >
+<summary>2026.0.0</summary>
+
+- [2026.0.0] Update parameters and include FastRao parameters
+- [2026.0.0] Specify purpose of GLSK file
 
 </details>
 
