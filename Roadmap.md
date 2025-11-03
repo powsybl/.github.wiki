@@ -1,21 +1,11 @@
 ## General information
 
-Next release trains expected in 2025 in March, June, October and December. More details for the next release train [here](https://github.com/orgs/powsybl/projects/32/views/1).
-
-Upgrade to Java 21: September 2025
-
-Latest version of XIIDM/JIIDM: 1.14 in dependencies 2025.1.0 (June)
+Release trains expected in 2025 in March, June, October and December. More details for the release train in December [here](https://github.com/orgs/powsybl/projects/41).
 
 New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 ## Documentation
 - Improve all README files and the README of the organization.
-- UX audit of web site (pending)
-
-## LFE security audit
-- Independant training: https://training.linuxfoundation.org/training/developing-secure-software-lfd121/ (in English, open)
-- Audit done, security-related released published (powsybl-dependencies 2025.0.2)
-- Report and blog post to be published this summer
 
 
 ## Raising awareness around PowSyBl
@@ -43,30 +33,35 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 </details>
 
-<details open>
+<details>
 <summary>2025.2.0</summary>
 
 * [Expected 2025.2.0] _Detailed HVDC model (topology processing)_
 
 </details>
 
-<details>
+<details open>
 <summary>2025.3.0</summary>
 
-* [Expected 2025.3.0] _Detailed HVDC model (IIDM SerDe)_ [Issue](https://github.com/powsybl/powsybl-core/issues/3488)
-* [Expected 2025.3.0] _PQU diagram modeling_
-* [Expected 2025.3.0] _Several extensions of the same class_
+* [Expected 2025.3.0] Detailed HVDC model (IIDM SerDe)_ [Issue](https://github.com/powsybl/powsybl-core/issues/3488)
+* [Expected 2025.3.0] PQU diagram modeling
+* [Expected 2025.3.0] Several extensions of the same class
 * [Expected 2025.3.0] Topology network modification for long-term studies
 * [Expected 2025.3.0] Add extensions on homopolar data for asymmetrical short-circuit simulations
-* [Expected 2025.3.0] _Add a check on minQ and maxQ for reactive capability curve in IIDM_ [PR](https://github.com/powsybl/powsybl-core/pull/3314)
+* [Expected 2025.3.0] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3314)
 * [Expected 2025.3.0] Renewable energy regulation law extension
 * [Expected 2025.3.0] Add new conditions to the condition model in the security analysis API: active power monitoring condition and composite condition with boolean operator
-
+* [Expected 2025.3.0] Add a localTargetV to a generator [Issue](https://github.com/powsybl/powsybl-core/issues/3537)
+* [Expected 2025.3.0] Make IIDM objects properties bearers [Issue](https://github.com/powsybl/powsybl-core/issues/3518)
 
 </details>
 
 <details>
 <summary>To be defined</summary>
+
+* Renewable energy voltage regulation law extension
+
+* Handle connectable objects (Battery, Generator, VSC...) voltage regulation in a common object
 
 * Shunt compensator regulation action.
 
@@ -123,7 +118,6 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <summary>2025.3.0</summary>
 
 * [Expected 2025.3.0] CGMES: import of EQ and multiple SSH, TP and SV profiles using variants (QoCDC rules) (part 2)
-* [Expected 2025.3.0] Improve BIIDM import (beta feature)
 * [Expected 2025.3.0] Ensure no modifications of network following CGMES import
 * [Expected 2025.3.0] No default value when importing EQ file alone
 
@@ -132,6 +126,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details>
 <summary>2026+</summary>
 
+* [Expected 2026+] Improve BIIDM import (beta feature)
 * [Expected 2026+] PSSE: full export.
 * [Expected 2026+ ?] PowerFactory: updated export.
 * [Expected 2026+ ?] PowerFactory: management of line segments.
@@ -159,23 +154,22 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details open>
 <summary>iidm 1.15</summary>
 
-* [iidm 1.15] Several extensions of the same class for the same extendable
-
 * [iidm 1.15] Add properties for any IIDM object
 
 * [iidm 1.15] PQU diagram modeling
 
-* [iidm 1.15] _Add a check on minQ and maxQ for reactive capability curve in IIDM_ [PR](https://github.com/powsybl/powsybl-core/pull/3314)
+* [iidm 1.15] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3314)
 
 * [iidm 1.15] Detailed DC model iIDM SerDe support [Issue](https://github.com/powsybl/powsybl-core/issues/3488)
 
+* [iidm 1.15] Add a localTargetV to a Generator [Issue](https://github.com/powsybl/powsybl-core/issues/3537)
 </details>
 
 
 <details>
-<summary>2026+</summary>
+<summary>2026+ iidm 1.16</summary>
 
-empty
+* [iidm 1.16] Have a Connectable common object for voltage regulation [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 
 </details>
 
@@ -220,7 +214,6 @@ empty
 <details open>
 <summary>2025.3.0</summary>
 
-* [Expected 2025.3.0, likely delayed 2026+] Detailed HVDC model support
 * [Expected 2025.3.0] Work on acceleration of OpenLoadFlow solver
 * [Expected 2025.3.0] Support new conditions introduced in powsybl-core: active power monitoring condition and composite condition with boolean operator
 
@@ -230,7 +223,7 @@ empty
 <summary>2026+</summary>
 
 * [Expected 2026+] Coupled AC-DC grids resolution
-
+* [Expected 2026+] Detailed HVDC model support
 </details>
 
 <details>
@@ -308,15 +301,13 @@ empty
 <details>
 <summary>2025.2.0</summary>
 
-* [Expected 2025.2.0][network-area diagram] Allow line bending in NAD
-
 </details>
 
 <details open>
 <summary>2025.3.0</summary>
 
 - [Expected 2025.3.0] Transfer existing map features to Powsybl 
-
+- [Expected 2025.3.0][network-area diagram] Allow line bending in NAD
 </details>
 
 
@@ -325,16 +316,24 @@ empty
 <details>
 <summary>2025.1.0</summary>
 
-* [Expected 2025.1.0] Add margin calculation
-
+* [2025.1.0] Add margin calculation
+* [2025.1.0] Adapt SVC regulating new field instead of regulation mode to OFF
 </details>
 
 
-<details open>
+<details>
 <summary>2025.2.0</summary>
 
-* [Expected 2025.2.0] Handle bugs
+* [2025.2.0] Handle bugs
 * [2025.2.0] Update to java 21 version [dynawo#501](https://github.com/powsybl/powsybl-dynawo/pull/501)
+* [2025.2.0] Rephrase reports and add `ReportNode` French translations
+* [2025.2.0] Hvdc invert sides connection [Issue](https://github.com/powsybl/powsybl-dynawo/issues/468)
+
+</details>
+
+<details open>
+<summary>2025.3.0</summary>
+
 
 </details>
 
@@ -348,10 +347,15 @@ empty
 
 ## powsybl-entsoe
 
-<details open>
+<details>
 <summary>2025.2.0</summary>
 
 * [2025.2.0] Update to java 21 [#212](https://github.com/powsybl/powsybl-entsoe/pull/212)
+
+</details>
+
+<details open>
+<summary>2025.3.0</summary>
 
 </details>
 
@@ -372,7 +376,7 @@ empty
 
 </details>
 
-<details open>
+<details>
 <summary>2025.2.0</summary>
 
 - [2025.2.0] Update to java 21 [#1442](https://github.com/powsybl/powsybl-open-rao/issues/1442)
@@ -381,7 +385,7 @@ empty
 
 </details>
 
-<details>
+<details open>
 <summary>2025.3.0</summary>
 
 - Adapt FastRao for cost optimization (and multi timestamp)
@@ -406,7 +410,7 @@ empty
 
 </details>
 
-<details open>
+<details>
 <summary>2025.2.0</summary>
 
 - [2025.2.0] Update to java 21 version [pypowsybl#1037](https://github.com/powsybl/pypowsybl/issues/1037)
@@ -418,10 +422,13 @@ empty
 </details>
 
 
-<details>
+<details open>
 <summary>2025.3.0</summary>
 
 - [2025.3.0] Add limit reductions on security analysis [pypowsybl#817](https://github.com/powsybl/pypowsybl/issues/817)
+- [2025.3.0] Import RAO result file for monitoring
+- [2025.3.0] Make FastRAO parameters available
+- [2025.3.0] Add scalable network modification
 - [2025.3.0] Write documentation on internal mechanics of Pypowsybl  
  
 
@@ -440,7 +447,7 @@ empty
 
 ## pypowsybl-jupyter
 
-<details open>
+<details>
 <summary>2025.1.0</summary>
 
 - [2025.1.0] Add a notebook to showcase OpenRao.
