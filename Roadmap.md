@@ -383,6 +383,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 - [2025.2.0] Update to java 21 [#1442](https://github.com/powsybl/powsybl-open-rao/issues/1442)
 - [2025.2.0] Add intertemporal group constraints
 - [2025.2.0] Make Json imports and exports more user friendly 
+- [2025.2.0] Adapt FastRao for cost optimization (and multi timestamp)
 
 </details>
 
@@ -398,13 +399,14 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 </details>
 
 <details>
-<summary>2026.0.0</summary>
+<summary>2026+</summary>
 
 - [2026.0.0] Multithreading on the MARMOT intertemporal module
 - [2026.0.0] Add new constraints to MARMOT intertemporal MIP
 - [2026.0.0] Computation unit aligned with objective function
 - [2026.0.0] Add report nodes on module ra-optimisation
-
+- [2026+] Check feasibility for counter trading optimization (with merit order and or proportional glsk redistributing overflows)
+- [2026+] Take into account RA Usage Limits in 2P Global Opt [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1088)
 </details>
 
 
