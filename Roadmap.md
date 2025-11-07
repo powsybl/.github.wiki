@@ -274,18 +274,19 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <summary>2025.3.0</summary>
 
 * [Expected 2025.3.0][single-line diagram] Add documentation
-* [Expected 2025.3.0][network-area diagram] Performance evaluation:
-    - Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed performance and quality-wise
-    - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly possibly with some required changes in powsybl-diagram)
 * [Expected 2025.3.0][single-line diagram] Improve multi-substation diagram performance (snakeline drawing algorithm in particular)
 * [Expected 2025.3.0][single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level
+* [Expected 2025.3.0][network-area diagram] Add arrow in the middle of an edge [Issue](https://github.com/powsybl/powsybl-diagram/pull/750)
 
 </details>
 
 
 <details>
 <summary>To be defined</summary>
-*[single-line diagram] Expose SLD cells
+* [single-line diagram] Expose SLD cells
+* [network-area diagram] Performance evaluation:
+    - Implement a new forced layout implementation based on Atlas Force 2 --> open PR to be reviewed performance and quality-wise
+    - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly possibly with some required changes in powsybl-diagram)
 </details>
 
 
