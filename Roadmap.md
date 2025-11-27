@@ -44,21 +44,21 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <summary>2025.3.0</summary>
 
 * [Expected 2025.3.0] Detailed HVDC model (IIDM SerDe)_ [Issue](https://github.com/powsybl/powsybl-core/issues/3488)
-* [Expected 2025.3.0] PQU diagram modeling
 * [Expected 2025.3.0] Several extensions of the same class
 * [Expected 2025.3.0] Topology network modification for long-term studies
-* [Expected 2025.3.0] Add extensions on homopolar data for asymmetrical short-circuit simulations
 * [Expected 2025.3.0] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3314)
-* [Expected 2025.3.0] Renewable energy regulation law extension
 * [Expected 2025.3.0] Add new conditions to the condition model in the security analysis API: active power monitoring condition and composite condition with boolean operator
 * [Expected 2025.3.0] Add a localTargetV to a generator [Issue](https://github.com/powsybl/powsybl-core/issues/3537)
-* [Expected 2025.3.0] Make IIDM objects properties bearers [Issue](https://github.com/powsybl/powsybl-core/issues/3518)
 
 </details>
 
 <details>
 <summary>To be defined</summary>
 
+* [2026.0.0] Make IIDM objects properties bearers [Issue](https://github.com/powsybl/powsybl-core/issues/3518)
+* [2026.0.0] PQU diagram modeling [Issue](https://github.com/powsybl/powsybl-core/issues/3511)
+* [Expected 2026+] Renewable energy regulation law extension
+* [Expected 2026+] Add extensions on homopolar data for asymmetrical short-circuit simulations
 * Renewable energy voltage regulation law extension
 
 * Handle connectable objects (Battery, Generator, VSC...) voltage regulation in a common object
