@@ -126,6 +126,7 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details>
 <summary>2026+</summary>
 
+* [2026.0.0 or 2025.3.0] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3314)
 * [Expected 2026+] Improve BIIDM import (beta feature)
 * [Expected 2026+] PSSE: full export.
 * [Expected 2026+ ?] PowerFactory: updated export.
@@ -154,12 +155,6 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details open>
 <summary>iidm 1.15</summary>
 
-* [iidm 1.15] Add properties for any IIDM object
-
-* [iidm 1.15] PQU diagram modeling
-
-* [iidm 1.15] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3314)
-
 * [iidm 1.15] Detailed DC model iIDM SerDe support [Issue](https://github.com/powsybl/powsybl-core/issues/3488)
 
 * [iidm 1.15] Add a localTargetV to a Generator [Issue](https://github.com/powsybl/powsybl-core/issues/3537)
@@ -168,6 +163,11 @@ New version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 
 <details>
 <summary>2026+ iidm 1.16</summary>
+
+
+* [iidm 1.16] Add properties for any IIDM object
+
+* [iidm 1.16] PQU diagram modeling
 
 * [iidm 1.16] Have a Connectable common object for voltage regulation [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 
