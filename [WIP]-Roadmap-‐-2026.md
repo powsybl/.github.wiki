@@ -213,20 +213,18 @@ New versions of XIIDM/JIIDM:
 
 ## powsybl-network-viewer
 
-<details>
-<summary>2025.0.0</summary>
-
-- [Expected 2025.0.0] Dynamically display/erase voltage levels in NAD
-
-</details>
-
 <details open>
-<summary>2025.3.0</summary>
+<summary>2026.0.0</summary>
 
-- [Expected 2025.3.0] Transfer existing map features to Powsybl 
-- [Expected 2025.3.0][network-area diagram] Allow line bending in NAD
+* [2026.0.0][network-area-diagram] Create SVG from metadata
+* [2026.0.0][network-area-diagram] Create SVG from metadata depending on zoom level
 </details>
 
+<details>
+<summary>2026.1.0</summary>
+
+* [2026.1.0][network-area-diagram] Create a SVG specifically for the visible pan to enlighten it
+</details>
 
 ## powsybl-dynawo
 
