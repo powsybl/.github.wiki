@@ -189,15 +189,15 @@ New versions of XIIDM/JIIDM:
 
 * [2026.0.0][single-line-diagram] Display tee-points inside voltage levels [Issue](https://github.com/powsybl/powsybl-diagram/issues/683)
 * [2026.0.0][nework-area-diagram] Add generator subtypes icons [MR](https://github.com/powsybl/powsybl-diagram/pull/699)
+* [2026.0.0][single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level [Issue](https://github.com/powsybl/powsybl-diagram/issues/686)
+* [2026.0.0][network-area-diagram] Create diagram SVG from metadata only [Issue](https://github.com/powsybl/powsybl-diagram/issues/762)
 </details>
 
 <details>
 <summary>2026.1.0</summary>
 
-* [2026.0.0][single-line diagram] Add documentation [Issue](https://github.com/powsybl/powsybl-diagram/issues/735)
-* [2026.0.0][single-line diagram] Improve multi-substation diagram performance (snakeline drawing algorithm in particular) [MR](https://github.com/powsybl/powsybl-diagram/pull/730)
-* [2026.0.0][single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level [Issue](https://github.com/powsybl/powsybl-diagram/issues/686)
-* [2026.0.0][network-area-diagram] Create diagram SVG from metadata only [Issue](https://github.com/powsybl/powsybl-diagram/issues/762)
+* [2026.1.0][single-line diagram] Add documentation [Issue](https://github.com/powsybl/powsybl-diagram/issues/735)
+* [2026.1.0][single-line diagram] Improve multi-substation diagram performance (snakeline drawing algorithm in particular) [MR](https://github.com/powsybl/powsybl-diagram/pull/730)
 </details>
 
 <details>
