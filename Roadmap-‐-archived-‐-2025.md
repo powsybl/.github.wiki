@@ -170,9 +170,7 @@ Last version of XIIDM/JIIDM: 1.15 in dependencies 2025.3.0 (December)
 <details>
 <summary>2025.2.0</summary>
 
-* [2025.2.0][single-line diagram] SLD Display tee-points inside voltage levels
 * [2025.2.0][single-line diagram] SLD Custom style provider
-* [2025.2.0][single-line diagram] Add generator subtypes icons
 
 </details>
 
