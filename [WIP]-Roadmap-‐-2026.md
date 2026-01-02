@@ -190,7 +190,7 @@ New versions of XIIDM/JIIDM:
 * [2026.0.0][single-line-diagram] Display tee-points inside voltage levels [Issue](https://github.com/powsybl/powsybl-diagram/issues/683)
 * [2026.0.0][nework-area-diagram] Add generator subtypes icons [MR](https://github.com/powsybl/powsybl-diagram/pull/699)
 * [2026.0.0][single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level [Issue](https://github.com/powsybl/powsybl-diagram/issues/686)
-* [2026.0.0][network-area-diagram] Create diagram SVG from metadata only [Issue](https://github.com/powsybl/powsybl-diagram/issues/762)
+* [2026.0.0][network-area-diagram] Enrich the metadata to allow the SVG creation from metadata only [Issue](https://github.com/powsybl/powsybl-diagram/issues/762)
 </details>
 
 <details>
