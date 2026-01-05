@@ -301,6 +301,8 @@ New versions of XIIDM/JIIDM:
 - [2026.0.0] Add scalable network modifications [pypowsybl#816](https://github.com/powsybl/pypowsybl/issues/816)  
 - [2026.0.0] Model PQU diagram [Issue](https://github.com/powsybl/pypowsybl/issues/1122)
 - [2026.0.0] Make FastRAO parameters available [Issue](https://github.com/powsybl/pypowsybl/issues/1093)
+- [2026.0.0] Model PQU diagram [Issue](https://github.com/powsybl/pypowsybl/issues/1122)
+- [2026.0.0] Add CgmesDlImport postprocessor [MR](https://github.com/powsybl/pypowsybl/pull/1038)
 
 </details>
 
