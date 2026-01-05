@@ -143,9 +143,8 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>2026.0.0</summary>
 
-* [2026.0.0] Sensitivity analysis: run on all components [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1221)
-* [2026.0.0] SA results: raise new kind of violations: monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
-* [2026.0.0] Check for violations within multiple active operational limits groups of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
+- [2026.0.0] SA results: raise new kind of violations: monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
+- [2026.0.0] Check for violations within multiple active operational limits groups of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
 
 </details>
 
@@ -153,31 +152,33 @@ New versions of XIIDM/JIIDM:
 <summary>2026.1.0</summary>
 
 - [2026.1.0] SA results: raise all the element limits, not just the most restrictive ones after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
+- [2026.1.0] Sensitivity analysis: run on all components [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1221)
 
 </details>
 
 <details>
 <summary>To be defined for 2026</summary>
 
-* [2026 ??] Support new conditions introduced in powsybl-core: active power monitoring condition and composite condition with boolean operator
-* [2026] SA: support DanglingLine action [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1102)
-* [2026] SA: support PercentChangeLoadAction [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1128)
-* [2026] Coupled AC-DC grids resolution
-* [2026] Improve DC sensitivity analysis with HVDC in AC emulation [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1293)
-* [2026] SA: Security Analysis Listener [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1266)
-* [2026] Detailed HVDC model support [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1245)
+- [2026 ??] Support new conditions introduced in powsybl-core: active power monitoring condition and composite condition with boolean operator
+- [2026] SA: support DanglingLine action [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1102)
+- [2026] SA: support PercentChangeLoadAction [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1128)
+- [2026] SA: Security Analysis Listener [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1266)
+- [2026] Coupled AC-DC grids resolution
+- [2026] Improve DC sensitivity analysis with HVDC in AC emulation [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1293)
+- [2026] Detailed HVDC model support [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1245)
+- [2026] Sensitivity Analysis : support Operator Strategies (for open RAO purposes), maybe to relate to work for open RAO repository here: [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1067).
 </details>
 
 <details>
 <summary>To be defined for 2027+</summary>
 
-* Support of operator strategies in contingency context none (preventive operator strategy).
-* Improve performances of incremental graph connectivity for security analysis with operator strategies.
-* [Best effort] Asymmetrical calculations for transformers.
-* Optional approximations to accelerate Security Analysis (ex [MR](https://github.com/powsybl/powsybl-open-loadflow/pull/1164))
-* Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control) - [MR](https://github.com/powsybl/powsybl-open-loadflow/pull/1115)
-* Plugin mechanism to describe custom balancing / power shifts [MR](https://github.com/powsybl/powsybl-open-loadflow/issues/979)
-* Improved HVDC & TCSC simulation & actions/operator strategies
+- Support of operator strategies in contingency context none (preventive operator strategy).
+- Improve performances of incremental graph connectivity for security analysis with operator strategies.
+- [Best effort] Asymmetrical calculations for transformers.
+- Optional approximations to accelerate Security Analysis (ex [MR](https://github.com/powsybl/powsybl-open-loadflow/pull/1164))
+- Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control) - [MR](https://github.com/powsybl/powsybl-open-loadflow/pull/1115)
+- Plugin mechanism to describe custom balancing / power shifts [MR](https://github.com/powsybl/powsybl-open-loadflow/issues/979)
+- Improved HVDC & TCSC simulation & actions/operator strategies
 
 </details>
 
