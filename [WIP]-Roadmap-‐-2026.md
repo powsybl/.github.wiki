@@ -131,7 +131,7 @@ New versions of XIIDM/JIIDM:
 <summary>To be defined for 2026+</summary>
 
 * [2026..] Power Transfer Corridor model
-* [2026..] SSSC model
+* [2026..] SSSC model [Issue](https://github.com/powsybl/powsybl-core/issues/3503)
 * [2026..] TCSC model
 * [2026..] Limits: TATL dependent on pre-contingency loading
 
