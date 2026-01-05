@@ -317,6 +317,7 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>To be defined for 2026+</summary>
 
+- [2026..] Clean some deprecated code (list and breaking changes to check to be determined) 
 - [2026..] Dynawo: add margin calculation [Issue](https://github.com/powsybl/pypowsybl/issues/1136)
 - [2026..] Dynawo: add Security analysis [Issue](https://github.com/powsybl/pypowsybl/issues/1135)
 - [2026..] Write documentation on internal mechanics of Pypowsybl
