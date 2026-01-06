@@ -316,9 +316,23 @@ New versions of XIIDM/JIIDM:
 
 ## pypowsybl-jupyter
 
-
 <details>
 <summary>To be defined for 2026+</summary>
 
 - [2026..] Complete notebook to showcase OpenRao (in pypowsybl-notebooks: [Issue](https://github.com/powsybl/pypowsybl-notebooks/issues/30))
+</details>
+
+## Technical tasks
+
+<details open>
+<summary>2026.0.0</summary>
+
+- [2026.0.0] Update jackson dependency [MR](https://github.com/powsybl/powsybl-core/pull/3697)
+- [2026.0.0] Update several dependencies [MR](https://github.com/powsybl/powsybl-core/pull/3627), [MR](https://github.com/powsybl/powsybl-core/pull/3628), [MR](https://github.com/powsybl/powsybl-core/pull/3660), [MR](https://github.com/powsybl/powsybl-core/pull/3580)
+</details>
+
+<details>
+<summary>2026</summary>
+
+- [2026] Replace graphviz builder dependency with JGraphT [MR](https://github.com/powsybl/powsybl-core/pull/3599)
 </details>
