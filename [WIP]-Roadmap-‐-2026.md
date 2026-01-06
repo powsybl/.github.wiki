@@ -43,13 +43,15 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>2026.2.0</summary>
 
-* [2026.2.0] Reduce network and build equivalence (ward)
+* [2026.2.0] Reduce network and build equivalence (classic power system Ward methodology), POC work started in [powsybl-incubator](https://github.com/powsybl/powsybl-incubator/tree/main/simulator/network-reduction)
 
 </details>
 
 <details>
 <summary>To be defined for 2026</summary>
 
+* [2026] LimitReduction => for increase
+* [2026] Hybrid security analysis (dynamic and static security analysis by contingency)
 * [2026..] Short-circuit simulations: add extensions on homopolar data for asymmetrical simulations
 * [2026..] Network segmentation into electrically coherent zones
 * [2026..] Serialize network variants
@@ -59,21 +61,7 @@ New versions of XIIDM/JIIDM:
 * [2026..] Save switches status before/after a loadflow
 * [2026 ?] Security Analysis PreContingencyResult: support per component result status [Issue](https://github.com/powsybl/powsybl-core/issues/3156).
 * [2026 ?] New conditions involving countries and maybe subnetworks (work with open RAO repository) [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1067).
-
 </details>
-
-
-<details>
-<summary>To be defined for 2027+</summary>
-
-* Shunt compensator regulation action.
-* Contingency context specific with a list of contingency ids.
-* Operational limits override for the security analysis that only relies on limits defined in IIDM networks.
-* Security analysis results with connected and disconnected elements (linked to automation system tripping).
-* Security analysis with multi loadflow providers.
-* Modelling of new automation systems
-</details>
-
 
 
 ### Conversions
@@ -98,12 +86,6 @@ New versions of XIIDM/JIIDM:
 * [2026..] PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
 
 </details>
-
-<details>
-<summary>To be defined for 2027+</summary>
-
-</details>
-
 
 
 ### New version of XIIDM/JIIDM/BIIDM
