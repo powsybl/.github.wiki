@@ -1,4 +1,4 @@
-# [WIP] Roadmap - 2026
+# Roadmap - 2026
 ## General information
 
 Release trains expected in 2026 in March, June, October and December. More details for the release train in March [here](https://github.com/orgs/powsybl/projects/43).
