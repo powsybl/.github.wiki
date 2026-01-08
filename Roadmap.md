@@ -158,7 +158,6 @@ New versions of XIIDM/JIIDM:
 - [Best effort] Asymmetrical calculations for transformers.
 - Optional approximations to accelerate Security Analysis (ex [MR](https://github.com/powsybl/powsybl-open-loadflow/pull/1164))
 - Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control) - [MR](https://github.com/powsybl/powsybl-open-loadflow/pull/1115)
-- Plugin mechanism to describe custom balancing / power shifts [MR](https://github.com/powsybl/powsybl-open-loadflow/issues/979)
 - Improved HVDC & TCSC simulation & actions/operator strategies
 
 </details>
@@ -244,13 +243,6 @@ New versions of XIIDM/JIIDM:
 * [2026.0.0] Add ReportNode French translations
 </details>
 
-<details>
-<summary>To be defined for 2026</summary>
-
-* [2026..] open-loadflow GLSK balance adjustment plugin (https://github.com/powsybl/powsybl-entsoe/issues/137)
-
-</details>
-
 
 ## powsybl-open-rao
 
@@ -283,7 +275,6 @@ New versions of XIIDM/JIIDM:
 - [2026.0.0] Add scalable network modifications [pypowsybl#816](https://github.com/powsybl/pypowsybl/issues/816)  
 - [2026.0.0] Model PQU diagram [Issue](https://github.com/powsybl/pypowsybl/issues/1122)
 - [2026.0.0] Make FastRAO parameters available [Issue](https://github.com/powsybl/pypowsybl/issues/1093)
-- [2026.0.0] Model PQU diagram [Issue](https://github.com/powsybl/pypowsybl/issues/1122)
 - [2026.0.0] Add CgmesDlImport postprocessor [MR](https://github.com/powsybl/pypowsybl/pull/1038)
 
 </details>
@@ -294,12 +285,10 @@ New versions of XIIDM/JIIDM:
 - [2026.2.0] Check feasability to upgrade to java 23
 </details>
 
-
-
 <details>
 <summary>To be defined for 2026+</summary>
 
-- [2026..] Clean some deprecated code (list and breaking changes to check to be determined) 
+- [2026..] Clean some deprecated code (list and breaking changes to check to be determined)  
 - [2026..] Dynawo: add margin calculation [Issue](https://github.com/powsybl/pypowsybl/issues/1136)
 - [2026..] Dynawo: add Security analysis [Issue](https://github.com/powsybl/pypowsybl/issues/1135)
 - [2026..] Write documentation on internal mechanics of Pypowsybl
