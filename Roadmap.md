@@ -24,17 +24,19 @@ New versions of XIIDM/JIIDM:
 
 * [2026.0.0] Make IIDM objects properties bearers [Issue](https://github.com/powsybl/powsybl-core/issues/3518)
 * [2026.0.0] PQU diagram modeling [Issue](https://github.com/powsybl/powsybl-core/issues/3511)
-* [2026.0.0] Renewable energy regulation law [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 * [2026.0.0] Handle connectable objects (Battery, Generator, VSC...) voltage regulation in a common object [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
+* [2026.0.0] Renewable energy regulation law [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 * [2026.0.0] Short circuit: support single-phase and two-phase computation [Issue](https://github.com/powsybl/powsybl-core/issues/3525)
 * [2026.0.0] Improve sensitivity API to support multi component computation [Issue](https://github.com/powsybl/powsybl-core/issues/3626)
+* [2026.0.0] Model multiple active operational limits group of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
 </details>
 
 <details>
 <summary>2026.1.0</summary>
 
 * [2026.1.0] Model protection limits [Issue](https://github.com/powsybl/powsybl-core/issues/3380)
-* [2026.1.0] Raise all the element limits, not just the most restrictive ones after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
+* [2026.1.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
+* [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Issue](https://github.com/powsybl/powsybl-core/issues/3706)
 * `OverloadManagemenSystem` evolution (add tempo fields, actions chronology)
 </details>
 
@@ -49,9 +51,7 @@ New versions of XIIDM/JIIDM:
 <summary>To be defined for 2026</summary>
 
 * [2026..] Model monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
-* [2026..] Model multiple active operational limits group of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
 * [2026..] Limits: raise alert for new monitoring limit violations [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
-* [2026..] Limit reduction API: be able to increase or ignore a limit [Issue](https://github.com/powsybl/powsybl-core/issues/3706)
 * [2026..] Hybrid security analysis (dynamic and static security analysis by contingency)
 * [2026..] Short-circuit simulations: add extensions on homopolar data for asymmetrical simulations
 * [2026..] Network segmentation into electrically coherent zones
