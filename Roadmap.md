@@ -37,7 +37,7 @@ New versions of XIIDM/JIIDM:
 * [2026.1.0] Model protection limits [Issue](https://github.com/powsybl/powsybl-core/issues/3380)
 * [2026.1.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 * [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Issue](https://github.com/powsybl/powsybl-core/issues/3706)
-* `OverloadManagemenSystem` evolution (add tempo fields, actions chronology)
+* `OverloadManagemenSystem` evolution (add tempo fields)
 </details>
 
 <details>
@@ -105,7 +105,7 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>iidm 1.17</summary>
 
-* [iidm 1.17] `OverloadManagemenSystem` evolution (add tempo fields, actions chronology)
+* [iidm 1.17] `OverloadManagemenSystem` evolution (add tempo fields)
 
 </details>
 
@@ -218,7 +218,7 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>2026.1.0</summary>
 
-* `OverloadManagemenSystem` evolution with new version IIDM: use tempo fields, actions chronology
+* `OverloadManagemenSystem` evolution with new version IIDM: use tempo fields
 
 </details>
 
