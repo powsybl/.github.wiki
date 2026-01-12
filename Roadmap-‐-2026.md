@@ -1,1 +1,0 @@
-Please find the current Roadmap [here](https://github.com/powsybl/.github/wiki/Roadmap)
