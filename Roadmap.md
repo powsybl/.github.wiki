@@ -71,7 +71,7 @@ New versions of XIIDM/JIIDM:
 <summary>2026.0.0</summary>
 
 * [2026.0.0] CGMES: export should not alterate the network [Issue](https://github.com/powsybl/powsybl-core/issues/3632)
-* [2026.0.0] Add a check on minQ and maxQ for reactive capability curve in IIDM [MR](https://github.com/powsybl/powsybl-core/pull/3648)
+* [2026.0.0] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3648)
 
 </details>
 
@@ -156,8 +156,8 @@ New versions of XIIDM/JIIDM:
 - Support of operator strategies in contingency context none (preventive operator strategy).
 - Improve performances of incremental graph connectivity for security analysis with operator strategies.
 - [Best effort] Asymmetrical calculations for transformers.
-- Optional approximations to accelerate Security Analysis (ex [MR](https://github.com/powsybl/powsybl-open-loadflow/pull/1164))
-- Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control) - [MR](https://github.com/powsybl/powsybl-open-loadflow/pull/1115)
+- Optional approximations to accelerate Security Analysis (ex [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1164))
+- Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control) - [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1115)
 - Improved HVDC & TCSC simulation & actions/operator strategies
 
 </details>
@@ -169,7 +169,7 @@ New versions of XIIDM/JIIDM:
 <summary>2026.0.0</summary>
 
 * [2026.0.0][single-line-diagram] Display tee-points inside voltage levels [Issue](https://github.com/powsybl/powsybl-diagram/issues/683)
-* [2026.0.0][nework-area-diagram] Add generator subtypes icons [MR](https://github.com/powsybl/powsybl-diagram/pull/699)
+* [2026.0.0][nework-area-diagram] Add generator subtypes icons [PR](https://github.com/powsybl/powsybl-diagram/pull/699)
 * [2026.0.0][single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level [Issue](https://github.com/powsybl/powsybl-diagram/issues/686)
 * [2026.0.0][network-area-diagram] Enrich the metadata to allow the SVG creation from metadata only [Issue](https://github.com/powsybl/powsybl-diagram/issues/762)
 </details>
@@ -178,7 +178,7 @@ New versions of XIIDM/JIIDM:
 <summary>2026.1.0</summary>
 
 * [2026.1.0][single-line diagram] Add documentation [Issue](https://github.com/powsybl/powsybl-diagram/issues/735)
-* [2026.1.0][single-line diagram] Improve multi-substation diagram performance (snakeline drawing algorithm in particular) [MR](https://github.com/powsybl/powsybl-diagram/pull/730)
+* [2026.1.0][single-line diagram] Improve multi-substation diagram performance (snakeline drawing algorithm in particular) [PR](https://github.com/powsybl/powsybl-diagram/pull/730)
 </details>
 
 <details>
@@ -187,7 +187,7 @@ New versions of XIIDM/JIIDM:
 * [2026..] Allow better diagram customization for Java users [Issue](https://github.com/powsybl/powsybl-diagram/issues/610)
 * [single-line diagram] Expose SLD cells
 * [network-area diagram] Performance evaluation: [Issue](https://github.com/powsybl/powsybl-diagram/issues/693)
-    - Implement a new forced layout implementation based on Atlas Force 2 --> open [MR](https://github.com/powsybl/powsybl-diagram/pull/721) to be reviewed performance and quality-wise
+    - Implement a new forced layout implementation based on Atlas Force 2 --> open [PR](https://github.com/powsybl/powsybl-diagram/pull/721) to be reviewed performance and quality-wise
     - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly possibly with some required changes in powsybl-diagram)
 </details>
 
@@ -275,7 +275,7 @@ New versions of XIIDM/JIIDM:
 - [2026.0.0] Add scalable network modifications [pypowsybl#816](https://github.com/powsybl/pypowsybl/issues/816)  
 - [2026.0.0] Model PQU diagram [Issue](https://github.com/powsybl/pypowsybl/issues/1122)
 - [2026.0.0] Make FastRAO parameters available [Issue](https://github.com/powsybl/pypowsybl/issues/1093)
-- [2026.0.0] Add CgmesDlImport postprocessor [MR](https://github.com/powsybl/pypowsybl/pull/1038)
+- [2026.0.0] Add CgmesDlImport postprocessor [PR](https://github.com/powsybl/pypowsybl/pull/1038)
 
 </details>
 
@@ -315,12 +315,12 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>2026.0.0</summary>
 
-- [2026.0.0] Update jackson dependency [MR](https://github.com/powsybl/powsybl-core/pull/3697)
-- [2026.0.0] Update several dependencies [MR](https://github.com/powsybl/powsybl-core/pull/3627), [MR](https://github.com/powsybl/powsybl-core/pull/3628), [MR](https://github.com/powsybl/powsybl-core/pull/3660), [MR](https://github.com/powsybl/powsybl-core/pull/3580)
+- [2026.0.0] Update jackson dependency [PR](https://github.com/powsybl/powsybl-core/pull/3697)
+- [2026.0.0] Update several dependencies [PR](https://github.com/powsybl/powsybl-core/pull/3627), [PR](https://github.com/powsybl/powsybl-core/pull/3628), [PR](https://github.com/powsybl/powsybl-core/pull/3660), [PR](https://github.com/powsybl/powsybl-core/pull/3580)
 </details>
 
 <details>
 <summary>2026</summary>
 
-- [2026] Replace graphviz builder dependency with JGraphT [MR](https://github.com/powsybl/powsybl-core/pull/3599)
+- [2026] Replace graphviz builder dependency with JGraphT [PR](https://github.com/powsybl/powsybl-core/pull/3599)
 </details>
