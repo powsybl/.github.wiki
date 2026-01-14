@@ -29,14 +29,14 @@ New versions of XIIDM/JIIDM:
 * [2026.0.0] Short circuit: support single-phase and two-phase computation [Issue](https://github.com/powsybl/powsybl-core/issues/3525)
 * [2026.0.0] Improve sensitivity API to support multi component computation [Issue](https://github.com/powsybl/powsybl-core/issues/3626)
 * [2026.0.0] Model multiple active operational limits group of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
+* [2026.0.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 </details>
 
 <details>
 <summary>2026.1.0</summary>
 
-* [2026.1.0] Model protection limits [Issue](https://github.com/powsybl/powsybl-core/issues/3380)
-* [2026.1.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 * [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Issue](https://github.com/powsybl/powsybl-core/issues/3706)
+* [2026.1.0] Model protection limits [Issue](https://github.com/powsybl/powsybl-core/issues/3380)
 * `OverloadManagemenSystem` evolution (add tempo fields)
 </details>
 
@@ -126,7 +126,7 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>2026.0.0</summary>
 
-- [2026.0.0] Check for violations within multiple active operational limits groups of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
+- [2026.0.0] Check for violations among multiple active operational limits groups of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
 
 </details>
 
@@ -225,13 +225,19 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>To be defined for 2026</summary>
 
-* Evaluating and analyzing performance on a real network
-* Update switches status before/after a loadflow
-* Management of parameters and database
-* Generic mapping and iidm extensions
-* New calculation type: time-critical calculations
-* Python api improvements to run calculations more easily
+* [DynaFlow] Review and develop missing features of loadflow API
+* [DynaWaltz] Management of parameters and database
+* [DynaSwing] New calculation type: time-critical calculations
+* [DynaSwing] Integrate new models
+* [DynaWaltz/DynaSwing] properly handle dynawo versions
+* [All] export dynawo' input IIDM with dynamic choice of topology kind depending on the needs
+</details>
 
+<details>
+<summary>2026+</summary>
+
+* Python api improvements to run calculations more easily
+* Evaluating and analyzing performance on a real network
 </details>
 
 
