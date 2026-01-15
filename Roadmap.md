@@ -29,14 +29,14 @@ New versions of XIIDM/JIIDM:
 * [2026.0.0] Short circuit: support single-phase and two-phase computation [Issue](https://github.com/powsybl/powsybl-core/issues/3525)
 * [2026.0.0] Improve sensitivity API to support multi component computation [Issue](https://github.com/powsybl/powsybl-core/issues/3626)
 * [2026.0.0] Model multiple active operational limits group of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
-* [2026.0.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 </details>
 
 <details>
 <summary>2026.1.0</summary>
 
-* [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Issue](https://github.com/powsybl/powsybl-core/issues/3706)
+* [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Parent issue](https://github.com/powsybl/powsybl-core/issues/3706)
 * [2026.1.0] Model protection limits [Issue](https://github.com/powsybl/powsybl-core/issues/3380)
+* [2026.1.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 * `OverloadManagemenSystem` evolution (add tempo fields)
 </details>
 
@@ -134,12 +134,14 @@ New versions of XIIDM/JIIDM:
 <summary>2026.1.0</summary>
 
 - [2026.1.0] Sensitivity analysis: run on all components [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1221)
+- [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Parent issue](https://github.com/powsybl/powsybl-core/issues/3706)
 - [2026.1.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 </details>
 
 <details>
 <summary>To be defined for 2026</summary>
 
+- [2026] Model protection limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3380)
 - [2026] SA: support DanglingLine action [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1102)
 - [2026] SA: support PercentChangeLoadAction [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1128)
 - [2026] SA: Security Analysis Listener [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1266)
