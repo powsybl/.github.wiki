@@ -29,6 +29,8 @@ New versions of XIIDM/JIIDM:
 * [2026.0.0] Short circuit: support single-phase and two-phase computation [Issue](https://github.com/powsybl/powsybl-core/issues/3525)
 * [2026.0.0] Improve sensitivity API to support multi component computation [Issue](https://github.com/powsybl/powsybl-core/issues/3626)
 * [2026.0.0] Model multiple active operational limits group of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
+* [2026.0.0] Rename DanglingLine to BoundaryLine
+
 </details>
 
 <details>
@@ -98,6 +100,7 @@ New versions of XIIDM/JIIDM:
 * [iidm 1.16] PQU diagram modeling
 * [iidm 1.16] Have a Connectable common object for voltage regulation [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 * [iidm 1.16] Model multiple active operational limits group of an OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
+* [iidm 1.16] Rename DanglingLine to BoundaryLine
 
 </details>
 
