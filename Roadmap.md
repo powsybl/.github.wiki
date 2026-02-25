@@ -139,6 +139,7 @@ New versions of XIIDM/JIIDM:
 - [2026.1.0] Sensitivity analysis: run on all components [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1221)
 - [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Parent issue](https://github.com/powsybl/powsybl-core/issues/3706)
 - [2026.1.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
+- [2026.1.0] Handle new voltage regulation modes for generators [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1354)
 </details>
 
 <details>
