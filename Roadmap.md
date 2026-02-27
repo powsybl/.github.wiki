@@ -3,8 +3,14 @@
 
 Release trains expected in 2026 in March, June, October and December. More details for the release train in March [here](https://github.com/orgs/powsybl/projects/43).
 
+Planned dates for core RC releases (subject to modifications):
+- 03/19/2026
+- 06/18/2026
+- 09/17/2026
+- 11/26/2026
+
 New versions of XIIDM/JIIDM:
-- 1.16 in dependencies 2026.0.0 (March)
+- 1.16 in dependencies 2026.0.0 (March release)
 - 1.17 to determine
 
 ## Documentation
