@@ -90,6 +90,7 @@ New versions of XIIDM/JIIDM:
 * [2026..] Improve BIIDM import (beta feature)
 * [2026..] PSSE: full export.
 * [2026..] Full UCTE export
+* [2026.1] PowerFactory: import detailed DC data.
 * [2026..] PowerFactory: updated export.
 * [2026..] PowerFactory: management of line segments.
 * [2026..] PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
