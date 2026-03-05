@@ -30,8 +30,6 @@ New versions of XIIDM/JIIDM:
 
 * [2026.0.0] Make IIDM objects properties bearers [Issue](https://github.com/powsybl/powsybl-core/issues/3518)
 * [2026.0.0] PQU diagram modeling [Issue](https://github.com/powsybl/powsybl-core/issues/3511)
-* [2026.0.0] Handle connectable objects (Battery, Generator, VSC...) voltage regulation in a common object [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
-* [2026.0.0] Renewable energy regulation law [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 * [2026.0.0] Short circuit: support single-phase and two-phase computation [Issue](https://github.com/powsybl/powsybl-core/issues/3525)
 * [2026.0.0] Improve sensitivity API to support multi component computation [Issue](https://github.com/powsybl/powsybl-core/issues/3626)
 * [2026.0.0] Model multiple active operational limits group of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
@@ -42,6 +40,8 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>2026.1.0</summary>
 
+* [2026.1.0] Handle connectable objects (Battery, Generator, VSC...) voltage regulation in a common object [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
+* [2026.1.0] Renewable energy regulation law [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 * [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Parent issue](https://github.com/powsybl/powsybl-core/issues/3706)
 * [2026.1.0] Model protection limits [Issue](https://github.com/powsybl/powsybl-core/issues/3380)
 * [2026.1.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
