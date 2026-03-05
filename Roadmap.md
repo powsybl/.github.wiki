@@ -105,8 +105,7 @@ New versions of XIIDM/JIIDM:
 
 * [iidm 1.16] Add properties for any IIDM object
 * [iidm 1.16] PQU diagram modeling
-* [iidm 1.16] Have a Connectable common object for voltage regulation [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
-* [iidm 1.16] Model multiple active operational limits group of an OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
+* [iidm 1.16] Model multiple active operational limits group of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
 * [iidm 1.16] Rename DanglingLine to BoundaryLine
 
 </details>
@@ -116,6 +115,7 @@ New versions of XIIDM/JIIDM:
 <summary>iidm 1.17</summary>
 
 * [iidm 1.17] `OverloadManagemenSystem` evolution (add tempo fields)
+* [iidm 1.17] Have a Connectable common object for voltage regulation [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 
 </details>
 
