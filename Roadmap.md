@@ -4,10 +4,10 @@
 Release trains expected in 2026 in March, June, October and December. More details for the release train in March [here](https://github.com/orgs/powsybl/projects/43).
 
 Planned dates for core RC releases (subject to modifications):
-- 03/19/2026
-- 06/18/2026
-- 09/17/2026
-- 11/26/2026
+- 03/19/2026 2026.0
+- 06/18/2026 2026.1
+- 09/17/2026 2026.2
+- 11/26/2026 2026.3
 
 New versions of XIIDM/JIIDM:
 - 1.16 in dependencies 2026.0.0 (March release)
@@ -38,6 +38,7 @@ New versions of XIIDM/JIIDM:
 
 <details>
 <summary>2026.1.0</summary>
+
 * [2026.1.0] PQU diagram modeling [Issue](https://github.com/powsybl/powsybl-core/issues/3511)
 * [2026.1.0] Handle connectable objects (Battery, Generator, VSC...) voltage regulation in a common object [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 * [2026.1.0] Renewable energy regulation law [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
@@ -45,6 +46,7 @@ New versions of XIIDM/JIIDM:
 * [2026.1.0] Model protection limits [Issue](https://github.com/powsybl/powsybl-core/issues/3380)
 * [2026.1.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 * `OverloadManagemenSystem` evolution (add tempo fields)
+* [2026.1.0] Add a way to model DC circuit breakers for multi-terminal DC networks. [issue](https://github.com/powsybl/powsybl-core/issues/3827)
 </details>
 
 <details>
@@ -111,9 +113,11 @@ New versions of XIIDM/JIIDM:
 
 <details>
 <summary>iidm 1.17</summary>
+
 * [iidm 1.17] PQU diagram modeling
 * [iidm 1.17] `OverloadManagemenSystem` evolution (add tempo fields)
 * [iidm 1.17] Have a Connectable common object for voltage regulation [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
+* [iidm 1.17] Add data to model DC circuit breakers, either with a new `resistance` attribute in DcSwitch, or with a a new DcCircuitBreaker component.
 
 </details>
 
