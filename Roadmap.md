@@ -29,7 +29,6 @@ New versions of XIIDM/JIIDM:
 <summary>2026.0.0</summary>
 
 * [2026.0.0] Make IIDM objects properties bearers [Issue](https://github.com/powsybl/powsybl-core/issues/3518)
-* [2026.0.0] PQU diagram modeling [Issue](https://github.com/powsybl/powsybl-core/issues/3511)
 * [2026.0.0] Short circuit: support single-phase and two-phase computation [Issue](https://github.com/powsybl/powsybl-core/issues/3525)
 * [2026.0.0] Improve sensitivity API to support multi component computation [Issue](https://github.com/powsybl/powsybl-core/issues/3626)
 * [2026.0.0] Model multiple active operational limits group of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
@@ -39,7 +38,7 @@ New versions of XIIDM/JIIDM:
 
 <details>
 <summary>2026.1.0</summary>
-
+* [2026.1.0] PQU diagram modeling [Issue](https://github.com/powsybl/powsybl-core/issues/3511)
 * [2026.1.0] Handle connectable objects (Battery, Generator, VSC...) voltage regulation in a common object [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 * [2026.1.0] Renewable energy regulation law [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 * [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Parent issue](https://github.com/powsybl/powsybl-core/issues/3706)
@@ -104,7 +103,6 @@ New versions of XIIDM/JIIDM:
 <summary>iidm 1.16</summary>
 
 * [iidm 1.16] Add properties for any IIDM object
-* [iidm 1.16] PQU diagram modeling
 * [iidm 1.16] Model multiple active operational limits group of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
 * [iidm 1.16] Rename DanglingLine to BoundaryLine
 
@@ -113,7 +111,7 @@ New versions of XIIDM/JIIDM:
 
 <details>
 <summary>iidm 1.17</summary>
-
+* [iidm 1.17] PQU diagram modeling
 * [iidm 1.17] `OverloadManagemenSystem` evolution (add tempo fields)
 * [iidm 1.17] Have a Connectable common object for voltage regulation [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 
@@ -159,7 +157,8 @@ New versions of XIIDM/JIIDM:
 - [2026] Coupled AC-DC grids resolution
 - [2026] Improve DC sensitivity analysis with HVDC in AC emulation [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1293)
 - [2026] Detailed HVDC model support [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1245)
-- [2026] Support new conditions introduced in powsybl-core: active power monitoring condition and composite condition with boolean operator- [2026] Sensitivity Analysis : support Operator Strategies (for open RAO purposes), maybe to relate to work for open RAO repository here: [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1067).
+- [2026] Support new conditions introduced in powsybl-core: active power monitoring condition and composite condition with boolean operator
+- [2026] Sensitivity Analysis : support Operator Strategies (for open RAO purposes), maybe to relate to work for open RAO repository here: [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1067).
 - [2026] SA results: raise new kind of violations: monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
 </details>
 
