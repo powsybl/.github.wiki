@@ -117,7 +117,7 @@ New versions of XIIDM/JIIDM:
 * [iidm 1.17] PQU diagram modeling
 * [iidm 1.17] `OverloadManagemenSystem` evolution (add tempo fields)
 * [iidm 1.17] Have a Connectable common object for voltage regulation [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
-* [iidm 1.17] Add data to model DC circuit breakers, either with a new `resistance` attribute in DcSwitch, or with a a new DcCircuitBreaker component.
+* [iidm 1.17] Add data to model DC circuit breakers with a new `r` attribute (resistance) in DcSwitch.
 
 </details>
 
