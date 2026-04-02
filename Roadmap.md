@@ -25,18 +25,19 @@ New versions of XIIDM/JIIDM:
 
 ### Model / APIs
 
-<details open>
+<details>
 <summary>2026.0.0</summary>
 
 * [2026.0.0] Make IIDM objects properties bearers [Issue](https://github.com/powsybl/powsybl-core/issues/3518)
 * [2026.0.0] Short circuit: support single-phase and two-phase computation [Issue](https://github.com/powsybl/powsybl-core/issues/3525)
 * [2026.0.0] Improve sensitivity API to support multi component computation [Issue](https://github.com/powsybl/powsybl-core/issues/3626)
 * [2026.0.0] Model multiple active operational limits group of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
-* [2026.0.0] Rename DanglingLine to BoundaryLine
-
+* [2026.0.0] Rename DanglingLine to BoundaryLine [issue](https://github.com/powsybl/powsybl-core/issues/2850)
+* [2026.0.0] Add distributedActivePower in SA results ([PR](https://github.com/powsybl/powsybl-core/pull/3789))
+- [2026.0.0] Operator strategies in DC Sensitivity Analysis ([PR](https://github.com/powsybl/powsybl-core/pull/3670))
 </details>
 
-<details>
+<details open>
 <summary>2026.1.0</summary>
 
 * [2026.1.0] PQU diagram modeling [Issue](https://github.com/powsybl/powsybl-core/issues/3511)
@@ -45,7 +46,6 @@ New versions of XIIDM/JIIDM:
 * [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Parent issue](https://github.com/powsybl/powsybl-core/issues/3706)
 * [2026.1.0] Model protection limits [Issue](https://github.com/powsybl/powsybl-core/issues/3380)
 * [2026.1.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
-* `OverloadManagemenSystem` evolution (add tempo fields)
 * [2026.1.0] Add a way to model DC circuit breakers for multi-terminal DC networks. [issue](https://github.com/powsybl/powsybl-core/issues/3827)
 </details>
 
@@ -59,6 +59,7 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>To be defined for 2026</summary>
 
+* [2026.*] `OverloadManagemenSystem` evolution (add tempo fields)
 * [2026..] Model monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
 * [2026..] Limits: raise alert for new monitoring limit violations [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
 * [2026..] Hybrid security analysis (dynamic and static security analysis by contingency)
@@ -76,12 +77,18 @@ New versions of XIIDM/JIIDM:
 
 ### Conversions
 
-<details open>
+<details>
 <summary>2026.0.0</summary>
 
 * [2026.0.0] CGMES: export should not alterate the network [Issue](https://github.com/powsybl/powsybl-core/issues/3632)
 * [2026.0.0] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3648)
 
+</details>
+
+<details open>
+<summary>2026.1.0</summary>
+
+* [2026.1.0] CGMES 3.0: work on missing data, check bugs, validation
 </details>
 
 <details>
@@ -101,7 +108,7 @@ New versions of XIIDM/JIIDM:
 
 ### New version of XIIDM/JIIDM/BIIDM
 
-<details open>
+<details>
 <summary>iidm 1.16</summary>
 
 * [iidm 1.16] Add properties for any IIDM object
@@ -111,11 +118,10 @@ New versions of XIIDM/JIIDM:
 </details>
 
 
-<details>
+<details open>
 <summary>iidm 1.17</summary>
 
 * [iidm 1.17] PQU diagram modeling
-* [iidm 1.17] `OverloadManagemenSystem` evolution (add tempo fields)
 * [iidm 1.17] Have a Connectable common object for voltage regulation [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 * [iidm 1.17] Add data to model DC circuit breakers with a new `r` attribute (resistance) in DcSwitch.
 
@@ -129,20 +135,24 @@ New versions of XIIDM/JIIDM:
 * [2026..] SSSC model [Issue](https://github.com/powsybl/powsybl-core/issues/3503)
 * [2026..] TCSC model
 * [2026..] Limits: TATL dependent on pre-contingency loading
-
+* [2026..] `OverloadManagemenSystem` evolution (add tempo fields)
 </details>
 
 
 ## powsybl-open-loadflow
 
-<details open>
+<details>
 <summary>2026.0.0</summary>
 
 - [2026.0.0] Check for violations among multiple active operational limits groups of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
+- [2026.0.0] First implementation of AC DC load flow with DC detailed components for single synchronous component ([PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1302))
+- [2026.0.0] Operator strategies in DC Sensitivity Analysis ([PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1326))
+- [2026.0.0] Support of new conditions and actions for operator strategies ([filtered condition](https://github.com/powsybl/powsybl-open-loadflow/pull/1337), [threshold condition](https://github.com/powsybl/powsybl-open-loadflow/pull/1330), [three windings transformer terminal connection action](https://github.com/powsybl/powsybl-open-loadflow/pull/1338))
+- [2026.0.0] HVDC AC emulation outer loop for AC calculation and DC calculation
 
 </details>
 
-<details>
+<details open>
 <summary>2026.1.0</summary>
 
 - [2026.1.0] Sensitivity analysis: run on all components [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1221)
@@ -181,16 +191,17 @@ New versions of XIIDM/JIIDM:
 
 ## powsybl-diagram
 
-<details open>
+<details>
 <summary>2026.0.0</summary>
 
 * [2026.0.0][single-line-diagram] Display tee-points inside voltage levels [Issue](https://github.com/powsybl/powsybl-diagram/issues/683)
 * [2026.0.0][nework-area-diagram] Add generator subtypes icons [PR](https://github.com/powsybl/powsybl-diagram/pull/699)
 * [2026.0.0][single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level [Issue](https://github.com/powsybl/powsybl-diagram/issues/686)
 * [2026.0.0][network-area-diagram] Enrich the metadata to allow the SVG creation from metadata only [Issue](https://github.com/powsybl/powsybl-diagram/issues/762)
+* [2026.0.0][network-area-diagram] Implementation of the Atlas2 algorithm to optimize NAD layout
 </details>
 
-<details>
+<details open>
 <summary>2026.1.0</summary>
 
 * [2026.1.0][single-line diagram] Add documentation [Issue](https://github.com/powsybl/powsybl-diagram/issues/735)
@@ -210,14 +221,14 @@ New versions of XIIDM/JIIDM:
 
 ## powsybl-network-viewer
 
-<details open>
+<details>
 <summary>2026.0.0</summary>
 
 * [2026.0.0][network-area-diagram] Create SVG from metadata
 * [2026.0.0][network-area-diagram] Create SVG from metadata depending on zoom level
 </details>
 
-<details>
+<details open>
 <summary>2026.1.0</summary>
 
 * [2026.1.0][network-area-diagram] Create a SVG specifically for the visible pan to enlighten it
@@ -225,16 +236,17 @@ New versions of XIIDM/JIIDM:
 
 ## powsybl-dynawo
 
-<details open>
+<details>
 <summary>2026.0.0</summary>
 
 * [2026.0.0] Model multiple active operational limits group of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
+* [2026.0.0] Manage additional IIDM extensions and network modifications before network export [PR](https://github.com/powsybl/powsybl-dynawo/pull/631)
+* [2026.0.0] Handle Prefix parameters [PR](https://github.com/powsybl/powsybl-dynawo/pull/544)
+
 </details>
 
-<details>
+<details open>
 <summary>2026.1.0</summary>
-
-* `OverloadManagemenSystem` evolution with new version IIDM: use tempo fields
 
 </details>
 
@@ -247,6 +259,7 @@ New versions of XIIDM/JIIDM:
 * [DynaSwing] Integrate new models
 * [DynaWaltz/DynaSwing] properly handle dynawo versions
 * [All] export dynawo' input IIDM with dynamic choice of topology kind depending on the needs
+* `OverloadManagemenSystem` evolution with new version IIDM: use tempo fields
 </details>
 
 <details>
@@ -259,18 +272,23 @@ New versions of XIIDM/JIIDM:
 
 ## powsybl-entsoe
 
-<details open>
+<details>
 <summary>2026.0.0</summary>
 
 * [2026.0.0] Add ReportNode French translations
+* [2026.0.0] Add Full Line Decomposition methodology to flow decomposition module ([PR](https://github.com/powsybl/powsybl-entsoe/pull/228))
 </details>
 
 
 ## powsybl-open-rao
 
-<details open>
+<details>
 <summary>2026.0.0</summary>
 
+- [2026.0.0] New MIP generator constraints in the time-coupled module
+- [2026.0.0] Computation unit aligned with objective function
+- [2026.0.0] Handle German point-to-point HVDC equivalent model
+- [2026.0.0] Cumulative effect of RA limitation in the multi-curative optimisation in second preventive
 - [2026.0.0] Multithreading on the MARMOT intertemporal module
 - [2026.0.0] Add new constraints to MARMOT intertemporal MIP
 - [2026.0.0] Computation unit aligned with objective function
@@ -289,7 +307,7 @@ New versions of XIIDM/JIIDM:
 
 ## pypowsybl
 
-<details open>
+<details>
 <summary>2026.0.0</summary>
 
 - [2026.0.0] Update parameters and include FastRao parameters
@@ -298,6 +316,11 @@ New versions of XIIDM/JIIDM:
 - [2026.0.0] Model PQU diagram [Issue](https://github.com/powsybl/pypowsybl/issues/1122)
 - [2026.0.0] Make FastRAO parameters available [Issue](https://github.com/powsybl/pypowsybl/issues/1093)
 - [2026.0.0] Add CgmesDlImport postprocessor [PR](https://github.com/powsybl/pypowsybl/pull/1038)
+
+</details>
+
+<details open>
+<summary>2026.1.0</summary>
 
 </details>
 
@@ -335,7 +358,7 @@ New versions of XIIDM/JIIDM:
 ## Technical tasks
 
 <details open>
-<summary>2026.0.0</summary>
+<summary>2026.1.0</summary>
 
 - [2026.0.0] Update jackson dependency [PR](https://github.com/powsybl/powsybl-core/pull/3697)
 - [2026.0.0] Update several dependencies [PR](https://github.com/powsybl/powsybl-core/pull/3627), [PR](https://github.com/powsybl/powsybl-core/pull/3628), [PR](https://github.com/powsybl/powsybl-core/pull/3660), [PR](https://github.com/powsybl/powsybl-core/pull/3580)
