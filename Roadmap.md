@@ -11,7 +11,7 @@ Planned dates for core RC releases (subject to modifications):
 
 New versions of XIIDM/JIIDM:
 - 1.16 in dependencies 2026.0.0 (March release)
-- 1.17 to determine
+- 1.17 to determine 2026.1.0 (June release)
 
 ## Documentation
 - Improve all README files and the README of the organization.
