@@ -89,13 +89,14 @@ New versions of XIIDM/JIIDM:
 <summary>2026.1.0</summary>
 
 * [2026.1.0] CGMES 3.0: work on missing data, check bugs, validation
+* [2026.1.0] Improve BIIDM import [PR](https://github.com/powsybl/powsybl-core/pull/3804) 
+* [2026.1.0] PowerFactory work on DGS import files 
 </details>
 
 <details>
 <summary>To be defined for 2026</summary>
 
 * [2026..] CGMES 3.0: missing data, check bugs, validation
-* [2026..] Improve BIIDM import (beta feature)
 * [2026..] PSSE: full export.
 * [2026..] Full UCTE export
 * [2026.1] PowerFactory: import detailed DC data.
