@@ -91,6 +91,7 @@ New versions of XIIDM/JIIDM:
 * [2026.1.0] CGMES 3.0: work on missing data, check bugs, validation
 * [2026.1.0] Improve BIIDM import [PR](https://github.com/powsybl/powsybl-core/pull/3804) 
 * [2026.1.0] PowerFactory work on DGS import files 
+* [2026.1.0] Import DC switched from PowerFactory DGS files. [Issue](https://github.com/powsybl/powsybl-core/issues/3827) [Draft PR](https://github.com/powsybl/powsybl-core/pull/3869)
 </details>
 
 <details>
@@ -160,6 +161,7 @@ New versions of XIIDM/JIIDM:
 - [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Parent issue](https://github.com/powsybl/powsybl-core/issues/3706)
 - [2026.1.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 - [2026.1.0] Handle new voltage regulation modes for generators [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1354)
+- [2026.1.0] Take into account newly added DcSwitch resistance [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1371)
 </details>
 
 <details>
@@ -322,6 +324,9 @@ New versions of XIIDM/JIIDM:
 
 <details open>
 <summary>2026.1.0</summary>
+
+- [2026.1.0] Add DcSwitch to PyPowSyBl [Issue](https://github.com/powsybl/pypowsybl/issues/1176).
+- [2026.1.0] To be confirmed: experimental Python-based optimal power flow algorithm for AC-DC grids. Issue to be created.
 
 </details>
 
