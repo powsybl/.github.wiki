@@ -6,7 +6,7 @@ Release trains expected in 2026 in March, June, October and December. More detai
 Planned dates for core RC releases (subject to modifications):
 - 03/19/2026 2026.0
 - 06/18/2026 2026.1
-- 09/17/2026 2026.2
+- 09/24/2026 2026.2
 - 11/26/2026 2026.3
 
 New versions of XIIDM/JIIDM:
