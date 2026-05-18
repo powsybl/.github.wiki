@@ -99,7 +99,7 @@ New versions of XIIDM/JIIDM:
 
 * [2026..] CGMES 3.0: missing data, check bugs, validation
 * [2026..] PSSE: full export.
-* [2026..] Full UCTE export
+* [2026..] Full UCTE export [Issue](https://github.com/powsybl/powsybl-core/issues/3191)
 * [2026.1] PowerFactory: import detailed DC data.
 * [2026..] PowerFactory: updated export.
 * [2026..] PowerFactory: management of line segments.
