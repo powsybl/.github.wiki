@@ -43,9 +43,9 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>2026.1.0</summary>
 
-* [2026.1.0] PQU diagram modeling [Issue](https://github.com/powsybl/powsybl-core/issues/3511)
-* [2026.1.0] Short circuit: support single-phase and two-phase computation [Issue](https://github.com/powsybl/powsybl-core/issues/3525)
-* [2026.0.0] Improve sensitivity API to support multi component computation [Issue](https://github.com/powsybl/powsybl-core/issues/3626)
+* [2026.1.0] PQU diagram modeling [PR](https://github.com/powsybl/powsybl-core/pull/3612)
+* [2026.1.0] Short circuit: support single-phase and two-phase computation [parent issue](https://github.com/powsybl/powsybl-core/issues/3525)
+* [2026.0.0] Improve sensitivity API to support multi component computation [PR](https://github.com/powsybl/powsybl-core/pull/3773)
 * [2026.1.0] Limit reduction API: be able to increase or ignore a limit [PR](https://github.com/powsybl/powsybl-core/pull/3856)
 * [2026.1.0] Model protection limits [PR](https://github.com/powsybl/powsybl-core/pull/3920)
 * [2026.1.0] Short-circuit simulations: add extensions on homopolar data for asymmetrical simulations [PR](https://github.com/powsybl/powsybl-core/pull/3729)
@@ -65,7 +65,8 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>To be defined for 2026</summary>
 
-* [2026.*] `OverloadManagemenSystem` evolution (add tempo fields)
+* [2026..] PQU diagram serialization
+* [2026..] `OverloadManagemenSystem` evolution (add tempo fields)
 * [2026..] Model monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
 * [2026..] Limits: raise alert for new monitoring limit violations [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
 * [2026..] Hybrid security analysis (dynamic and static security analysis by contingency)
@@ -128,7 +129,7 @@ New versions of XIIDM/JIIDM:
 <summary>iidm 1.17</summary>
 
 * [iidm 1.17] PQU diagram modeling
-* [iidm 1.17] Have a Connectable common object for voltage regulation [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
+* [iidm 1.17] Have a Connectable common object for voltage regulation
 * [iidm 1.17] Add data to model DC circuit breakers with a new `r` attribute (resistance) in DcSwitch.
 
 </details>
