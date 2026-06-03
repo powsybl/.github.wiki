@@ -1,7 +1,7 @@
 # Roadmap - 2026
 ## General information
 
-Release trains expected in 2026 in March, June, October and December. More details for the June release train [here](https://github.com/orgs/powsybl/projects/48).
+Release trains expected in 2026 in March, June, October and December. 
 
 powsybl-core Release Candidates schedule (subject to modification):
 - 03/19/2026 2026.0
@@ -9,9 +9,12 @@ powsybl-core Release Candidates schedule (subject to modification):
 - 09/24/2026 2026.2
 - 11/26/2026 2026.3
 
+More details for the June release train [here](https://github.com/orgs/powsybl/projects/48).
+
+
 New versions of XIIDM/JIIDM:
 - 1.16 in dependencies 2026.0.0 (March release)
-- 1.17 to determine 2026.1.0 (June release)
+- 1.17 in dependencies 2026.1.0 (June release)
 
 ## Documentation
 - Improve all README files and the README of the organization.
@@ -19,7 +22,9 @@ New versions of XIIDM/JIIDM:
 
 
 ## Raising awareness around PowSyBl
-- to complete
+- PowSyBl bootcamp in Paris (06/16/2026)
+- LFE Summit (September 15th-16th in Berlin)
+- Recurrent call for webinars
 
 ## powsybl-core
 
@@ -46,6 +51,7 @@ New versions of XIIDM/JIIDM:
 * [2026.1.0] Short-circuit simulations: add extensions on homopolar data for asymmetrical simulations [PR](https://github.com/powsybl/powsybl-core/pull/3729)
 * [2026.1.0] Add resistance to DC switch [PR](https://github.com/powsybl/powsybl-core/pull/3863)
 * [2026.1.0] Handle connectable objects (Battery, Generator, VSC...) voltage regulation in a common object [PR](https://github.com/powsybl/powsybl-core/pull/3699)
+
 </details>
 
 <details>
@@ -87,7 +93,7 @@ New versions of XIIDM/JIIDM:
 * [2026.1.0] CGMES 3.0: work on missing data, check bugs, validation
 * [2026.1.0] Improve BIIDM import [PR](https://github.com/powsybl/powsybl-core/pull/3804) 
 * [2026.1.0] PowerFactory import improvement 
-* [2026.1.0] Import DC switched from PowerFactory DGS files. [Issue](https://github.com/powsybl/powsybl-core/issues/3827) [Draft PR](https://github.com/powsybl/powsybl-core/pull/3869)
+* [2026.1.0] Import DC switch from PowerFactory DGS files. [Issue](https://github.com/powsybl/powsybl-core/issues/3827) [Draft PR](https://github.com/powsybl/powsybl-core/pull/3869)
 * [2026.1.0] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3648)
 
 </details>
@@ -96,7 +102,7 @@ New versions of XIIDM/JIIDM:
 <summary>To be defined for 2026</summary>
 
 * [2026..] CGMES 3.0: missing data, check bugs, validation
-* [2026..] PSSE: full export.
+* [2026..] CGMES: manage DC switch with built-in resistance
 * [2026..] Full UCTE export [Issue](https://github.com/powsybl/powsybl-core/issues/3191)
 * [2026.1] PowerFactory: import detailed DC data.
 * [2026..] PowerFactory: updated export.
@@ -121,7 +127,7 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>iidm 1.17</summary>
 
-* [iidm 1.17] PQU diagram modelling
+* [iidm 1.17] PQU diagram modeling
 * [iidm 1.17] Have a Connectable common object for voltage regulation [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 * [iidm 1.17] Add data to model DC circuit breakers with a new `r` attribute (resistance) in DcSwitch.
 
@@ -195,11 +201,9 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>2026.0.0</summary>
 
-* [2026.0.0][single-line-diagram] Display tee-points inside voltage levels [Issue](https://github.com/powsybl/powsybl-diagram/issues/683)
-* [2026.0.0][nework-area-diagram] Add generator subtypes icons [PR](https://github.com/powsybl/powsybl-diagram/pull/699)
-* [2026.0.0][single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level [Issue](https://github.com/powsybl/powsybl-diagram/issues/686)
+* [2026.0.0][single-line-diagram] Display tee-points inside voltage levels [PR](https://github.com/powsybl/powsybl-diagram/pull/728)
 * [2026.0.0][network-area-diagram] Enrich the metadata to allow the SVG creation from metadata only [Issue](https://github.com/powsybl/powsybl-diagram/issues/762)
-* [2026.0.0][network-area-diagram] Implementation of the Atlas2 algorithm to optimize NAD layout
+* [2026.0.0][network-area-diagram] Implementation of the Atlas2 algorithm to optimize NAD layout [PR](https://github.com/powsybl/powsybl-diagram/pull/721)
 </details>
 
 <details open>
@@ -207,13 +211,16 @@ New versions of XIIDM/JIIDM:
 
 * [2026.1.0][network-area-diagram] Enrich the metadata to allow the SVG creation from metadata only [Issue](https://github.com/powsybl/powsybl-diagram/issues/762)
 * [2026.1.0][single-line diagram] Improve multi-substation diagram performance (snakeline drawing algorithm in particular) [PR](https://github.com/powsybl/powsybl-diagram/pull/730)
+* [2026.1.0][single-line diagram] Display feeder information on 3WT legs that are included in the displayed voltage level [PR](https://github.com/powsybl/powsybl-diagram/pull/761)
 * [2026.1.0][single-line diagram] Add documentation [Issue](https://github.com/powsybl/powsybl-diagram/issues/735)
 </details>
+
 
 <details>
 <summary>To be defined for 2026+</summary>
 
 * [2026..] Allow better diagram customization for Java users [Issue](https://github.com/powsybl/powsybl-diagram/issues/610)
+* [2026..][nework-area-diagram] Add generator subtypes icons [PR](https://github.com/powsybl/powsybl-diagram/pull/699)
 * [single-line diagram] Expose SLD cells
 * [network-area diagram] Performance evaluation
     - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly, possibly with some required changes in powsybl-diagram)
@@ -248,6 +255,7 @@ New versions of XIIDM/JIIDM:
 
 <details open>
 <summary>2026.1.0</summary>
+* [2026.1.0] [DynaWaltz/DynaSwing] properly handle dynawo versions
 
 </details>
 
@@ -258,7 +266,6 @@ New versions of XIIDM/JIIDM:
 * [DynaWaltz] Management of parameters and database
 * [DynaSwing] New calculation type: time-critical calculations
 * [DynaSwing] Integrate new models
-* [DynaWaltz/DynaSwing] properly handle dynawo versions
 * [All] export dynawo' input IIDM with dynamic choice of topology kind depending on the needs
 * `OverloadManagemenSystem` evolution with new version IIDM: use tempo fields
 </details>
@@ -276,7 +283,7 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>2026.0.0</summary>
 
-* [2026.0.0] Add ReportNode French translations
+* [2026.0.0] Add ReportNode French translations [PR](https://github.com/powsybl/powsybl-entsoe/pull/232)
 * [2026.0.0] Add Full Line Decomposition methodology to flow decomposition module ([PR](https://github.com/powsybl/powsybl-entsoe/pull/228))
 </details>
 
@@ -330,7 +337,6 @@ New versions of XIIDM/JIIDM:
 
 <details>
 <summary>2026.2.0</summary>
-
 - [2026.2.0] Check feasability to upgrade to java 23
 </details>
 
