@@ -1,9 +1,9 @@
 # Roadmap - 2026
 ## General information
 
-Release trains expected in 2026 in March, June, October and December. More details for the release train in March [here](https://github.com/orgs/powsybl/projects/43).
+Release trains expected in 2026 in March, June, October and December. More details for the June release train [here](https://github.com/orgs/powsybl/projects/48).
 
-Planned dates for core RC releases (subject to modifications):
+powsybl-core Release Candidates schedule (subject to modification):
 - 03/19/2026 2026.0
 - 06/18/2026 2026.1
 - 09/24/2026 2026.2
@@ -29,8 +29,6 @@ New versions of XIIDM/JIIDM:
 <summary>2026.0.0</summary>
 
 * [2026.0.0] Make IIDM objects properties bearers [Issue](https://github.com/powsybl/powsybl-core/issues/3518)
-* [2026.0.0] Short circuit: support single-phase and two-phase computation [Issue](https://github.com/powsybl/powsybl-core/issues/3525)
-* [2026.0.0] Improve sensitivity API to support multi component computation [Issue](https://github.com/powsybl/powsybl-core/issues/3626)
 * [2026.0.0] Model multiple active operational limits group of an `OperationalLimitsGroups` [Parent issue](https://github.com/powsybl/powsybl-core/issues/3703)
 * [2026.0.0] Rename DanglingLine to BoundaryLine [issue](https://github.com/powsybl/powsybl-core/issues/2850)
 * [2026.0.0] Add distributedActivePower in SA results ([PR](https://github.com/powsybl/powsybl-core/pull/3789))
@@ -41,18 +39,20 @@ New versions of XIIDM/JIIDM:
 <summary>2026.1.0</summary>
 
 * [2026.1.0] PQU diagram modeling [Issue](https://github.com/powsybl/powsybl-core/issues/3511)
-* [2026.1.0] Handle connectable objects (Battery, Generator, VSC...) voltage regulation in a common object [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
-* [2026.1.0] Renewable energy regulation law [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
-* [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Parent issue](https://github.com/powsybl/powsybl-core/issues/3706)
-* [2026.1.0] Model protection limits [Issue](https://github.com/powsybl/powsybl-core/issues/3380)
-* [2026.1.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
-* [2026.1.0] Add a way to model DC circuit breakers for multi-terminal DC networks. [issue](https://github.com/powsybl/powsybl-core/issues/3827)
+* [2026.1.0] Short circuit: support single-phase and two-phase computation [Issue](https://github.com/powsybl/powsybl-core/issues/3525)
+* [2026.0.0] Improve sensitivity API to support multi component computation [Issue](https://github.com/powsybl/powsybl-core/issues/3626)
+* [2026.1.0] Limit reduction API: be able to increase or ignore a limit [PR](https://github.com/powsybl/powsybl-core/pull/3856)
+* [2026.1.0] Model protection limits [PR](https://github.com/powsybl/powsybl-core/pull/3920)
+* [2026.1.0] Short-circuit simulations: add extensions on homopolar data for asymmetrical simulations [PR](https://github.com/powsybl/powsybl-core/pull/3729)
+* [2026.1.0] Add resistance to DC switch [PR](https://github.com/powsybl/powsybl-core/pull/3863)
+* [2026.1.0] Handle connectable objects (Battery, Generator, VSC...) voltage regulation in a common object [PR](https://github.com/powsybl/powsybl-core/pull/3699)
 </details>
 
 <details>
 <summary>2026.2.0</summary>
 
 * [2026.2.0] Reduce network and build equivalence (classic power system Ward methodology), POC work started in [powsybl-incubator](https://github.com/powsybl/powsybl-incubator/tree/main/simulator/network-reduction)
+* [2026.2.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 
 </details>
 
@@ -63,7 +63,6 @@ New versions of XIIDM/JIIDM:
 * [2026..] Model monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
 * [2026..] Limits: raise alert for new monitoring limit violations [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
 * [2026..] Hybrid security analysis (dynamic and static security analysis by contingency)
-* [2026..] Short-circuit simulations: add extensions on homopolar data for asymmetrical simulations
 * [2026..] Network segmentation into electrically coherent zones
 * [2026..] Serialize network variants
 * [2026..] Topology network modification for long-term studies
@@ -79,10 +78,7 @@ New versions of XIIDM/JIIDM:
 
 <details>
 <summary>2026.0.0</summary>
-
-* [2026.0.0] CGMES: export should not alterate the network [Issue](https://github.com/powsybl/powsybl-core/issues/3632)
-* [2026.0.0] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3648)
-
+* [2026.0.0] CGMES: export should not alterate the network [PR](https://github.com/powsybl/powsybl-core/pull/3776)
 </details>
 
 <details open>
@@ -90,8 +86,10 @@ New versions of XIIDM/JIIDM:
 
 * [2026.1.0] CGMES 3.0: work on missing data, check bugs, validation
 * [2026.1.0] Improve BIIDM import [PR](https://github.com/powsybl/powsybl-core/pull/3804) 
-* [2026.1.0] PowerFactory work on DGS import files 
+* [2026.1.0] PowerFactory import improvement 
 * [2026.1.0] Import DC switched from PowerFactory DGS files. [Issue](https://github.com/powsybl/powsybl-core/issues/3827) [Draft PR](https://github.com/powsybl/powsybl-core/pull/3869)
+* [2026.1.0] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3648)
+
 </details>
 
 <details>
@@ -123,7 +121,7 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>iidm 1.17</summary>
 
-* [iidm 1.17] PQU diagram modeling
+* [iidm 1.17] PQU diagram modelling
 * [iidm 1.17] Have a Connectable common object for voltage regulation [Issue](https://github.com/powsybl/powsybl-core/issues/3618)
 * [iidm 1.17] Add data to model DC circuit breakers with a new `r` attribute (resistance) in DcSwitch.
 
