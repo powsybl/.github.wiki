@@ -207,8 +207,9 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>2026.1.0</summary>
 
-* [2026.1.0][single-line diagram] Add documentation [Issue](https://github.com/powsybl/powsybl-diagram/issues/735)
+* [2026.1.0][network-area-diagram] Enrich the metadata to allow the SVG creation from metadata only [Issue](https://github.com/powsybl/powsybl-diagram/issues/762)
 * [2026.1.0][single-line diagram] Improve multi-substation diagram performance (snakeline drawing algorithm in particular) [PR](https://github.com/powsybl/powsybl-diagram/pull/730)
+* [2026.1.0][single-line diagram] Add documentation [Issue](https://github.com/powsybl/powsybl-diagram/issues/735)
 </details>
 
 <details>
@@ -216,9 +217,8 @@ New versions of XIIDM/JIIDM:
 
 * [2026..] Allow better diagram customization for Java users [Issue](https://github.com/powsybl/powsybl-diagram/issues/610)
 * [single-line diagram] Expose SLD cells
-* [network-area diagram] Performance evaluation: [Issue](https://github.com/powsybl/powsybl-diagram/issues/693)
-    - Implement a new forced layout implementation based on Atlas Force 2 --> open [PR](https://github.com/powsybl/powsybl-diagram/pull/721) to be reviewed performance and quality-wise
-    - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly possibly with some required changes in powsybl-diagram)
+* [network-area diagram] Performance evaluation
+    - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly, possibly with some required changes in powsybl-diagram)
 </details>
 
 
