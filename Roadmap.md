@@ -95,7 +95,6 @@ New versions of XIIDM/JIIDM:
 * [2026.1.0] Improve BIIDM import [PR](https://github.com/powsybl/powsybl-core/pull/3804) 
 * [2026.1.0] PowerFactory import improvement 
 * [2026.1.0] Import DC switch from PowerFactory DGS files. [Issue](https://github.com/powsybl/powsybl-core/issues/3827) [Draft PR](https://github.com/powsybl/powsybl-core/pull/3869)
-* [2026.1.0] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3648)
 
 </details>
 
@@ -143,6 +142,7 @@ New versions of XIIDM/JIIDM:
 * [2026..] TCSC model
 * [2026..] Limits: TATL dependent on pre-contingency loading
 * [2026..] `OverloadManagemenSystem` evolution (add tempo fields)
+* [2026..] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3648)
 </details>
 
 
