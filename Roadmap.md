@@ -43,9 +43,8 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>2026.1.0</summary>
 
-* [2026.1.0] PQU diagram modeling [PR](https://github.com/powsybl/powsybl-core/pull/3612)
+* [2026.1.0] PQU diagram modeling [Issue](https://github.com/powsybl/powsybl-core/issues/3511)
 * [2026.1.0] Short circuit: support single-phase and two-phase computation [parent issue](https://github.com/powsybl/powsybl-core/issues/3525)
-* [2026.0.0] Improve sensitivity API to support multi component computation [PR](https://github.com/powsybl/powsybl-core/pull/3773)
 * [2026.1.0] Limit reduction API: be able to increase or ignore a limit [PR](https://github.com/powsybl/powsybl-core/pull/3856)
 * [2026.1.0] Model protection limits [PR](https://github.com/powsybl/powsybl-core/pull/3920)
 * [2026.1.0] Short-circuit simulations: add extensions on homopolar data for asymmetrical simulations [PR](https://github.com/powsybl/powsybl-core/pull/3729)
@@ -58,18 +57,18 @@ New versions of XIIDM/JIIDM:
 <summary>2026.2.0</summary>
 
 * [2026.2.0] Reduce network and build equivalence (classic power system Ward methodology), POC work started in [powsybl-incubator](https://github.com/powsybl/powsybl-incubator/tree/main/simulator/network-reduction)
-* [2026.2.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
+* [2026.2.0] Improve sensitivity API to support multi component computation [PR](https://github.com/powsybl/powsybl-core/pull/3773)
+* [2026.2.0] PQU diagram serialization [Issue](https://github.com/powsybl/powsybl-core/issues/3944)
 
 </details>
 
 <details>
 <summary>To be defined for 2026</summary>
 
-* [2026..] PQU diagram serialization
+* [2026..] Contingency screening security analysis (dynamic and static security analysis by contingency) [PR](https://github.com/powsybl/powsybl-core/pull/3871)
 * [2026..] `OverloadManagemenSystem` evolution (add tempo fields)
 * [2026..] Model monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
-* [2026..] Limits: raise alert for new monitoring limit violations [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
-* [2026..] Hybrid security analysis (dynamic and static security analysis by contingency)
+* [2026..] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 * [2026..] Network segmentation into electrically coherent zones
 * [2026..] Serialize network variants
 * [2026..] Topology network modification for long-term studies
@@ -104,7 +103,7 @@ New versions of XIIDM/JIIDM:
 * [2026..] CGMES 3.0: missing data, check bugs, validation
 * [2026..] CGMES: manage DC switch with built-in resistance
 * [2026..] Full UCTE export [Issue](https://github.com/powsybl/powsybl-core/issues/3191)
-* [2026.1] PowerFactory: import detailed DC data.
+* [2026..] PowerFactory: import detailed DC data.
 * [2026..] PowerFactory: updated export.
 * [2026..] PowerFactory: management of line segments.
 * [2026..] PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
@@ -127,9 +126,16 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>iidm 1.17</summary>
 
-* [iidm 1.17] PQU diagram modeling
-* [iidm 1.17] Have a Connectable common object for voltage regulation
 * [iidm 1.17] Add data to model DC circuit breakers with a new `r` attribute (resistance) in DcSwitch.
+
+</details>
+
+
+<details>
+<summary>iidm 1.18</summary>
+
+* [iidm 1.18] PQU diagram for reactive limits
+* [iidm 1.18] Have a Connectable common object for voltage regulation
 
 </details>
 
@@ -162,17 +168,21 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>2026.1.0</summary>
 
-- [2026.1.0] Sensitivity analysis: run on all components [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1221)
 - [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Parent issue](https://github.com/powsybl/powsybl-core/issues/3706)
-- [2026.1.0] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
-- [2026.1.0] Handle new voltage regulation modes for generators [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1354)
 - [2026.1.0] Take into account newly added DcSwitch resistance [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1371)
 </details>
 
+<summary>2026.2.0</summary>
+- [2026.2.0] Handle new voltage regulation modes for generators [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1354)
+- [2026.2.0] Model protection limits with serialization [Issue](https://github.com/powsybl/powsybl-core/issues/3380)
+- [2026.1.0] Sensitivity analysis: run on all components [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1221)
+
+</details>
+
+
 <details>
 <summary>To be defined for 2026</summary>
-
-- [2026] Model protection limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3380)
+- [2026] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 - [2026] SA: support DanglingLine action [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1102)
 - [2026] SA: support PercentChangeLoadAction [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1128)
 - [2026] SA: Security Analysis Listener [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1266)
@@ -180,7 +190,6 @@ New versions of XIIDM/JIIDM:
 - [2026] Improve DC sensitivity analysis with HVDC in AC emulation [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1293)
 - [2026] Detailed HVDC model support [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1245)
 - [2026] Support new conditions introduced in powsybl-core: active power monitoring condition and composite condition with boolean operator
-- [2026] Sensitivity Analysis : support Operator Strategies (for open RAO purposes), maybe to relate to work for open RAO repository here: [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1067).
 - [2026] SA results: raise new kind of violations: monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
 </details>
 
