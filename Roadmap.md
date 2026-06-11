@@ -305,22 +305,46 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>2026.0.0</summary>
 
-- [2026.0.0] New MIP generator constraints in the time-coupled module
+- [2026.0.0] New MIP generator constraints in MARMOT, the time-coupled module
 - [2026.0.0] Computation unit aligned with objective function
 - [2026.0.0] Handle German point-to-point HVDC equivalent model
 - [2026.0.0] Cumulative effect of RA limitation in the multi-curative optimisation in second preventive
-- [2026.0.0] Multithreading on the MARMOT intertemporal module
-- [2026.0.0] Add new constraints to MARMOT intertemporal MIP
-- [2026.0.0] Computation unit aligned with objective function
-- [2026.0.0] Add report nodes on module ra-optimisation
 
 </details>
 
 <details>
+<summary>2026.1.0</summary>
+
+- [2026.1.0] Multithreading on the time-coupled module MARMOT
+- [2026.1.0] MARMOT refactoring : improve performance, memory usage, constraints defined
+- [2026.1.0] Improve MARMOT reusability :  introduction of an optional MarmotParameters extension
+- [2026.1.0] ICS Importer refactoring, used to generate time-coupled inputs for MARMOT
+- [2026.1.0] Extract post rao computation pst-regulation algorithm in a specific module
+- [2026.1.0] Add report nodes on modules ra-optimisation, pst-regulation
+
+
+</details>
+
+<details>
+<summary>2026.2.0</summary>
+
+- [2026.2.0] Fix and unify isSecure RaoResult API method
+- [2026.2.0] New MIP generator constraints in MARMOT, the time-coupled module
+- [2026.2.0] Integrate OperatorStrategy from OpenLoadFlow into OpenRAO
+
+</details>
+
+
+<details>
 <summary>To be defined for 2026+</summary>
 
-- [2026+] Check feasibility for counter trading optimization (with merit order and or proportional glsk redistributing overflows)
-- [2026+] Take into account RA Usage Limits in 2P Global Opt [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1088)
+- [2026+] Implement counter-trade actions in LP (with merit order and or proportional glsk redistributing overflows)
+[Issue](https://github.com/powsybl/powsybl-open-rao/issues/1267)
+- [2026+] RaoResult refactoring
+[Issue](https://github.com/powsybl/powsybl-open-rao/issues/1721)
+- [2026+] Add report nodes on other modules than ra-optimisation, pst-regulation
+[Issue](https://github.com/powsybl/powsybl-open-rao/issues/1753)
+
 </details>
 
 
@@ -344,12 +368,19 @@ New versions of XIIDM/JIIDM:
 
 - [2026.1.0] Add DcSwitch to PyPowSyBl [Issue](https://github.com/powsybl/pypowsybl/issues/1176).
 - [2026.1.0] To be confirmed: experimental Python-based optimal power flow algorithm for AC-DC grids. Issue to be created.
+- [2026.1.0] RAO : Add Marmot runner to PyPowSyBl [Issue](https://github.com/powsybl/pypowsybl/issues/1203).
+- [2026.1.0] RAO : Display CRAC content with dataframes [Issue](https://github.com/powsybl/pypowsybl/issues/1146).
+- [2026.1.0] RAO : Import NC profile CRAC in pypowsybl [Issue](https://github.com/powsybl/pypowsybl/issues/1202).
 
 </details>
 
 <details>
 <summary>2026.2.0</summary>
+
 - [2026.2.0] Check feasability to upgrade to java 23
+- [2026.2.0] RAO : Create CRAC from API
+ [Issue](https://github.com/powsybl/pypowsybl/issues/1162).
+
 </details>
 
 <details>
@@ -361,7 +392,6 @@ New versions of XIIDM/JIIDM:
 - [2026..] Write documentation on internal mechanics of Pypowsybl
 - [2026..] Security analysis: update the `StateMonitor`
 - [2026..] Security analysis: distinguish and filtering violations types
-- [2026..] Open RAO integration
 - [2026..] Report nodes
 - [2027+] C++ refactoring (to avoid powsybl Julia to depend on pypowsybl)
 - Compilation optimization to accelerate some process (file upload, loadflow...)
