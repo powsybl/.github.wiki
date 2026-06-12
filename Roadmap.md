@@ -147,7 +147,7 @@ New versions of XIIDM/JIIDM:
 * [2026..] Limits: monitoring limits model[parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
 * [2026..] Power Transfer Corridor model
 * [2026..] SSSC model [Issue](https://github.com/powsybl/powsybl-core/issues/3503)
-* [2026..] TCSC model
+* [2026..] TCSC model [Issue](https://github.com/powsybl/powsybl-core/issues/3955)
 * [2026..] Limits: TATL dependent on pre-contingency loading
 * [2026..] `OverloadManagemenSystem` evolution (add tempo fields)
 * [2026..] Add a check on minQ and maxQ for reactive capability curve in IIDM [PR](https://github.com/powsybl/powsybl-core/pull/3648)
