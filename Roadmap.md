@@ -185,6 +185,7 @@ New versions of XIIDM/JIIDM:
 
 <details>
 <summary>To be defined for 2026</summary>
+
 - [2026] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 - [2026] SA: support DanglingLine action [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1102)
 - [2026] SA: support PercentChangeLoadAction [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1128)
