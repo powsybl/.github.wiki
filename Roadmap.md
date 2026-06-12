@@ -189,10 +189,8 @@ New versions of XIIDM/JIIDM:
 - [2026] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 - [2026] SA: support DanglingLine action [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1102)
 - [2026] SA: support PercentChangeLoadAction [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1128)
-- [2026] SA: Security Analysis Listener [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1266)
 - [2026] Coupled AC-DC grids resolution
 - [2026] Improve DC sensitivity analysis with HVDC in AC emulation [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1293)
-- [2026] Detailed HVDC model support [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1245)
 - [2026] Support new conditions introduced in powsybl-core: active power monitoring condition and composite condition with boolean operator
 - [2026] SA results: raise new kind of violations: monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
 </details>
@@ -205,7 +203,7 @@ New versions of XIIDM/JIIDM:
 - [Best effort] Asymmetrical calculations for transformers.
 - Optional approximations to accelerate Security Analysis (ex [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1164))
 - Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control) - [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1115)
-- Improved HVDC & TCSC simulation & actions/operator strategies
+- Detailed HVDC model full support [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1245)
 
 </details>
 
