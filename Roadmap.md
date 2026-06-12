@@ -74,7 +74,7 @@ New versions of XIIDM/JIIDM:
 * [2026..] Serialize network variants
 * [2026..] Topology network modification for long-term studies
 * [2026..] Model SSSCs [Issue](https://github.com/powsybl/powsybl-core/issues/3503)
-* [2026..] Model TCSC
+* [2026..] Model TCSC [Issue](https://github.com/powsybl/powsybl-core/issues/3955)
 * [2026..] Save switches status before/after a loadflow (for DynaFlow) [Issue](https://github.com/powsybl/powsybl-core/issues/3417)
 * [2026 ?] Security Analysis PreContingencyResult: support per component result status [Issue](https://github.com/powsybl/powsybl-core/issues/3156).
 * [2026 ?] New conditions involving countries and maybe subnetworks (work with open RAO repository) [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1067).
