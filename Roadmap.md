@@ -59,6 +59,7 @@ New versions of XIIDM/JIIDM:
 * [2026.2.0] Reduce network and build equivalence (classic power system Ward methodology), POC work started in [powsybl-incubator](https://github.com/powsybl/powsybl-incubator/tree/main/simulator/network-reduction)
 * [2026.2.0] Improve sensitivity API to support multi component computation [PR](https://github.com/powsybl/powsybl-core/pull/3773)
 * [2026.2.0] PQU diagram serialization [Issue](https://github.com/powsybl/powsybl-core/issues/3944)
+* [2026.2.0] Protection limits serialization [Issue](https://github.com/powsybl/powsybl-core/issues/3946)
 
 </details>
 
