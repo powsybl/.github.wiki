@@ -64,20 +64,26 @@ New versions of XIIDM/JIIDM:
 </details>
 
 <details>
-<summary>To be defined for 2026</summary>
+<summary>2026.3.0</summary>
 
-* [2026..] Contingency screening security analysis (dynamic and static security analysis by contingency) [PR](https://github.com/powsybl/powsybl-core/pull/3871)
-* [2026..] `OverloadManagemenSystem` evolution (add tempo fields)
-* [2026..] Model monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
-* [2026..] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
-* [2026..] Network segmentation into electrically coherent zones
-* [2026..] Serialize network variants
-* [2026..] Topology network modification for long-term studies
-* [2026..] Model SSSCs [Issue](https://github.com/powsybl/powsybl-core/issues/3503)
-* [2026..] Model TCSC [Issue](https://github.com/powsybl/powsybl-core/issues/3955)
-* [2026..] Save switches status before/after a loadflow (for DynaFlow) [Issue](https://github.com/powsybl/powsybl-core/issues/3417)
-* [2026 ?] Security Analysis PreContingencyResult: support per component result status [Issue](https://github.com/powsybl/powsybl-core/issues/3156).
-* [2026 ?] New conditions involving countries and maybe subnetworks (work with open RAO repository) [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1067).
+* [2026.3.0] Network segmentation into electrically coherent zones
+
+</details>
+
+<details>
+<summary>To be prioritized</summary>
+
+* [..] Contingency screening security analysis (dynamic and static security analysis by contingency) [PR](https://github.com/powsybl/powsybl-core/pull/3871)
+* [..] `OverloadManagemenSystem` evolution (add tempo fields)
+* [..] Model monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
+* [..] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
+* [..] Serialize network variants
+* [..] Topology network modification for long-term studies
+* [..] Model SSSCs [Issue](https://github.com/powsybl/powsybl-core/issues/3503)
+* [..] Model TCSC [Issue](https://github.com/powsybl/powsybl-core/issues/3955)
+* [..] Save switches status before/after a loadflow (for DynaFlow) [Issue](https://github.com/powsybl/powsybl-core/issues/3417)
+* [..] Security Analysis PreContingencyResult: support per component result status [Issue](https://github.com/powsybl/powsybl-core/issues/3156).
+* [..] New conditions involving countries and maybe subnetworks (work with open RAO repository) [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1067).
 </details>
 
 
@@ -94,20 +100,20 @@ New versions of XIIDM/JIIDM:
 * [2026.1.0] CGMES 3.0: work on missing data, check bugs, validation
 * [2026.1.0] Improve BIIDM import [PR](https://github.com/powsybl/powsybl-core/pull/3804) 
 * [2026.1.0] PowerFactory import improvement 
-* [2026.1.0] Import DC switch from PowerFactory DGS files. [Issue](https://github.com/powsybl/powsybl-core/issues/3827) [Draft PR](https://github.com/powsybl/powsybl-core/pull/3869)
+* [2026.1.0] Import DC switch from PowerFactory DGS files. [Issue](https://github.com/powsybl/powsybl-core/issues/3827) [PR](https://github.com/powsybl/powsybl-core/pull/3869)
 
 </details>
 
 <details>
-<summary>To be defined for 2026</summary>
+<summary>To be prioritized</summary>
 
-* [2026..] CGMES 3.0: missing data, check bugs, validation
-* [2026..] CGMES: manage DC switch with built-in resistance
-* [2026..] Full UCTE export [Issue](https://github.com/powsybl/powsybl-core/issues/3191)
-* [2026..] PowerFactory: import detailed DC data.
-* [2026..] PowerFactory: updated export.
-* [2026..] PowerFactory: management of line segments.
-* [2026..] PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
+* [..] CGMES 3.0: missing data, check bugs, validation
+* [..] CGMES: manage DC switch with built-in resistance
+* [..] Full UCTE export [Issue](https://github.com/powsybl/powsybl-core/issues/3191)
+* [..] PowerFactory: import detailed DC data.
+* [..] PowerFactory: updated export.
+* [..] PowerFactory: management of line segments.
+* [..] PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
 
 </details>
 
@@ -142,7 +148,7 @@ New versions of XIIDM/JIIDM:
 </details>
 
 <details>
-<summary>To be defined for 2026+</summary>
+<summary>To be prioritized</summary>
 
 * [2026..] Limits: monitoring limits model[parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
 * [2026..] Power Transfer Corridor model [Issue](https://github.com/powsybl/powsybl-core/issues/3957)
@@ -184,7 +190,7 @@ New versions of XIIDM/JIIDM:
 </details>
 
 <details>
-<summary>To be defined for 2026</summary>
+<summary>To be prioritized</summary>
 
 - [2026] Raise several limits (with and without reduction if the two are different) after a loadflow or security analysis [Parent issue](https://github.com/powsybl/powsybl-core/issues/3702)
 - [2026] SA: support DanglingLine action [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1102)
@@ -193,18 +199,12 @@ New versions of XIIDM/JIIDM:
 - [2026] Improve DC sensitivity analysis with HVDC in AC emulation [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1293)
 - [2026] Support new conditions introduced in powsybl-core: active power monitoring condition and composite condition with boolean operator
 - [2026] SA results: raise new kind of violations: monitoring limits [Parent issue](https://github.com/powsybl/powsybl-core/issues/3701)
-</details>
-
-<details>
-<summary>To be defined for 2027+</summary>
-
-- Support of operator strategies in contingency context none (preventive operator strategy).
-- Improve performances of incremental graph connectivity for security analysis with operator strategies.
-- [Best effort] Asymmetrical calculations for transformers.
-- Optional approximations to accelerate Security Analysis (ex [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1164))
-- Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control) - [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1115)
-- Detailed HVDC model full support [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1245)
-
+- [2027] Support of operator strategies in contingency context none (preventive operator strategy).
+- [2027] Improve performances of incremental graph connectivity for security analysis with operator strategies.
+- [2027] [Best effort] Asymmetrical calculations for transformers.
+- [2027] Optional approximations to accelerate Security Analysis (ex [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1164))
+- [2027] Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control) - [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1115)
+- [2027] Detailed HVDC model full support [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1245)
 </details>
 
 
@@ -229,12 +229,10 @@ New versions of XIIDM/JIIDM:
 
 
 <details>
-<summary>To be defined for 2026+</summary>
-
-* [2026..] Allow better diagram customization for Java users [Issue](https://github.com/powsybl/powsybl-diagram/issues/610)
-* [2026..][nework-area-diagram] Add generator subtypes icons [PR](https://github.com/powsybl/powsybl-diagram/pull/699)
-* [single-line diagram] Expose SLD cells
-* [network-area diagram] Performance evaluation
+<summary>To be prioritized</summary>
+* [..][nework-area-diagram] Add generator subtypes icons [PR](https://github.com/powsybl/powsybl-diagram/pull/699)
+* [..][single-line diagram] Expose SLD cells
+* [..][network-area diagram] Performance evaluation
     - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly, possibly with some required changes in powsybl-diagram)
 </details>
 
@@ -250,7 +248,6 @@ New versions of XIIDM/JIIDM:
 
 <details open>
 <summary>2026.1.0</summary>
-
 * [2026.1.0][network-area-diagram] Create a SVG specifically for the visible pan to enlighten it
 </details>
 
@@ -272,7 +269,7 @@ New versions of XIIDM/JIIDM:
 </details>
 
 <details>
-<summary>To be defined for 2026</summary>
+<summary>To be prioritized</summary>
 
 * [DynaFlow] Review and develop missing features of loadflow API
 * [DynaWaltz] Management of parameters and database
@@ -280,14 +277,10 @@ New versions of XIIDM/JIIDM:
 * [DynaSwing] Integrate new models
 * [All] export dynawo' input IIDM with dynamic choice of topology kind depending on the needs
 * `OverloadManagemenSystem` evolution with new version IIDM: use tempo fields
-</details>
-
-<details>
-<summary>2026+</summary>
-
 * Python api improvements to run calculations more easily
 * Evaluating and analyzing performance on a real network
 </details>
+
 
 
 ## powsybl-entsoe
@@ -336,13 +329,13 @@ New versions of XIIDM/JIIDM:
 
 
 <details>
-<summary>To be defined for 2026+</summary>
+<summary>To be prioritized</summary>
 
-- [2026+] Implement counter-trade actions in LP (with merit order and or proportional glsk redistributing overflows)
+- [..] Implement counter-trade actions in LP (with merit order and or proportional glsk redistributing overflows)
 [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1267)
-- [2026+] RaoResult refactoring
+- [..] RaoResult refactoring
 [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1721)
-- [2026+] Add report nodes on other modules than ra-optimisation, pst-regulation
+- [..] Add report nodes on other modules than ra-optimisation, pst-regulation
 [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1753)
 
 </details>
@@ -384,27 +377,27 @@ New versions of XIIDM/JIIDM:
 </details>
 
 <details>
-<summary>To be defined for 2026+</summary>
+<summary>To be prioritized</summary>
 
-- [2026..] Clean some deprecated code (list and breaking changes to check to be determined)  
-- [2026..] Dynawo: add margin calculation [Issue](https://github.com/powsybl/pypowsybl/issues/1136)
-- [2026..] Dynawo: add Security analysis [Issue](https://github.com/powsybl/pypowsybl/issues/1135)
-- [2026..] Write documentation on internal mechanics of Pypowsybl
-- [2026..] Security analysis: update the `StateMonitor`
-- [2026..] Security analysis: distinguish and filtering violations types
-- [2026..] Report nodes
-- [2027+] C++ refactoring (to avoid powsybl Julia to depend on pypowsybl)
-- Compilation optimization to accelerate some process (file upload, loadflow...)
-- extensions in per units
+- [2026] Clean some deprecated code (list and breaking changes to check to be determined)  
+- [2026] Dynawo: add margin calculation [Issue](https://github.com/powsybl/pypowsybl/issues/1136)
+- [2026] Dynawo: add Security analysis [Issue](https://github.com/powsybl/pypowsybl/issues/1135)
+- [2026] Write documentation on internal mechanics of Pypowsybl
+- [2026] Security analysis: update the `StateMonitor`
+- [2026] Security analysis: distinguish and filtering violations types
+- [2026] Report nodes
+- [2027] C++ refactoring (to avoid powsybl Julia to depend on pypowsybl)
+- [..] Compilation optimization to accelerate some process (file upload, loadflow...)
+- [..] Extensions in per units
 </details>
 
 
 ## pypowsybl-jupyter
 
 <details>
-<summary>To be defined for 2026+</summary>
+<summary>To be priotized</summary>
 
-- [2026..] Complete notebook to showcase OpenRao (in pypowsybl-notebooks: [Issue](https://github.com/powsybl/pypowsybl-notebooks/issues/30))
+- [..] Complete notebook to showcase OpenRao (in pypowsybl-notebooks: [Issue](https://github.com/powsybl/pypowsybl-notebooks/issues/30))
 </details>
 
 ## Technical tasks
@@ -417,7 +410,7 @@ New versions of XIIDM/JIIDM:
 </details>
 
 <details>
-<summary>2026</summary>
+<summary>To be prioritized</summary>
 
 - [2026] Replace graphviz builder dependency with JGraphT [PR](https://github.com/powsybl/powsybl-core/pull/3599)
 </details>
