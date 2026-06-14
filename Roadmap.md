@@ -91,7 +91,7 @@ New versions of XIIDM/JIIDM:
 
 <details>
 <summary>2026.0.0</summary>
-* [2026.0.0] CGMES: export should not alterate the network [PR](https://github.com/powsybl/powsybl-core/pull/3776)
+* [2026.0.0] CGMES: export should not alter the network [PR](https://github.com/powsybl/powsybl-core/pull/3776)
 </details>
 
 <details open>
@@ -214,8 +214,11 @@ New versions of XIIDM/JIIDM:
 <summary>2026.0.0</summary>
 
 * [2026.0.0][single-line-diagram] Display tee-points inside voltage levels [PR](https://github.com/powsybl/powsybl-diagram/pull/728)
+
 * [2026.0.0][network-area-diagram] Enrich the metadata to allow the SVG creation from metadata only [Issue](https://github.com/powsybl/powsybl-diagram/issues/762)
+
 * [2026.0.0][network-area-diagram] Implementation of the Atlas2 algorithm to optimize NAD layout [PR](https://github.com/powsybl/powsybl-diagram/pull/721)
+
 </details>
 
 <details open>
@@ -230,10 +233,11 @@ New versions of XIIDM/JIIDM:
 
 <details>
 <summary>To be prioritized</summary>
+
 * [..][nework-area-diagram] Add generator subtypes icons [PR](https://github.com/powsybl/powsybl-diagram/pull/699)
 * [..][single-line diagram] Expose SLD cells
-* [..][network-area diagram] Performance evaluation
-    - Performance optimization POC for displaying huge networks (in powsybl-diagram-viewer mostly, possibly with some required changes in powsybl-diagram)
+* [..][network-area diagram] Performance evaluation: POC for displaying huge networks (in powsybl-diagram-viewer mostly, possibly with some required changes in powsybl-diagram)
+
 </details>
 
 
@@ -248,7 +252,9 @@ New versions of XIIDM/JIIDM:
 
 <details open>
 <summary>2026.1.0</summary>
+
 * [2026.1.0][network-area-diagram] Create a SVG specifically for the visible pan to enlighten it
+
 </details>
 
 ## powsybl-dynawo
@@ -264,6 +270,7 @@ New versions of XIIDM/JIIDM:
 
 <details open>
 <summary>2026.1.0</summary>
+
 * [2026.1.0] [DynaWaltz/DynaSwing] properly handle dynawo versions
 
 </details>
