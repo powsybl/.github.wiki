@@ -330,7 +330,6 @@ New versions of XIIDM/JIIDM:
 
 - [2026.2.0] Fix and unify isSecure RaoResult API method [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1590)
 - [2026.2.0] New MIP generator constraints in MARMOT, the time-coupled module [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1502)
-- [2026.2.0] Handle network actions that create electrical islands [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1785)
 - [2026.2.0] Time-coupled RAO (MARMOT) - optimize curative range actions in the global MIP [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1778)
 - [2026.2.0] Remove PST regulation module from OpenRAO [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1792)
 - [2026.2.0] Bump powsybl-parent to v29 [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1793)
