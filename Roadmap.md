@@ -40,7 +40,7 @@ New versions of XIIDM/JIIDM:
 - [2026.0.0] Operator strategies in DC Sensitivity Analysis ([PR](https://github.com/powsybl/powsybl-core/pull/3670))
 </details>
 
-<details open>
+<details>
 <summary>2026.1.0</summary>
 
 * [2026.1.0] PQU diagram modeling [Issue](https://github.com/powsybl/powsybl-core/issues/3511)
@@ -53,7 +53,7 @@ New versions of XIIDM/JIIDM:
 
 </details>
 
-<details>
+<details open>
 <summary>2026.2.0</summary>
 
 * [2026.2.0] Reduce network and build equivalence (classic power system Ward methodology), POC work started in [powsybl-incubator](https://github.com/powsybl/powsybl-incubator/tree/main/simulator/network-reduction)
@@ -91,10 +91,12 @@ New versions of XIIDM/JIIDM:
 
 <details>
 <summary>2026.0.0</summary>
+
 * [2026.0.0] CGMES: export should not alter the network [PR](https://github.com/powsybl/powsybl-core/pull/3776)
+
 </details>
 
-<details open>
+<details>
 <summary>2026.1.0</summary>
 
 * [2026.1.0] CGMES 3.0: work on missing data, check bugs, validation
@@ -130,7 +132,7 @@ New versions of XIIDM/JIIDM:
 </details>
 
 
-<details open>
+<details>
 <summary>iidm 1.17</summary>
 
 * [iidm 1.17] Add data to model DC circuit breakers with a new `r` attribute (resistance) in DcSwitch.
@@ -138,7 +140,7 @@ New versions of XIIDM/JIIDM:
 </details>
 
 
-<details>
+<details open>
 <summary>iidm 1.18</summary>
 
 * [iidm 1.18] PQU diagram for reactive limits
@@ -172,7 +174,7 @@ New versions of XIIDM/JIIDM:
 
 </details>
 
-<details open>
+<details>
 <summary>2026.1.0</summary>
 
 - [2026.1.0] Limit reduction API: be able to increase or ignore a limit [Parent issue](https://github.com/powsybl/powsybl-core/issues/3706)
@@ -180,7 +182,7 @@ New versions of XIIDM/JIIDM:
 
 </details>
 
-<details>
+<details open>
 <summary>2026.2.0</summary>
 
 - [2026.2.0] Handle new voltage regulation modes for generators [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1354)
@@ -221,7 +223,7 @@ New versions of XIIDM/JIIDM:
 
 </details>
 
-<details open>
+<details>
 <summary>2026.1.0</summary>
 
 * [2026.1.0][network-area-diagram] Enrich the metadata to allow the SVG creation from metadata only [Issue](https://github.com/powsybl/powsybl-diagram/issues/762)
@@ -250,7 +252,7 @@ New versions of XIIDM/JIIDM:
 * [2026.0.0][network-area-diagram] Create SVG from metadata depending on zoom level
 </details>
 
-<details open>
+<details>
 <summary>2026.1.0</summary>
 
 * [2026.1.0][network-area-diagram] Create a SVG specifically for the visible pan to enlighten it
@@ -268,7 +270,7 @@ New versions of XIIDM/JIIDM:
 
 </details>
 
-<details open>
+<details>
 <summary>2026.1.0</summary>
 
 * [2026.1.0] [DynaWaltz/DynaSwing] properly handle dynawo versions
@@ -299,6 +301,11 @@ New versions of XIIDM/JIIDM:
 * [2026.0.0] Add Full Line Decomposition methodology to flow decomposition module ([PR](https://github.com/powsybl/powsybl-entsoe/pull/228))
 </details>
 
+<details>
+<summary>2026.1.0</summary>
+
+* [2026.1.0] Fix exchange computation when HVDC line sides have NaN values
+</details>
 
 ## powsybl-open-rao
 
@@ -322,10 +329,9 @@ New versions of XIIDM/JIIDM:
 - [2026.1.0] Extract post rao computation pst-regulation algorithm in a specific module
 - [2026.1.0] Add report nodes on modules ra-optimisation, pst-regulation
 
-
 </details>
 
-<details>
+<details open>
 <summary>2026.2.0</summary>
 
 - [2026.2.0] Fix and unify isSecure RaoResult API method [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1590)
@@ -372,7 +378,7 @@ New versions of XIIDM/JIIDM:
 
 </details>
 
-<details open>
+<details>
 <summary>2026.1.0</summary>
 
 - [2026.1.0] Add DcSwitch to PyPowSyBl [Issue](https://github.com/powsybl/pypowsybl/issues/1176).
@@ -383,7 +389,7 @@ New versions of XIIDM/JIIDM:
 
 </details>
 
-<details>
+<details open>
 <summary>2026.2.0</summary>
 
 - [2026.2.0] Check feasability to upgrade to java 23
@@ -418,15 +424,16 @@ New versions of XIIDM/JIIDM:
 
 ## Technical tasks
 
-<details open>
+<details>
 <summary>2026.1.0</summary>
 
 - [2026.0.0] Update jackson dependency [PR](https://github.com/powsybl/powsybl-core/pull/3697)
-- [2026.0.0] Update several dependencies [PR](https://github.com/powsybl/powsybl-core/pull/3627), [PR](https://github.com/powsybl/powsybl-core/pull/3628), [PR](https://github.com/powsybl/powsybl-core/pull/3660), [PR](https://github.com/powsybl/powsybl-core/pull/3580)
+- [2026.0.0] Update several dependencies [PR](https://github.com/powsybl/powsybl-core/pull/3627), [PR](https://github.com/powsybl/powsybl-core/pull/3628), [PR](https://github.com/powsybl/powsybl-core/pull/3660)
+- [2026] Replace graphviz builder dependency with JGraphT [PR](https://github.com/powsybl/powsybl-core/pull/3599)
 </details>
 
-<details>
+<details open>
 <summary>To be prioritized</summary>
+- [PR](https://github.com/powsybl/powsybl-core/pull/3580)
 
-- [2026] Replace graphviz builder dependency with JGraphT [PR](https://github.com/powsybl/powsybl-core/pull/3599)
 </details>
