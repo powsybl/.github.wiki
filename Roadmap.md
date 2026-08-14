@@ -434,6 +434,7 @@ New versions of XIIDM/JIIDM:
 
 <details open>
 <summary>To be prioritized</summary>
+
 - [PR](https://github.com/powsybl/powsybl-core/pull/3580)
 
 </details>
