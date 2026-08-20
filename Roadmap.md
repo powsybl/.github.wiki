@@ -339,6 +339,11 @@ New versions of XIIDM/JIIDM:
 - [2026.2.0] Time-coupled RAO (MARMOT) - optimize curative range actions in the global MIP [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1778)
 - [2026.2.0] Remove PST regulation module from OpenRAO [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1792)
 - [2026.2.0] Bump powsybl-parent to v29 [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1793)
+- [2026.2.0] Handle network actions that create electrical islands [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1785)
+- [2026.2.0] Update HVDC range action setpoint if acEmulationDeactivationAction is used [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1779)
+- [2026.2.0] HasImpactOnNetworkFilter in search-tree bloomer [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1520)
+- [2026.2.0] Add possibility to have several internal HVDCs, add intermediate object pole [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1849)
+- [2026.2.0] Export RefProg files [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1794)
 
 </details>
 
