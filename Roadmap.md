@@ -344,6 +344,7 @@ New versions of XIIDM/JIIDM:
 - [2026.2.0] HasImpactOnNetworkFilter in search-tree bloomer [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1520)
 - [2026.2.0] Add possibility to have several internal HVDCs, add intermediate object pole [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1849)
 - [2026.2.0] Export RefProg files [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1794)
+- [2026.2.0] Utility module creation [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1795)
 
 </details>
 
