@@ -146,6 +146,9 @@ New versions of XIIDM/JIIDM:
 * [iidm 1.18] PQU diagram for reactive limits
 * [iidm 1.18] Have a Connectable common object for voltage regulation
 * [iidm 1.18] Low limits for protection limits
+* [iidm 1.18] Limits for detailed DC equipments
+* [iidm 1.18] DcSwitch becomes a DcConnectable
+* [iidm 1.18] Change identifier P_PCC_DROOP to DC_DROOP.
 
 </details>
 
@@ -189,6 +192,9 @@ New versions of XIIDM/JIIDM:
 - [2026.2.0] Handle protection limits with serialization [Core issue](https://github.com/powsybl/powsybl-core/issues/3946)
 - [2026.2.0] Sensitivity analysis: run on all components [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1221)
 - [2026.2.0] Handle PQU diagram for reactive limits [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1429)
+- [2026.2.0] Handle resistance in DcSwitch.
+- [2026.2.0] Handle droop curves for VSC.
+- [2026.2.0] Handle disconnection of DC elements.
 </details>
 
 <details>
@@ -401,6 +407,8 @@ New versions of XIIDM/JIIDM:
 - [2026.2.0] Check feasability to upgrade to java 23
 - [2026.2.0] RAO : Create CRAC from API
  [Issue](https://github.com/powsybl/pypowsybl/issues/1162).
+- [2026.2.0] Add API to connect/disconnect DC elements [PR](https://github.com/powsybl/pypowsybl/pull/1242).
+- [2026.2.0] Add API to access droop curve of ACDC converters.
 
 </details>
 
