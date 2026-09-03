@@ -192,9 +192,9 @@ New versions of XIIDM/JIIDM:
 - [2026.2.0] Handle protection limits with serialization [Core issue](https://github.com/powsybl/powsybl-core/issues/3946)
 - [2026.2.0] Sensitivity analysis: run on all components [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1221)
 - [2026.2.0] Handle PQU diagram for reactive limits [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1429)
-- [2026.2.0] Handle resistance in DcSwitch.
-- [2026.2.0] Handle droop curves for VSC.
-- [2026.2.0] Handle disconnection of DC elements.
+- [2026.2.0] Handle resistance in DcSwitch [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1423).
+- [2026.2.0] Handle droop curves for VSC [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1466).
+- [2026.2.0] Handle disconnection of DC elements [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1471).
 </details>
 
 <details>
