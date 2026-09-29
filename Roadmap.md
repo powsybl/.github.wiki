@@ -109,7 +109,7 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>2026.3.0</summary>
 
-* [2026.3.0] Support full UCT export #3989. [Parent Issue](https://github.com/powsybl/powsybl-core/issues/3989)
+* [2026.3.0] Support full UCT export [Parent Issue](https://github.com/powsybl/powsybl-core/issues/3989)
 
 </details>
 
