@@ -107,6 +107,13 @@ New versions of XIIDM/JIIDM:
 </details>
 
 <details>
+<summary>2026.3.0</summary>
+
+* [2026.3.0] Support full UCT export #3989. [Parent Issue](https://github.com/powsybl/powsybl-core/issues/3989)
+
+</details>
+
+<details>
 <summary>To be prioritized</summary>
 
 * [..] CGMES 3.0: missing data, check bugs, validation
