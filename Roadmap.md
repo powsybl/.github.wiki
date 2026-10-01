@@ -67,6 +67,7 @@ New versions of XIIDM/JIIDM:
 <summary>2026.3.0</summary>
 
 * [2026.3.0] Network segmentation into electrically coherent zones
+* [2026.3.0] Fix computation of topology for DcSwitch with resistance [Issue](https://github.com/powsybl/powsybl-core/issues/3953).
 
 </details>
 
@@ -110,6 +111,7 @@ New versions of XIIDM/JIIDM:
 <summary>2026.3.0</summary>
 
 * [2026.3.0] Support full UCT export [Parent Issue](https://github.com/powsybl/powsybl-core/issues/3989)
+* [2026.3.0] Fix CGMES import of detailed DC networks [Parent Issue](https://github.com/powsybl/powsybl-core/issues/4130).
 
 </details>
 
@@ -118,11 +120,14 @@ New versions of XIIDM/JIIDM:
 
 * [..] CGMES 3.0: missing data, check bugs, validation
 * [..] CGMES: manage DC switch with built-in resistance
+* [..] CGMES: import droop control of ACDC converters in detailed DC models [Issue](https://github.com/powsybl/powsybl-core/issues/4132).
 * [..] Full UCTE export [Issue](https://github.com/powsybl/powsybl-core/issues/3191)
 * [..] PowerFactory: import detailed DC data.
 * [..] PowerFactory: updated export.
 * [..] PowerFactory: management of line segments.
 * [..] PowerFactory: validation of implemented support for medium voltage loads, external grids, transformer stations, lines connected only at one end (reference cases are required to prepare PR with unit tests).
+* [..] PowerFactory: Import remote PCC for ACDC converters in detailed DC models [Issue](https://github.com/powsybl/powsybl-core/issues/4131).
+* [..] PowerFactory: Import ElmGndswt with disconnected status in detailed DC network [Issue](https://github.com/powsybl/powsybl-core/issues/3870).
 
 </details>
 
@@ -156,6 +161,13 @@ New versions of XIIDM/JIIDM:
 * [iidm 1.18] Limits for detailed DC equipments
 * [iidm 1.18] DcSwitch becomes a DcConnectable
 * [iidm 1.18] Change identifier P_PCC_DROOP to DC_DROOP.
+
+</details>
+
+<details open>
+<summary>iidm 1.19</summary>
+
+* [iidm 1.19] Add limits to detailed DC components [PR](https://github.com/powsybl/powsybl-core/pull/4079).
 
 </details>
 
@@ -199,9 +211,15 @@ New versions of XIIDM/JIIDM:
 - [2026.2.0] Handle protection limits with serialization [Core issue](https://github.com/powsybl/powsybl-core/issues/3946)
 - [2026.2.0] Sensitivity analysis: run on all components [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1221)
 - [2026.2.0] Handle PQU diagram for reactive limits [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1429)
-- [2026.2.0] Handle resistance in DcSwitch [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1423).
 - [2026.2.0] Handle droop curves for VSC [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1466).
 - [2026.2.0] Handle disconnection of DC elements [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1471).
+</details>
+
+<details open>
+<summary>2026.3.0</summary>
+
+- [2026.3.0] Handle resistance in DcSwitch [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1423).
+- [2026.3.0] Add power limits to ACDC converters in detailed DC networks [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1440).
 </details>
 
 <details>
@@ -220,6 +238,7 @@ New versions of XIIDM/JIIDM:
 - [2027] Optional approximations to accelerate Security Analysis (ex [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1164))
 - [2027] Tools to detect (and optionally correct) inconsistent voltage targets (a possibly useful byproduct of our effort to robustify remote control) - [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1115)
 - [2027] Detailed HVDC model full support [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1245)
+- [..] Remote PCC for ACDC converters in detailed DC models [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1441).
 </details>
 
 
