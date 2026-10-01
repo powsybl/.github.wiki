@@ -58,7 +58,6 @@ New versions of XIIDM/JIIDM:
 
 * [2026.2.0] Reduce network and build equivalence (classic power system Ward methodology), POC work started in [powsybl-incubator](https://github.com/powsybl/powsybl-incubator/tree/main/simulator/network-reduction)
 * [2026.2.0] Improve sensitivity API to support multi component computation [PR](https://github.com/powsybl/powsybl-core/pull/3773)
-* [2026.2.0] PQU diagram serialization [Issue](https://github.com/powsybl/powsybl-core/issues/3944)
 * [2026.2.0] Protection limits serialization [Issue](https://github.com/powsybl/powsybl-core/issues/3946)
 
 </details>
@@ -66,6 +65,7 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>2026.3.0</summary>
 
+* [2026.3.0] PQU diagram serialization [Issue](https://github.com/powsybl/powsybl-core/issues/3944)
 * [2026.3.0] Network segmentation into electrically coherent zones
 * [2026.3.0] Fix computation of topology for DcSwitch with resistance [Issue](https://github.com/powsybl/powsybl-core/issues/3953).
 
@@ -155,7 +155,6 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>iidm 1.18</summary>
 
-* [iidm 1.18] PQU diagram for reactive limits
 * [iidm 1.18] Have a Connectable common object for voltage regulation
 * [iidm 1.18] Low limits for protection limits
 * [iidm 1.18] Limits for detailed DC equipments
@@ -168,6 +167,7 @@ New versions of XIIDM/JIIDM:
 <summary>iidm 1.19</summary>
 
 * [iidm 1.19] Add limits to detailed DC components [PR](https://github.com/powsybl/powsybl-core/pull/4079).
+* [iidm 1.19] PQU diagram for reactive limits
 
 </details>
 
@@ -210,7 +210,6 @@ New versions of XIIDM/JIIDM:
 - [2026.2.0] Handle new voltage regulation modes for generators [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1354)
 - [2026.2.0] Handle protection limits with serialization [Core issue](https://github.com/powsybl/powsybl-core/issues/3946)
 - [2026.2.0] Sensitivity analysis: run on all components [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1221)
-- [2026.2.0] Handle PQU diagram for reactive limits [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1429)
 - [2026.2.0] Handle droop curves for VSC [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1466).
 - [2026.2.0] Handle disconnection of DC elements [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1471).
 </details>
@@ -218,6 +217,7 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>2026.3.0</summary>
 
+- [2026.3.0] Handle PQU diagram for reactive limits [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1429)
 - [2026.3.0] Handle resistance in DcSwitch [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1423).
 - [2026.3.0] Add power limits to ACDC converters in detailed DC networks [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1440).
 </details>
