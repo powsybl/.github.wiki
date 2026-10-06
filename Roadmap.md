@@ -383,20 +383,26 @@ New versions of XIIDM/JIIDM:
 <details>
 <summary>2026.3.0</summary>
 
-- [2026.3.0] Integrate OperatorStrategy from OpenLoadFlow into OpenRAO
-- [2026.3.0] Robustify FastRAO
-- [2026.3.0] Technical debt on angle and voltage monitoring
+- [2026.3.0] Start integrating OperatorStrategy from OpenLoadFlow into OpenRAO [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1913)
+- [2026.3.0] Technical debt on angle and voltage monitoring [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1468)
+- [2026.3.0] Synchronize topological CRAs in time-coupled search-tree [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1896)
+- [2026.3.0] Export RefProg files [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1794)
+- [2026.3.0] Implement counter-trade actions in LP (with merit order and or proportional glsk redistributing overflows)
+[Issue](https://github.com/powsybl/powsybl-open-rao/issues/1267)
+- [2026.3.0] Make available new RAO result API (without breaking the current API) [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1721)
+
+</details>
+<details>
+<summary>2027.0.0</summary>
+
+- [2027.0.0] RaoResult refactoring - delete old API [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1721)
+- [2027.0.0] Integrate OperatorStrategy from OpenLoadFlow into OpenRAO [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1885)
 
 </details>
 <details>
 <summary>To be prioritized</summary>
 
-- [..] Implement counter-trade actions in LP (with merit order and or proportional glsk redistributing overflows)
-[Issue](https://github.com/powsybl/powsybl-open-rao/issues/1267)
-- [..] RaoResult refactoring
-[Issue](https://github.com/powsybl/powsybl-open-rao/issues/1721)
-- [..] Add report nodes on other modules than ra-optimisation, pst-regulation
-[Issue](https://github.com/powsybl/powsybl-open-rao/issues/1753)
+- [..] Add report nodes on other modules than ra-optimisation [Issue](https://github.com/powsybl/powsybl-open-rao/issues/1753)
 
 </details>
 
@@ -437,6 +443,14 @@ New versions of XIIDM/JIIDM:
 - [2026.2.0] Add API to access droop curve of ACDC converters.
 
 </details>
+<details>
+<summary>2026.3.0</summary>
+
+- [2026.3.0] [RAO] CRAC import - manual timestamp and optional creation_parameters [PR](https://github.com/powsybl/pypowsybl/issues/1294)
+- [2026.3.0] [RAO] CRAC API in python
+
+</details>
+
 
 <details>
 <summary>To be prioritized</summary>
