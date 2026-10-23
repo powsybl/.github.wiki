@@ -68,6 +68,7 @@ New versions of XIIDM/JIIDM:
 * [2026.3.0] PQU diagram serialization [Issue](https://github.com/powsybl/powsybl-core/issues/3944)
 * [2026.3.0] Network segmentation into electrically coherent zones
 * [2026.3.0] Fix computation of topology for DcSwitch with resistance [Issue](https://github.com/powsybl/powsybl-core/issues/3953).
+* [2026.3.0] State Estimation API [PR](https://github.com/powsybl/powsybl-core/pull/4144).
 
 </details>
 
@@ -220,6 +221,9 @@ New versions of XIIDM/JIIDM:
 - [2026.3.0] Handle PQU diagram for reactive limits [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1429)
 - [2026.3.0] Handle resistance in DcSwitch [PR](https://github.com/powsybl/powsybl-open-loadflow/pull/1423).
 - [2026.3.0] Add power limits to ACDC converters in detailed DC networks [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/1440).
+- [2026.3.0] State Estimation Implementation [core API PR](https://github.com/powsybl/powsybl-core/pull/4144), [draft implementation](https://github.com/powsybl/powsybl-open-loadflow/pull/1530)
+- [2026.3.0] Repository rename and reorganization [Issue](https://github.com/powsybl/powsybl-open-loadflow/issues/417), [Design](https://github.com/powsybl/powsybl-open-loadflow/pull/1525)
+
 </details>
 
 <details>
@@ -448,6 +452,7 @@ New versions of XIIDM/JIIDM:
 
 - [2026.3.0] [RAO] CRAC import - manual timestamp and optional creation_parameters [PR](https://github.com/powsybl/pypowsybl/issues/1294)
 - [2026.3.0] [RAO] CRAC API in python
+- [2026.3.0] State Estimation bindings [core API PR](https://github.com/powsybl/powsybl-core/pull/4144).
 
 </details>
 
