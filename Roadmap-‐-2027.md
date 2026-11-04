@@ -22,7 +22,7 @@ New versions of XIIDM/JIIDM:
 
 
 ## Raising awareness around PowSyBl
-- PowSyBl bootcamp in XXX (XX/XX/2027)
+- PowSyBl bootcamp in Arnhem (17/03/2027)
 - LFE Summit + PowSyBl meet-up (September 29th-30th in Amsterdam)
 - Recurrent call for webinars
 
