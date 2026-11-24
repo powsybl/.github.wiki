@@ -235,6 +235,8 @@ New versions of XIIDM/JIIDM:
 
 ## powsybl-open-rao
 
+Full roadmap inside the [milestones](https://github.com/powsybl/powsybl-open-rao/milestones).
+
 <details open>
 <summary>2027.0.0</summary>
 * TO COMPLETE
