@@ -9,7 +9,7 @@ powsybl-core Release Candidates schedule (subject to modification):
 - 09/14/2027 2027.2
 - 11/30/2027 2027.3
 
-More details for the March release train [here](https://github.com/orgs/powsybl/projects/XX).
+More details for the March release train [here](https://github.com/orgs/powsybl/projects/60).
 
 
 New versions of XIIDM/JIIDM:
