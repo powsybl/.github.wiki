@@ -61,6 +61,7 @@ New versions of XIIDM/JIIDM:
 <details open>
 <summary>2027.0.0</summary>
 * TO COMPLETE
+* CGMES DIFF support
 </details>
 
 <details>
